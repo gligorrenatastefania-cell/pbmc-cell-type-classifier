@@ -88,7 +88,9 @@ The analysis lives in [`notebooks/pbmc_cell_types.ipynb`](notebooks/pbmc_cell_ty
 [`src/pbmc_celltype/`](src/pbmc_celltype). On every push, GitHub Actions runs the unit tests,
 then reruns the whole analysis from the public data and fails if any number in
 `results/metrics.json` changes by more than 2%. A from-scratch run in a clean environment
-reproduced all 98 numbers exactly.
+reproduced all 98 numbers exactly. On GitHub's machines everything matches except CellTypist's
+majority-voting scores, which moved by up to 2.5 points on two technologies: majority voting
+re-clusters the cells internally and that step depends on the CPU, so CI allows 5% there.
 
 ```
 ├── notebooks/            analysis notebook (executed, with outputs)
