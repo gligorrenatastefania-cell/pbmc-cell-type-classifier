@@ -1,0 +1,358 @@
+{
+  "base_model": {
+    "training_cells": 2638,
+    "genes": 1949,
+    "C": 0.1,
+    "cv_accuracy": 0.9655041698256255,
+    "cv_balanced_accuracy": 0.9395085813371691,
+    "cv_macro_f1": 0.9470719836606252
+  },
+  "cross_technology": {
+    "overall": {
+      "cells": 30811,
+      "accuracy": 0.7602155074486385,
+      "balanced_accuracy": 0.7706327692400905
+    },
+    "per_technology": {
+      "10x Chromium (v2)": {
+        "cells": 3332,
+        "accuracy": 0.9286,
+        "balanced_accuracy": 0.8963,
+        "macro_f1": 0.907
+      },
+      "10x Chromium (v2) A": {
+        "cells": 3196,
+        "accuracy": 0.8664,
+        "balanced_accuracy": 0.8508,
+        "macro_f1": 0.8675
+      },
+      "10x Chromium (v3)": {
+        "cells": 3222,
+        "accuracy": 0.8557,
+        "balanced_accuracy": 0.8954,
+        "macro_f1": 0.8823
+      },
+      "10x Chromium (v2) B": {
+        "cells": 3210,
+        "accuracy": 0.8146,
+        "balanced_accuracy": 0.8204,
+        "macro_f1": 0.848
+      },
+      "Smart-seq2": {
+        "cells": 526,
+        "accuracy": 0.8004,
+        "balanced_accuracy": 0.8668,
+        "macro_f1": 0.751
+      },
+      "Drop-seq": {
+        "cells": 6556,
+        "accuracy": 0.7694,
+        "balanced_accuracy": 0.6995,
+        "macro_f1": 0.6881
+      },
+      "CEL-Seq2": {
+        "cells": 526,
+        "accuracy": 0.7605,
+        "balanced_accuracy": 0.7569,
+        "macro_f1": 0.6575
+      },
+      "inDrops": {
+        "cells": 6542,
+        "accuracy": 0.6944,
+        "balanced_accuracy": 0.7159,
+        "macro_f1": 0.6852
+      },
+      "Seq-Well": {
+        "cells": 3701,
+        "accuracy": 0.481,
+        "balanced_accuracy": 0.5915,
+        "macro_f1": 0.4334
+      }
+    }
+  },
+  "unknown_option": {
+    "threshold": 0.8435805439949036,
+    "unseen_type_cells": 164,
+    "unseen_type_flagged_unknown": 0.6463414634146342,
+    "known_type_flagged_unknown": 0.2976534354613612,
+    "accuracy_on_accepted_known_cells": 0.847550831792976,
+    "accuracy_on_rejected_known_cells": 0.554138043833824
+  },
+  "explainability": {
+    "top20_genes": {
+      "B cell": [
+        "CD79A",
+        "HLA-DRA",
+        "CD74",
+        "CD79B",
+        "MS4A1",
+        "HLA-DPB1",
+        "HLA-DPA1",
+        "HLA-DQA1",
+        "HLA-DRB1",
+        "CD37",
+        "HLA-DQB1",
+        "LINC00926",
+        "LTB",
+        "HVCN1",
+        "HLA-DMA",
+        "TCL1A",
+        "IGLL5",
+        "EAF2",
+        "RPL18A",
+        "PTPRCAP"
+      ],
+      "CD14+ monocyte": [
+        "S100A8",
+        "LGALS2",
+        "LYZ",
+        "S100A9",
+        "FCN1",
+        "GSTP1",
+        "MS4A6A",
+        "GPX1",
+        "GRN",
+        "NPC2",
+        "FTL",
+        "LGALS3",
+        "FPR1",
+        "SERPINB1",
+        "SMCO4",
+        "FOLR3",
+        "UQCRC1",
+        "FTH1",
+        "GIMAP4",
+        "CCL3"
+      ],
+      "CD16+ monocyte": [
+        "FCGR3A",
+        "LST1",
+        "AIF1",
+        "FCER1G",
+        "IFITM3",
+        "CD79B",
+        "SAT1",
+        "ABI3",
+        "C5AR1",
+        "FTL",
+        "S100A11",
+        "CTSS",
+        "COTL1",
+        "TYROBP",
+        "FTH1",
+        "CEBPB",
+        "CST3",
+        "GIMAP2",
+        "C1QA",
+        "MARCKSL1"
+      ],
+      "CD4+ T cell": [
+        "LTB",
+        "GIMAP7",
+        "FYB",
+        "IL32",
+        "GIMAP4",
+        "MAL",
+        "NDUFA12",
+        "RPL8",
+        "DENND2D",
+        "ARF6",
+        "RNF7",
+        "RPS5",
+        "CORO1B",
+        "TRADD",
+        "JUNB",
+        "VPS28",
+        "PRDX1",
+        "GIMAP5",
+        "PASK",
+        "NKTR"
+      ],
+      "Cytotoxic T cell": [
+        "NKG7",
+        "CCL5",
+        "GZMK",
+        "IL32",
+        "KLRG1",
+        "CST7",
+        "GZMH",
+        "GZMA",
+        "S100A4",
+        "RPS3A",
+        "CDC37",
+        "RPL21",
+        "MT-CO2",
+        "S100A6",
+        "NCR3",
+        "LYAR",
+        "ISOC1",
+        "RPS27A",
+        "CTSW",
+        "H3F3B"
+      ],
+      "Dendritic cell": [
+        "FCER1A",
+        "HLA-DQA1",
+        "CLEC10A",
+        "CST3",
+        "HLA-DPB1",
+        "HLA-DQB1",
+        "HLA-DRA",
+        "LYZ",
+        "HLA-DPA1",
+        "CD74",
+        "HLA-DMA",
+        "HLA-DRB1",
+        "SERPINF1",
+        "GPX1",
+        "ENHO",
+        "IL1B",
+        "PHACTR1",
+        "PLD4",
+        "LAMTOR1",
+        "ALDH2"
+      ],
+      "Megakaryocyte": [
+        "PPBP",
+        "NRGN",
+        "PF4",
+        "GPX1",
+        "SDPR",
+        "ACRBP",
+        "HIST1H2AC",
+        "GNG11",
+        "CLU",
+        "FERMT3",
+        "GP9",
+        "TSC22D1",
+        "SPARC",
+        "CCL5",
+        "TMEM40",
+        "TPM4",
+        "SEPT5",
+        "MYL9",
+        "TREML1",
+        "RGS18"
+      ],
+      "Natural killer cell": [
+        "GNLY",
+        "GZMB",
+        "FGFBP2",
+        "CTSW",
+        "TYROBP",
+        "FCGR3A",
+        "XCL2",
+        "PRF1",
+        "SPON2",
+        "NKG7",
+        "GZMA",
+        "CD247",
+        "ID2",
+        "FCER1G",
+        "XCL1",
+        "CST7",
+        "IGFBP7",
+        "CLIC3",
+        "SELL",
+        "LIMD2"
+      ]
+    },
+    "markers_in_top20": {
+      "B cell": "3/3 (MS4A1, CD79A, CD79B)",
+      "CD14+ monocyte": "2/2 (LYZ, S100A8)",
+      "CD16+ monocyte": "2/2 (FCGR3A, LST1)",
+      "CD4+ T cell": "none of its markers is among the model's genes",
+      "Cytotoxic T cell": "1/1 (GZMK)",
+      "Dendritic cell": "2/3 (FCER1A, CLEC10A)",
+      "Megakaryocyte": "3/3 (PPBP, PF4, GP9)",
+      "Natural killer cell": "2/2 (GNLY, NKG7)"
+    }
+  },
+  "celltypist_comparison": {
+    "overall_accuracy_this_model": 0.7602155074486385,
+    "overall_accuracy_celltypist": 0.6930966213365356,
+    "overall_accuracy_celltypist_voting": 0.714679822141443,
+    "celltypist_pdc_recognised": 0.8902439024390244,
+    "per_technology_accuracy": {
+      "10x Chromium (v2)": {
+        "this model": 0.9286,
+        "CellTypist": 0.8238,
+        "CellTypist + voting": 0.846
+      },
+      "10x Chromium (v2) A": {
+        "this model": 0.8664,
+        "CellTypist": 0.683,
+        "CellTypist + voting": 0.6965
+      },
+      "10x Chromium (v2) B": {
+        "this model": 0.8146,
+        "CellTypist": 0.6651,
+        "CellTypist + voting": 0.7246
+      },
+      "10x Chromium (v3)": {
+        "this model": 0.8557,
+        "CellTypist": 0.7641,
+        "CellTypist + voting": 0.8305
+      },
+      "CEL-Seq2": {
+        "this model": 0.7605,
+        "CellTypist": 0.5817,
+        "CellTypist + voting": 0.711
+      },
+      "Drop-seq": {
+        "this model": 0.7694,
+        "CellTypist": 0.7361,
+        "CellTypist + voting": 0.6962
+      },
+      "Seq-Well": {
+        "this model": 0.481,
+        "CellTypist": 0.5131,
+        "CellTypist + voting": 0.5204
+      },
+      "Smart-seq2": {
+        "this model": 0.8004,
+        "CellTypist": 0.7681,
+        "CellTypist + voting": 0.8156
+      },
+      "inDrops": {
+        "this model": 0.6944,
+        "CellTypist": 0.6718,
+        "CellTypist + voting": 0.7154
+      }
+    },
+    "per_type_recall": {
+      "B cell": {
+        "this model": 0.8442,
+        "CellTypist": 0.9139
+      },
+      "CD14+ monocyte": {
+        "this model": 0.7261,
+        "CellTypist": 0.676
+      },
+      "CD16+ monocyte": {
+        "this model": 0.8047,
+        "CellTypist": 0.8134
+      },
+      "CD4+ T cell": {
+        "this model": 0.8885,
+        "CellTypist": 0.7107
+      },
+      "Cytotoxic T cell": {
+        "this model": 0.6217,
+        "CellTypist": 0.5729
+      },
+      "Dendritic cell": {
+        "this model": 0.7483,
+        "CellTypist": 0.4319
+      },
+      "Megakaryocyte": {
+        "this model": 0.7124,
+        "CellTypist": 0.2702
+      },
+      "Natural killer cell": {
+        "this model": 0.8192,
+        "CellTypist": 0.9329
+      }
+    }
+  }
+}
