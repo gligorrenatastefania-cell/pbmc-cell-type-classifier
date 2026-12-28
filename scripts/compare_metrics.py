@@ -34,7 +34,7 @@ def main():
            if k not in new or abs(old[k] - new[k]) > tol(k) * max(1.0, abs(old[k]))]
     for k, o, n in bad:
         print(f"DIFFERENT {k}: committed {o} vs fresh {n}")
-    print(f"{len(old) - len(bad)}/{len(old)} numbers reproduced within tolerance ({a.tol}; {a.loose_tol} for "{a.loose_key}")")
+    print(f"{len(old) - len(bad)}/{len(old)} numbers reproduced within tolerance ({a.tol}; {a.loose_tol} for '{a.loose_key}')")
     sys.exit(1 if bad else 0)
 
 
