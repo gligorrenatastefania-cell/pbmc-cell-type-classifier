@@ -22,6 +22,10 @@ PBMC3K_URL = (
     "https://cf.10xgenomics.com/samples/cell-exp/1.1.0/pbmc3k/"
     "pbmc3k_filtered_gene_bc_matrices.tar.gz"
 )
+PBMC10K_URL = (
+    "https://cf.10xgenomics.com/samples/cell-exp/3.0.0/pbmc_10k_v3/"
+    "pbmc_10k_v3_filtered_feature_bc_matrix.h5"
+)
 PBMCSCA_URL = "https://seurat.nygenome.org/src/contrib/pbmcsca.SeuratData_3.0.0.tar.gz"
 
 DATA_DIR = Path(__file__).resolve().parents[2] / "data"
@@ -54,6 +58,14 @@ def load_pbmc3k(data_dir: Path = DATA_DIR) -> ad.AnnData:
     if not mtx_dir.exists():
         _safe_extract(tar_path, data_dir / "pbmc3k")
     adata = sc.read_10x_mtx(mtx_dir, var_names="gene_symbols")
+    adata.var_names_make_unique()
+    return adata
+
+
+def load_pbmc10k(data_dir: Path = DATA_DIR) -> ad.AnnData:
+    """Raw counts of the 10x PBMC 10k sample (Chromium v3, ~11,800 cells)."""
+    path = _download(PBMC10K_URL, data_dir / "pbmc10k_v3.h5")
+    adata = sc.read_10x_h5(path)
     adata.var_names_make_unique()
     return adata
 

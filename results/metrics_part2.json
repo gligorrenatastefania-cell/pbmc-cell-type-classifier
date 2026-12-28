@@ -1,0 +1,116 @@
+{
+  "A_more_data": {
+    "training_cells": 10491,
+    "genes": 1636,
+    "C": 0.1,
+    "cv_accuracy": 0.9845581927366314,
+    "test_accuracy": 0.8296387653760021,
+    "test_accuracy_pbmc3k_model": 0.7602155074486385,
+    "per_technology_accuracy": {
+      "10x Chromium (v2)": 0.9526,
+      "10x Chromium (v2) A": 0.8817,
+      "10x Chromium (v3)": 0.8656,
+      "Drop-seq": 0.858,
+      "Smart-seq2": 0.8422,
+      "10x Chromium (v2) B": 0.829,
+      "inDrops": 0.8042,
+      "CEL-Seq2": 0.7624,
+      "Seq-Well": 0.6458
+    },
+    "top_errors": {
+      "CD4+ T cell -> Cytotoxic T cell": 1342,
+      "Cytotoxic T cell -> CD4+ T cell": 1035,
+      "Cytotoxic T cell -> Natural killer cell": 757,
+      "CD14+ monocyte -> CD4+ T cell": 664,
+      "CD14+ monocyte -> Dendritic cell": 261,
+      "CD14+ monocyte -> CD16+ monocyte": 236
+    }
+  },
+  "B_several_technologies": {
+    "10x Chromium (v2)": {
+      "PBMC 10k model": 0.9526,
+      "other technologies": 0.8679,
+      "other technologies, on/off genes": 0.8508,
+      "other technologies + PBMC 10k": 0.8821
+    },
+    "10x Chromium (v2) A": {
+      "PBMC 10k model": 0.8817,
+      "other technologies": 0.8451,
+      "other technologies, on/off genes": 0.8411,
+      "other technologies + PBMC 10k": 0.8429
+    },
+    "10x Chromium (v2) B": {
+      "PBMC 10k model": 0.829,
+      "other technologies": 0.8445,
+      "other technologies, on/off genes": 0.8218,
+      "other technologies + PBMC 10k": 0.8243
+    },
+    "10x Chromium (v3)": {
+      "PBMC 10k model": 0.8656,
+      "other technologies": 0.8998,
+      "other technologies, on/off genes": 0.8911,
+      "other technologies + PBMC 10k": 0.8904
+    },
+    "CEL-Seq2": {
+      "PBMC 10k model": 0.7624,
+      "other technologies": 0.8099,
+      "other technologies, on/off genes": 0.77,
+      "other technologies + PBMC 10k": 0.8061
+    },
+    "Drop-seq": {
+      "PBMC 10k model": 0.858,
+      "other technologies": 0.829,
+      "other technologies, on/off genes": 0.8075,
+      "other technologies + PBMC 10k": 0.829
+    },
+    "Seq-Well": {
+      "PBMC 10k model": 0.6458,
+      "other technologies": 0.7484,
+      "other technologies, on/off genes": 0.7738,
+      "other technologies + PBMC 10k": 0.7449
+    },
+    "Smart-seq2": {
+      "PBMC 10k model": 0.8422,
+      "other technologies": 0.8384,
+      "other technologies, on/off genes": 0.8365,
+      "other technologies + PBMC 10k": 0.8213
+    },
+    "inDrops": {
+      "PBMC 10k model": 0.8042,
+      "other technologies": 0.7843,
+      "other technologies, on/off genes": 0.7924,
+      "other technologies + PBMC 10k": 0.7907
+    },
+    "average of 9": {
+      "PBMC 10k model": 0.8268,
+      "other technologies": 0.8297,
+      "other technologies, on/off genes": 0.8206,
+      "other technologies + PBMC 10k": 0.8258
+    }
+  },
+  "C_unknown": {
+    "auc": {
+      "Model confidence (Part 1 rule)": 0.869,
+      "Distance by direction only (cosine)": 0.8044,
+      "Distance to training cells of the predicted type": 0.7729,
+      "Distance to nearest training cells": 0.7356
+    },
+    "confidence_cutoff": 0.9151798486709595,
+    "rules": {
+      "Model confidence": {
+        "pDCs flagged Unknown": 0.9024,
+        "known cells flagged Unknown": 0.2667,
+        "accuracy on cells kept": 0.9119
+      },
+      "Distance to training cells": {
+        "pDCs flagged Unknown": 0.9817,
+        "known cells flagged Unknown": 0.5748,
+        "accuracy on cells kept": 0.912
+      }
+    }
+  },
+  "D_final_model": {
+    "agreement_saved_vs_memory": 1.0,
+    "threshold": 0.9151798486709595
+  }
+}

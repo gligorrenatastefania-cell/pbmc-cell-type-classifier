@@ -22,6 +22,7 @@ LINEAGE_MARKERS: dict[str, list[str]] = {
     "Dendritic cell": ["FCER1A", "CLEC10A", "CD1C"],
     "Megakaryocyte": ["PPBP", "PF4", "GP9"],
 }
+PDC_MARKERS = ["LILRA4", "IL3RA", "CLEC4C"]
 T_SUBSET_MARKERS: dict[str, list[str]] = {
     "CD4+ T cell": ["IL7R", "CCR7", "LDHB"],
     "Cytotoxic T cell": ["CD8A", "CD8B", "NKG7", "GZMA", "CCL5"],
@@ -39,15 +40,16 @@ CANONICAL_MARKERS: dict[str, list[str]] = {
 CELL_TYPES = list(CANONICAL_MARKERS)
 
 
-def qc_filter(adata: ad.AnnData) -> ad.AnnData:
-    """Standard PBMC filters: 200-2500 detected genes, <5% mitochondrial reads."""
+def qc_filter(adata: ad.AnnData, max_genes: int = 2500, max_mt: float = 5) -> ad.AnnData:
+    """Standard PBMC filters; defaults (200-2500 detected genes, <5% mitochondrial
+    reads) suit the shallow PBMC 3k sample."""
     adata = adata.copy()
     adata.var["mt"] = adata.var_names.str.startswith("MT-")
     sc.pp.calculate_qc_metrics(adata, qc_vars=["mt"], percent_top=None, log1p=False, inplace=True)
     keep = (
         (adata.obs.n_genes_by_counts > 200)
-        & (adata.obs.n_genes_by_counts < 2500)
-        & (adata.obs.pct_counts_mt < 5)
+        & (adata.obs.n_genes_by_counts < max_genes)
+        & (adata.obs.pct_counts_mt < max_mt)
     )
     adata = adata[keep].copy()
     sc.pp.filter_genes(adata, min_cells=3)
@@ -67,7 +69,9 @@ def _embed_and_cluster(adata: ad.AnnData, resolution: float, key: str) -> ad.Ann
     work = adata[:, adata.var["highly_variable"]].copy()
     sc.pp.scale(work, max_value=10)
     sc.tl.pca(work, n_comps=50, random_state=SEED)
-    sc.pp.neighbors(work, n_pcs=40, random_state=SEED)
+    # Exact neighbours (sklearn): reproducible, and avoids a pynndescent/scipy
+    # incompatibility on samples above ~4,000 cells.
+    sc.pp.neighbors(work, n_pcs=40, random_state=SEED, transformer="sklearn")
     sc.tl.leiden(work, resolution=resolution, key_added=key, random_state=SEED,
                  flavor="igraph", n_iterations=2, directed=False)
     return work
@@ -84,8 +88,13 @@ def _score(adata: ad.AnnData, groups: pd.Series, markers: dict[str, list[str]]) 
     return per_cell.groupby(groups.values, observed=True).mean()
 
 
-def annotate(adata: ad.AnnData) -> tuple[ad.AnnData, dict]:
+def annotate(adata: ad.AnnData, drop_ambiguous: bool = False) -> tuple[ad.AnnData, dict]:
     """Cluster the cells and name every cluster from canonical markers.
+
+    With `drop_ambiguous`, used for the larger PBMC 10k sample, two kinds of
+    cluster are labelled "Excluded" instead: plasmacytoid dendritic cells (kept
+    out of training so that they stay an unseen type for the "I don't know"
+    test) and clusters scoring high for two lineages at once (likely doublets).
 
     Returns the labelled AnnData (log-normalised, with UMAP) and a dict with the
     cluster-level marker scores, for the report.
@@ -102,6 +111,21 @@ def annotate(adata: ad.AnnData) -> tuple[ad.AnnData, dict]:
     # expression is called T even when its NK score is higher.
     lineage[(lineage == "Natural killer cell") & (lineage_scores["T cell"] > 0)] = "T cell"
     labels = adata.obs["cluster"].map(lineage).astype(str)
+    excluded: dict[str, str] = {}
+    if drop_ambiguous:
+        pdc = _score(adata, adata.obs["cluster"], {"pDC": PDC_MARKERS})["pDC"]
+        # Lineages that legitimately share markers (NKT-like cells, intermediate
+        # monocytes, monocyte/DC) are not treated as doublets.
+        related = [{"T cell", "Natural killer cell"}, {"CD14+ monocyte", "CD16+ monocyte"},
+                   {"CD14+ monocyte", "Dendritic cell"}, {"CD16+ monocyte", "Dendritic cell"}]
+        for cl in lineage_scores.index:
+            ranked = lineage_scores.loc[cl].sort_values(ascending=False)
+            pair = set(ranked.index[:2])
+            if pdc[cl] > 2:
+                excluded[cl] = "plasmacytoid dendritic cells"
+            elif ranked.iloc[1] > 0.8 and pair not in related:
+                excluded[cl] = "two lineages at once (likely doublets)"
+        labels[adata.obs["cluster"].isin(list(excluded)).values] = "Excluded"
 
     # T cells: re-cluster on their own, then split helper vs cytotoxic.
     t_mask = (labels == "T cell").values
@@ -115,6 +139,9 @@ def annotate(adata: ad.AnnData) -> tuple[ad.AnnData, dict]:
                                 "CD4+ T cell"), index=t_scores.index)
     labels.loc[t.obs_names] = t_work.obs["t_cluster"].map(t_call).astype(str).values
 
-    adata.obs["cell_type"] = pd.Categorical(labels, categories=CELL_TYPES)
-    report = {"lineage_scores": lineage_scores, "t_subset_scores": t_scores}
+    adata.obs["cell_type"] = pd.Categorical(labels, categories=CELL_TYPES + ["Excluded"])
+    if not drop_ambiguous:
+        adata.obs["cell_type"] = adata.obs["cell_type"].cat.remove_unused_categories()
+    report = {"lineage_scores": lineage_scores, "t_subset_scores": t_scores,
+              "excluded_clusters": excluded}
     return adata, report

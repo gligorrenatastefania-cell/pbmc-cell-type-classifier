@@ -15,7 +15,7 @@ jobs:
           python-version: "3.13"
           cache: pip
       - run: pip install -r requirements.txt
-      - run: python -m pytest -q tests/test_units.py
+      - run: python -m pytest -q tests/test_units.py tests/test_predictor.py
 
   reproduce:
     # Re-runs the whole analysis from the public data and checks that every
@@ -31,5 +31,7 @@ jobs:
           cache: pip
       - run: pip install -r requirements.txt
       - run: cp results/metrics.json /tmp/committed_metrics.json
+      - run: cp results/metrics_part2.json /tmp/committed_metrics_part2.json
       - run: make all
       - run: python scripts/compare_metrics.py /tmp/committed_metrics.json results/metrics.json
+      - run: python scripts/compare_metrics.py /tmp/committed_metrics_part2.json results/metrics_part2.json

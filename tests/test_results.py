@@ -32,3 +32,15 @@ def test_unknown_option_helps(m):
     u = m["unknown_option"]
     assert u["unseen_type_flagged_unknown"] > u["known_type_flagged_unknown"]
     assert u["accuracy_on_accepted_known_cells"] > u["accuracy_on_rejected_known_cells"]
+
+
+METRICS2 = METRICS.parent / "metrics_part2.json"
+
+
+def test_part2_more_data_helps():
+    if not METRICS2.exists():
+        pytest.skip("run `make notebook` first")
+    m2 = __import__("json").loads(METRICS2.read_text())
+    a = m2["A_more_data"]
+    assert a["test_accuracy"] > a["test_accuracy_pbmc3k_model"]
+    assert m2["D_final_model"]["agreement_saved_vs_memory"] > 0.999
