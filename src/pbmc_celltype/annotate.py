@@ -22,7 +22,6 @@ LINEAGE_MARKERS: dict[str, list[str]] = {
     "Dendritic cell": ["FCER1A", "CLEC10A", "CD1C"],
     "Megakaryocyte": ["PPBP", "PF4", "GP9"],
 }
-PDC_MARKERS = ["LILRA4", "IL3RA", "CLEC4C"]
 T_SUBSET_MARKERS: dict[str, list[str]] = {
     "CD4+ T cell": ["IL7R", "CCR7", "LDHB"],
     "Cytotoxic T cell": ["CD8A", "CD8B", "NKG7", "GZMA", "CCL5"],
@@ -113,7 +112,10 @@ def annotate(adata: ad.AnnData, drop_ambiguous: bool = False) -> tuple[ad.AnnDat
     labels = adata.obs["cluster"].map(lineage).astype(str)
     excluded: dict[str, str] = {}
     if drop_ambiguous:
-        pdc = _score(adata, adata.obs["cluster"], {"pDC": PDC_MARKERS})["pDC"]
+        # pDC cluster: most of its cells express the pDC-specific receptor LILRA4.
+        lilra4 = (np.asarray((adata[:, "LILRA4"].X > 0).todense()).ravel()
+                  if "LILRA4" in adata.var_names else np.zeros(adata.n_obs, bool))
+        pdc_share = pd.Series(lilra4).groupby(adata.obs["cluster"].values, observed=True).mean()
         # Lineages that legitimately share markers (NKT-like cells, intermediate
         # monocytes, monocyte/DC) are not treated as doublets.
         related = [{"T cell", "Natural killer cell"}, {"CD14+ monocyte", "CD16+ monocyte"},
@@ -121,7 +123,7 @@ def annotate(adata: ad.AnnData, drop_ambiguous: bool = False) -> tuple[ad.AnnDat
         for cl in lineage_scores.index:
             ranked = lineage_scores.loc[cl].sort_values(ascending=False)
             pair = set(ranked.index[:2])
-            if pdc[cl] > 2:
+            if pdc_share.get(cl, 0) > 0.5:
                 excluded[cl] = "plasmacytoid dendritic cells"
             elif ranked.iloc[1] > 0.8 and pair not in related:
                 excluded[cl] = "two lineages at once (likely doublets)"
@@ -145,3 +147,49 @@ def annotate(adata: ad.AnnData, drop_ambiguous: bool = False) -> tuple[ad.AnnDat
     report = {"lineage_scores": lineage_scores, "t_subset_scores": t_scores,
               "excluded_clusters": excluded}
     return adata, report
+
+
+# Finer subtypes, found by re-clustering each parent type on its own.
+FINE_MARKERS: dict[str, dict[str, list[str]]] = {
+    "CD4+ T cell": {"CD4 naive T": ["CCR7", "SELL", "LEF1", "TCF7"],
+                    "CD4 memory T": ["S100A4", "ANXA1", "GPR183", "IL7R"],
+                    "Regulatory T": ["FOXP3", "IL2RA", "CTLA4", "RTKN2"]},
+    "Cytotoxic T cell": {"CD8 naive T": ["CCR7", "SELL", "LEF1", "CD8B"],
+                         "CD8 effector/memory T": ["GZMH", "GZMB", "GZMK", "NKG7"]},
+    "B cell": {"B naive": ["IGHD", "TCL1A", "FCER2", "IL4R"],
+               "B memory": ["CD27", "AIM2", "TNFRSF13B", "IGHA1"]},
+}
+# Rare subtypes are only called when their markers clearly stand out.
+RARE_SUBTYPES = {"Regulatory T"}
+
+
+def annotate_fine(adata: ad.AnnData) -> tuple[pd.Series, dict]:
+    """Split T and B cells of an `annotate`d sample into finer subtypes.
+
+    Each parent type is re-clustered on its own; every sub-cluster gets the subtype
+    whose markers score highest (a rare subtype needs a z-score above 1).
+    Other cell types keep their broad label.
+    """
+    fine = adata.obs["cell_type"].astype(str).copy()
+    scores = {}
+    for parent, subtypes in FINE_MARKERS.items():
+        part = adata[adata.obs["cell_type"] == parent].copy()
+        sc.pp.highly_variable_genes(part, n_top_genes=2000)
+        work = part[:, part.var["highly_variable"]].copy()
+        sc.pp.scale(work, max_value=10)
+        sc.tl.pca(work, n_comps=30, random_state=SEED)
+        sc.pp.neighbors(work, n_pcs=20, random_state=SEED, transformer="sklearn")
+        sc.tl.leiden(work, resolution=1.5, key_added="sub", random_state=SEED,
+                     flavor="igraph", n_iterations=2, directed=False)
+        s = _score(part, work.obs["sub"], subtypes)
+
+        def call(row):
+            for rare in RARE_SUBTYPES & set(row.index):
+                if row[rare] > 1.0:
+                    return rare
+            return row.drop(list(RARE_SUBTYPES & set(row.index))).idxmax()
+
+        calls = s.apply(call, axis=1)
+        fine.loc[part.obs_names] = work.obs["sub"].map(calls).astype(str).values
+        scores[parent] = s
+    return fine, scores

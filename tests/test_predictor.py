@@ -11,7 +11,7 @@ ROOT = Path(__file__).resolve().parents[1]
 
 @pytest.fixture(scope="module")
 def result():
-    model = Predictor.load(ROOT / "models")
+    model = Predictor.load()
     example = ad.read_h5ad(ROOT / "app" / "example_pbmc_500cells.h5ad")
     return model, model.predict(example)
 

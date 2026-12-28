@@ -5,6 +5,7 @@ igraph==1.0.0
 ipykernel==7.4.0
 jupytext==1.19.8
 leidenalg==0.12.0
+lightning==2.6.6
 matplotlib==3.11.2
 nbconvert==7.18.0
 numba==0.68.1
@@ -16,5 +17,7 @@ rdata==1.1.0
 scanpy==1.11.4
 scikit-learn==1.10.0
 scipy==1.18.1
+scvi-tools==1.5.3
 seaborn==0.13.2
+torch==2.16.0
 umap-learn==0.6.1

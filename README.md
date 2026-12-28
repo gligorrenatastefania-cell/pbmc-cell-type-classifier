@@ -23,6 +23,7 @@ automatically, then asks the questions that matter before anyone should trust it
 4. Can anyone **re-run everything** and get the same numbers?
 5. How does it compare with an **established tool** (CellTypist)?
 6. Can it be made better, and which ideas do **not** work?
+7. Does it hold up on **patients**, against **deep learning**, on **finer cell types**?
 
 ## Results at a glance
 
@@ -35,15 +36,30 @@ automatically, then asks the questions that matter before anyone should trust it
 | Reproducible? | One command rebuilds everything from public data; an automatic check reruns it on every change |
 | Versus CellTypist (on these 8 broad types) | First model 76% vs CellTypist 69-72%; but CellTypist recognises rare types this model cannot |
 | Ideas that did **not** help | Training on many technologies (same average); a distance-based "I don't know" (worse) |
+| Blood from lupus patients | Clearly harder: about **67–71%** for this model and **51–52%** for CellTypist; interferon stimulation is not the main cause |
+| Deep learning (scANVI) | About the same on the 7 technologies (**84.3%** vs **83.0%**), better on the lupus patients (**74.3%** vs **69.0%**), much slower |
+| Finer cell types (12) | **95.0%** inside the training sample; separating naive from memory CD4+ T cells on another study's labels is hard for both tools |
+| One big sample or several smaller ones? | Four smaller samples pooled to the same size do at least as well (**83.0–84.2%** vs **82.9%**) |
 
 Every number in this README is produced by the notebooks and stored in
-[`results/metrics.json`](results/metrics.json) and
-[`results/metrics_part2.json`](results/metrics_part2.json); none is typed by hand.
+[`results/metrics.json`](results/metrics.json),
+[`results/metrics_part2.json`](results/metrics_part2.json) and
+[`results/metrics_part3.json`](results/metrics_part3.json).
 
 ## Try it
 
-A small web app lets you upload your own data and get a cell type for every cell, with a
-confidence score and a downloadable table:
+**From the command line**, after installing the package:
+
+```bash
+pip install git+https://github.com/gligorrenatastefania-cell/pbmc-cell-type-classifier
+pbmc-celltype predict my_sample_filtered_feature_bc_matrix.h5 -o cell_types.csv
+```
+
+The input can be a 10x Genomics `.h5` file, a 10x folder (`matrix.mtx`, `genes.tsv`,
+`barcodes.tsv`) or an AnnData `.h5ad` file with raw counts. The output has, for every cell,
+the predicted type, the model's confidence and the final call (the type, or *Unknown*).
+
+**In a web app** that lets you upload a file and download the result:
 
 ```bash
 pip install -r app/requirements.txt
@@ -58,6 +74,8 @@ The app includes an example file (500 cells), so it can be tried without any dat
 |---|---|---|
 | Training, first model | [10x Genomics PBMC 3k](https://cf.10xgenomics.com/samples/cell-exp/1.1.0/pbmc3k/pbmc3k_filtered_gene_bc_matrices.tar.gz): 2,700 blood cells from one healthy donor | This project, from known marker genes |
 | Training, improved model | [10x Genomics PBMC 10k (v3)](https://cf.10xgenomics.com/samples/cell-exp/3.0.0/pbmc_10k_v3/pbmc_10k_v3_filtered_feature_bc_matrix.h5): ~11,800 cells, newer chemistry | This project, same method |
+| Training, sample comparison | Three more 10x Genomics blood samples: [PBMC 6k (v1)](https://cf.10xgenomics.com/samples/cell-exp/1.1.0/pbmc6k/pbmc6k_filtered_gene_bc_matrices.tar.gz), [PBMC 8k (v2)](https://cf.10xgenomics.com/samples/cell-exp/2.1.0/pbmc8k/pbmc8k_filtered_gene_bc_matrices.tar.gz), [PBMC 5k (v3)](https://cf.10xgenomics.com/samples/cell-exp/3.0.2/5k_pbmc_v3/5k_pbmc_v3_filtered_feature_bc_matrix.h5) | This project, same method |
+| Test, patients | Kang et al. 2018, *Nature Biotechnology* 36:89 ([GEO GSE96583](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE96583)), via the `ifnb` SeuratData package: blood cells from 8 lupus patients, untreated and stimulated with interferon-beta | The Seurat team |
 | Test | Ding et al. 2020, *Nature Biotechnology* 38:737 ([GEO GSE132044](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE132044)): blood cells measured with 7 technologies (Smart-seq2, CEL-Seq2, Drop-seq, inDrops, Seq-Well, 10x Chromium v2 and v3) | The study's own authors, independently of this project |
 
 All data is public and is downloaded automatically; none is stored in this repository.
@@ -93,7 +111,27 @@ keeps only what works:
   confidence (AUC 0.74 vs 0.87), because cells from another technology look "far" even
   when their type is familiar. **Not kept.**
 
-The improved model is saved as plain numbers in [`models/`](models) and used by the app.
+The improved model is saved as plain numbers in
+[`src/pbmc_celltype/model_files/`](src/pbmc_celltype/model_files) and used by the app and
+the command line.
+
+**Part 3** ([notebook](notebooks/03_harder_tests.ipynb)) runs four harder tests:
+
+- **Patients.** On blood from lupus patients accuracy drops to about 67–71% (CellTypist:
+  51–52%). Untreated and interferon-stimulated cells score about the same, so the problem is
+  the samples, not the stimulation. Classical monocytes are often called CD16+ monocytes, and
+  low-information cells fall back to "CD4+ T cell".
+- **Deep learning.** scANVI, trained on the same cells and genes, matches the simple model on
+  the 7 technologies (84.3% vs 83.0%) and does better on the patients (74.3% vs 69.0%),
+  at the cost of a neural network and much longer training. Its recommended query step
+  (scArches) made it worse here (74.6%).
+- **Finer types.** 12 types, including naive and memory T and B cells and regulatory T cells:
+  95.0% in cross-validation. On another study's labels, telling naive from memory CD4+ T
+  cells is hard for both tools (67.3% for this model, 58.5% for CellTypist), and they err
+  in opposite directions. MAIT cells could not be labelled reliably and were dropped.
+- **Samples.** Four smaller samples pooled and cut to the size of PBMC 10k reach 83.0–84.2%
+  (three random cuts) against 82.9% for PBMC 10k alone; single samples range from 75.8%
+  to 83.5%.
 
 ## What I learned (and the limits)
 
@@ -109,8 +147,12 @@ The improved model is saved as plain numbers in [`models/`](models) and used by 
 - **Beating CellTypist here is not a general claim.** The test uses exactly the 8 broad
   types this model was built for, while CellTypist predicts ~100 detailed types that had
   to be grouped. CellTypist is the better choice when rare or detailed types matter.
-- **Two donors only.** The test data comes from two blood samples; results on other
-  people, diseases or tissues are not known.
+- **Healthy is not sick.** On lupus patients both tools lose a lot of accuracy. A model must
+  be checked on the kind of samples it will be used on.
+- **Deep learning is not automatically better.** scANVI helped on the patients but not on
+  healthy blood, for far more computing time.
+- **Few donors.** The healthy test data comes from two blood samples and the patient data
+  from 8 people; results on other diseases or tissues are not known.
 
 ## Glossary
 
@@ -127,26 +169,31 @@ The improved model is saved as plain numbers in [`models/`](models) and used by 
 | Balanced accuracy | Accuracy averaged over cell types, so rare types count as much as common ones |
 | AUC | How well a score separates two groups: 1.0 perfect, 0.5 no better than chance |
 | Doublet | Two cells accidentally measured as one; they look like a mix of two cell types |
+| Interferon | A signalling protein the body releases against viruses; it switches on hundreds of genes in immune cells |
+| Lupus | An autoimmune disease in which the immune system attacks the body's own tissues |
+| Naive / memory cell | A T or B cell that has not yet met its target / one that has, and responds faster the next time |
+| scANVI | A deep-learning (neural network) method for single-cell data that can predict cell types |
 
 ## Reproduce
 
 ```bash
 python -m venv .venv && source .venv/bin/activate
 make install      # exact package versions, Python 3.13
-make all          # downloads ~110 MB of public data, runs both notebooks (~10 min) and the tests
+make all          # downloads ~200 MB of public data, runs the 3 notebooks and the tests (about 1 hour on 4 CPUs, mostly scANVI training)
 ```
 
 On every change pushed to GitHub, an automatic check (GitHub Actions) runs the tests, then
 re-runs the whole analysis from the public data and fails if any result moves by more than
-2%. The one exception is CellTypist's majority-voting scores, allowed 5%: that step groups
+2%. Two exceptions are allowed 5%: CellTypist's majority-voting scores (that step groups
 cells internally in a way that depends on the computer's processor, and moved by up to 2.5
-points on GitHub's machines.
+points on GitHub's machines) and scANVI (neural-network training also depends on the
+processor).
 
 ```
-├── notebooks/            Part 1 and Part 2 (executed, with all outputs)
-├── src/pbmc_celltype/    data download, labelling, model, evaluation, saved predictor
-├── models/               the final model as plain numbers (used by the app)
+├── notebooks/            Parts 1, 2 and 3 (executed, with all outputs)
+├── src/pbmc_celltype/    data download, labelling, model, evaluation, saved model, command line
 ├── app/                  the web app and its example file
+├── pyproject.toml        makes the project installable with pip
 ├── results/              all numbers (metrics*.json), tables and figures
 ├── tests/                automatic checks
 └── .github/workflows/    the automatic re-run on every change

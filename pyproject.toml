@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pbmc-celltype"
+version = "0.3.0"
+description = "Cell-type classifier for human blood (PBMC) single-cell RNA-seq"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "LicenseRef-All-Rights-Reserved"
+license-files = ["LICENSE"]
+authors = [{ name = "Renata Gligor" }]
+dependencies = ["anndata", "numpy", "pandas", "scipy", "scanpy", "scikit-learn", "h5py"]
+
+[project.scripts]
+pbmc-celltype = "pbmc_celltype.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+pbmc_celltype = ["model_files/*"]

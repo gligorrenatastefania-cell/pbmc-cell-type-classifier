@@ -292,14 +292,14 @@ plt.savefig(FIG / "09_unknown_rules.png"); plt.show()
 # ## D. Final model for the demo app
 #
 # The PBMC 10k model with the confidence cut-off is saved as plain numbers
-# (`models/model.npz` + `models/model.json`, no pickle) and used by `app/streamlit_app.py`.
+# (`src/pbmc_celltype/model_files/`, no pickle) and used by `app/streamlit_app.py`.
 # A check below confirms the saved copy gives the same answers as the model in memory.
 
 # %%
 final = Predictor(genes=genes10k, classes=list(clf10k.classes_), coef=clf10k.coef_.astype(np.float32),
                   intercept=clf10k.intercept_.astype(np.float32), threshold=conf_cut)
-final.save(ROOT / "models")
-reloaded = Predictor.load(ROOT / "models").predict(test)
+final.save()
+reloaded = Predictor.load().predict(test)
 same = (reloaded["cell_type"].values == pred10k).mean()
 print(f"saved model agrees with the in-memory model on {same:.2%} of test cells")
 assert same > 0.999

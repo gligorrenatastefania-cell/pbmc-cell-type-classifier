@@ -31,7 +31,7 @@ st.markdown(
 
 @st.cache_resource
 def load_model() -> Predictor:
-    return Predictor.load(ROOT / "models")
+    return Predictor.load()
 
 
 def read_upload(upload) -> ad.AnnData:

@@ -44,3 +44,14 @@ def test_part2_more_data_helps():
     a = m2["A_more_data"]
     assert a["test_accuracy"] > a["test_accuracy_pbmc3k_model"]
     assert m2["D_final_model"]["agreement_saved_vs_memory"] > 0.999
+
+
+METRICS3 = METRICS.parent / "metrics_part3.json"
+
+
+def test_part3_sections_present():
+    if not METRICS3.exists():
+        pytest.skip("run `make notebook` first")
+    m3 = __import__("json").loads(METRICS3.read_text())
+    assert {"A_patients", "B_deep_learning", "C_fine_types", "D_samples"} <= set(m3)
+    assert set(m3["A_patients"]) == {"control", "stimulated"}

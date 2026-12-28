@@ -1,6 +1,6 @@
 """A saved, dependency-light version of the final model, used by the demo app.
 
-The model is stored as plain numbers (`models/model.npz`) and a small JSON file,
+The model is stored as plain numbers (`model_files/model.npz`) and a small JSON file,
 not as a pickle, so it can be inspected and loaded safely.
 """
 from __future__ import annotations
@@ -15,7 +15,7 @@ import pandas as pd
 
 from .model import feature_matrix
 
-MODEL_DIR = Path(__file__).resolve().parents[2] / "models"
+MODEL_DIR = Path(__file__).resolve().parent / "model_files"
 
 
 @dataclass
