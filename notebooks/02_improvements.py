@@ -196,7 +196,8 @@ plt.savefig(FIG / "08_leave_one_technology_out.png"); plt.show()
 
 # %% [markdown]
 # **What this shows.** Training on many technologies helps most where the single-sample
-# model is weakest (Seq-Well, CEL-Seq2) but costs accuracy on the 10x v2 runs, and on
+# model is weakest (Seq-Well, CEL-Seq2) and on 10x v3, but costs accuracy on two of the
+# three 10x v2 runs and on Drop-seq, and on
 # average it is about the same as the PBMC 10k model alone (both about 83%), even with
 # the advantage of seeing the same people. On/off genes and mixing both training sets do not change the picture.
 # The honest conclusion is that a well-labelled, deep sample from one technology is

@@ -87,8 +87,8 @@ keeps only what works:
 - **More training data** (PBMC 10k): test accuracy rises from 76% to 83%, on every
   technology, most on the hardest one (Seq-Well: 48% to 65%). **Kept.**
 - **Training on many technologies** (each technology left out in turn): helps the weakest
-  technologies (Seq-Well 65% to 75%) but hurts the 10x ones; the average is unchanged at
-  about 83%. **Not kept.**
+  technologies (Seq-Well 65% to 75%) but hurts others (10x v2: 95% to 87%); the average is
+  unchanged at about 83%. **Not kept.**
 - **"I don't know" based on distance** from the training cells: worse than the model's own
   confidence (AUC 0.74 vs 0.87), because cells from another technology look "far" even
   when their type is familiar. **Not kept.**
