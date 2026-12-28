@@ -147,3 +147,38 @@ def load_ifnb(data_dir: Path = DATA_DIR) -> ad.AnnData:
     """Kang et al. 2018: PBMCs from 8 lupus patients, untreated (CTRL) or stimulated
     with interferon-beta (STIM), with the Seurat team's cell-type labels."""
     return _load_seuratdata("ifnb", "3.1.0", ["stim", "seurat_annotations"], data_dir)
+
+
+HAO_GEO = "https://ftp.ncbi.nlm.nih.gov/geo"
+HAO_FILES = {
+    "matrix": f"{HAO_GEO}/samples/GSM5008nnn/GSM5008740/suppl/GSM5008740_RNA_5P-matrix.mtx.gz",
+    "features": f"{HAO_GEO}/samples/GSM5008nnn/GSM5008740/suppl/GSM5008740_RNA_5P-features.tsv.gz",
+    "barcodes": f"{HAO_GEO}/samples/GSM5008nnn/GSM5008740/suppl/GSM5008740_RNA_5P-barcodes.tsv.gz",
+    "meta": f"{HAO_GEO}/series/GSE164nnn/GSE164378/suppl/GSE164378_sc.meta.data_5P.csv.gz",
+}
+
+
+def load_hao5p(data_dir: Path = DATA_DIR) -> ad.AnnData:
+    """Hao et al. 2021 (Cell), 5' part: 49,147 blood cells from 8 healthy donors.
+
+    The authors labelled every cell using its RNA *and* 228 surface proteins measured
+    with antibodies (CITE-seq), at three levels of detail (`celltype.l1/l2/l3`).
+    Raw RNA counts come from GEO GSE164378.
+    """
+    cache = data_dir / "hao5p.h5ad"
+    if cache.exists():
+        return ad.read_h5ad(cache)
+    folder = data_dir / "hao5p"
+    paths = {k: _download(u, folder / u.rsplit("/", 1)[1]) for k, u in HAO_FILES.items()}
+    from scipy.io import mmread
+    counts = sp.csr_matrix(mmread(str(paths["matrix"])).T.tocsr(), dtype=np.float32)
+    genes = pd.read_csv(paths["features"], header=None, sep="\t")[0].astype(str).values
+    cells = pd.read_csv(paths["barcodes"], header=None, sep="\t")[0].astype(str).values
+    meta = pd.read_csv(paths["meta"], index_col=0)
+    adata = ad.AnnData(counts, obs=pd.DataFrame(index=cells), var=pd.DataFrame(index=genes))
+    adata.var_names_make_unique()
+    adata = adata[adata.obs_names.isin(meta.index)].copy()
+    cols = ["donor", "time", "celltype.l1", "celltype.l2", "celltype.l3"]
+    adata.obs = meta.loc[adata.obs_names, cols].astype(str)
+    adata.write_h5ad(cache, compression="gzip")
+    return adata

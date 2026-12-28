@@ -20,10 +20,11 @@ jobs:
         run: |
           pip install .
           pbmc-celltype predict app/example_pbmc_500cells.h5ad -o /tmp/predictions.csv
+          pbmc-celltype predict app/example_pbmc_500cells.h5ad --model part2 -o /tmp/predictions_part2.csv
 
   reproduce:
     # Re-runs the whole analysis from the public data and checks that every
-    # number in results/metrics.json comes out the same.
+    # number in results/metrics*.json comes out the same.
     needs: unit-tests
     runs-on: ubuntu-latest
     timeout-minutes: 180
@@ -37,7 +38,9 @@ jobs:
       - run: cp results/metrics.json /tmp/committed_metrics.json
       - run: cp results/metrics_part2.json /tmp/committed_metrics_part2.json
       - run: cp results/metrics_part3.json /tmp/committed_metrics_part3.json
+      - run: cp results/metrics_part4.json /tmp/committed_metrics_part4.json
       - run: make all
       - run: python scripts/compare_metrics.py /tmp/committed_metrics.json results/metrics.json
       - run: python scripts/compare_metrics.py /tmp/committed_metrics_part2.json results/metrics_part2.json
       - run: python scripts/compare_metrics.py /tmp/committed_metrics_part3.json results/metrics_part3.json
+      - run: python scripts/compare_metrics.py /tmp/committed_metrics_part4.json results/metrics_part4.json

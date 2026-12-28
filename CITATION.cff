@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you refer to this work, please cite it as below."
+title: "Which immune cell is this? A tested, explainable PBMC cell-type classifier"
+authors:
+  - family-names: Gligor
+    given-names: Renata
+version: 0.4.0
+date-released: 2026-12-28
+repository-code: "https://github.com/gligorrenatastefania-cell/pbmc-cell-type-classifier"
+keywords:
+  - single-cell RNA-seq
+  - cell type annotation
+  - PBMC
+  - machine learning

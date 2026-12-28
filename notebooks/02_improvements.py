@@ -298,8 +298,8 @@ plt.savefig(FIG / "09_unknown_rules.png"); plt.show()
 # %%
 final = Predictor(genes=genes10k, classes=list(clf10k.classes_), coef=clf10k.coef_.astype(np.float32),
                   intercept=clf10k.intercept_.astype(np.float32), threshold=conf_cut)
-final.save()
-reloaded = Predictor.load().predict(test)
+final.save("part2")
+reloaded = Predictor.load("part2").predict(test)
 same = (reloaded["cell_type"].values == pred10k).mean()
 print(f"saved model agrees with the in-memory model on {same:.2%} of test cells")
 assert same > 0.999

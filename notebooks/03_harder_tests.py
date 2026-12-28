@@ -51,7 +51,7 @@ sc.settings.verbosity = 0
 plt.rcParams.update({"figure.dpi": 110, "savefig.bbox": "tight"})
 metrics: dict = {}
 
-final = Predictor.load()  # the Part 2 model (trained on PBMC 10k)
+final = Predictor.load("part2")  # the Part 2 model (trained on PBMC 10k)
 ding = data.load_pbmcsca()
 ding_type = ding.obs["CellType"].astype(str).values
 ding_known = np.isin(ding_type, an.CELL_TYPES)

@@ -24,6 +24,7 @@ automatically, then asks the questions that matter before anyone should trust it
 5. How does it compare with an **established tool** (CellTypist)?
 6. Can it be made better, and which ideas do **not** work?
 7. Does it hold up on **patients**, against **deep learning**, on **finer cell types**?
+8. What do **labels measured with proteins** say, and can the drop on patients be **fixed**?
 
 ## Results at a glance
 
@@ -36,15 +37,18 @@ automatically, then asks the questions that matter before anyone should trust it
 | Reproducible? | One command rebuilds everything from public data; an automatic check reruns it on every change |
 | Versus CellTypist (on these 8 broad types) | First model 76% vs CellTypist 69-72%; but CellTypist recognises rare types this model cannot |
 | Ideas that did **not** help | Training on many technologies (same average); a distance-based "I don't know" (worse) |
-| Blood from lupus patients | Clearly harder: about **67–71%** for this model and **51–52%** for CellTypist; interferon stimulation is not the main cause |
+| Blood from lupus patients | Clearly harder: about **67–71%** for this model and **51–52%** for CellTypist; interferon stimulation is not the main cause (fixed in Part 4, below) |
 | Deep learning (scANVI) | About the same on the 7 technologies (**84.3%** vs **83.0%**), better on the lupus patients (**74.3%** vs **69.0%**), much slower |
 | Finer cell types (12) | **95.0%** inside the training sample; separating naive from memory CD4+ T cells on another study's labels is hard for both tools |
 | One big sample or several smaller ones? | Four smaller samples pooled to the same size do at least as well (**83.0–84.2%** vs **82.9%**) |
+| Labels made with proteins (Hao 2021, 8 new donors, 49,147 cells) | **90%** (CellTypist **93%**); the model's "cytotoxic T cell" turns out to mean *T cells that kill*, so naive CD8+ T cells are called CD4+ |
+| A simple correction for each sample | Lupus patients from **69%** to **88%**, healthy test sets unchanged; this is now the default model |
 
 Every number in this README is produced by the notebooks and stored in
 [`results/metrics.json`](results/metrics.json),
-[`results/metrics_part2.json`](results/metrics_part2.json) and
-[`results/metrics_part3.json`](results/metrics_part3.json).
+[`results/metrics_part2.json`](results/metrics_part2.json),
+[`results/metrics_part3.json`](results/metrics_part3.json) and
+[`results/metrics_part4.json`](results/metrics_part4.json).
 
 ## Try it
 
@@ -58,6 +62,11 @@ pbmc-celltype predict my_sample_filtered_feature_bc_matrix.h5 -o cell_types.csv
 The input can be a 10x Genomics `.h5` file, a 10x folder (`matrix.mtx`, `genes.tsv`,
 `barcodes.tsv`) or an AnnData `.h5ad` file with raw counts. The output has, for every cell,
 the predicted type, the model's confidence and the final call (the type, or *Unknown*).
+
+The default model corrects each sample separately (Part 4), so give it **whole blood
+samples**, not sorted cells. If an `.h5ad` file holds several samples, say which column
+tells them apart: `--sample-column donor`. The older model without the correction is still
+available with `--model part2`.
 
 **In a web app** that lets you upload a file and download the result:
 
@@ -76,6 +85,7 @@ The app includes an example file (500 cells), so it can be tried without any dat
 | Training, improved model | [10x Genomics PBMC 10k (v3)](https://cf.10xgenomics.com/samples/cell-exp/3.0.0/pbmc_10k_v3/pbmc_10k_v3_filtered_feature_bc_matrix.h5): ~11,800 cells, newer chemistry | This project, same method |
 | Training, sample comparison | Three more 10x Genomics blood samples: [PBMC 6k (v1)](https://cf.10xgenomics.com/samples/cell-exp/1.1.0/pbmc6k/pbmc6k_filtered_gene_bc_matrices.tar.gz), [PBMC 8k (v2)](https://cf.10xgenomics.com/samples/cell-exp/2.1.0/pbmc8k/pbmc8k_filtered_gene_bc_matrices.tar.gz), [PBMC 5k (v3)](https://cf.10xgenomics.com/samples/cell-exp/3.0.2/5k_pbmc_v3/5k_pbmc_v3_filtered_feature_bc_matrix.h5) | This project, same method |
 | Test, patients | Kang et al. 2018, *Nature Biotechnology* 36:89 ([GEO GSE96583](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE96583)), via the `ifnb` SeuratData package: blood cells from 8 lupus patients, untreated and stimulated with interferon-beta | The Seurat team |
+| Test, protein-based labels | Hao et al. 2021, *Cell* 184:3573 ([GEO GSE164378](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE164378), 5' part): 49,147 blood cells from 8 healthy donors, measured with 10x Genomics' 5' kit together with 228 surface proteins (CITE-seq) | The study's authors, using RNA **and** proteins |
 | Test | Ding et al. 2020, *Nature Biotechnology* 38:737 ([GEO GSE132044](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE132044)): blood cells measured with 7 technologies (Smart-seq2, CEL-Seq2, Drop-seq, inDrops, Seq-Well, 10x Chromium v2 and v3) | The study's own authors, independently of this project |
 
 All data is public and is downloaded automatically; none is stored in this repository.
@@ -112,8 +122,7 @@ keeps only what works:
   when their type is familiar. **Not kept.**
 
 The improved model is saved as plain numbers in
-[`src/pbmc_celltype/model_files/`](src/pbmc_celltype/model_files) and used by the app and
-the command line.
+[`src/pbmc_celltype/model_files/`](src/pbmc_celltype/model_files) (`part2`).
 
 **Part 3** ([notebook](notebooks/03_harder_tests.ipynb)) runs four harder tests:
 
@@ -133,6 +142,36 @@ the command line.
   (three random cuts) against 82.9% for PBMC 10k alone; single samples range from 75.8%
   to 83.5%.
 
+**Part 4** ([notebook](notebooks/04_better_labels_and_patients.ipynb)) works on what
+Part 3 left open:
+
+- **Labels made with proteins.** On Hao et al.'s 8 donors, labelled with RNA and 228
+  surface proteins, the model is right on 90% of cells (CellTypist 93%). The errors are
+  instructive: the model's "cytotoxic T cell" class was defined by killing genes, so 90% of
+  naive CD8+ T cells (which do not kill yet) are called CD4+, and a third of effector-memory
+  CD4+ T cells (which do) are called cytotoxic. The model learned exactly the rule it was
+  given; **the labels were the limit**.
+- **Training on protein-based labels** (4 Hao donors) raises accuracy on held-out Hao
+  donors (92% to 96%) and on the lupus patients (69% to 87%), but **lowers** it on the
+  7 technologies (83% to 80%), whose labels were made from RNA. Accuracy depends on whose
+  definition of a cell type is used as the answer key. On fine subtypes, the Hao-trained
+  model gets 89% of 7 T and B subtypes right on held-out donors, against 75% for the Part 3
+  model and 78% for CellTypist.
+- **A correction for each sample.** For every gene, its average over the cells of the same
+  sample is subtracted, in training and in new data, so the model reads how a cell differs
+  from the rest of its sample. On lupus patients accuracy rises from **69% to 88%**; on the
+  two healthy test sets it does not change (82.8% vs 83.0%; 89.8% vs 89.8%). It still helps
+  when 80% of the monocytes or of the T cells are removed, and works on samples of 200
+  cells. It assumes a normal mix of blood cells, so it is not meant for sorted cells.
+  **Kept: this is the default model (`part4`) used by the app and the command line.**
+- **Two ideas that did not work:** self-training on the new sample (no change) and a
+  separate "I don't know" cut-off per cell type (worse on all three test sets).
+- **Why classical monocytes looked like CD16+ ones on the patients:** their typical genes
+  (LYZ, S100A9, S100A12) were weaker, handling-stress genes (FOS, DUSP1) that were strong in
+  the training sample were nearly absent, and interferon genes and FCGR3A (the gene for CD16)
+  were stronger. All are whole-sample shifts; with the correction these cells go from 42% to
+  92% correct.
+
 ## What I learned (and the limits)
 
 - **Testing on the same kind of data flatters a model.** 97% inside one sample became 76%
@@ -151,8 +190,12 @@ the command line.
   be checked on the kind of samples it will be used on.
 - **Deep learning is not automatically better.** scANVI helped on the patients but not on
   healthy blood, for far more computing time.
-- **Few donors.** The healthy test data comes from two blood samples and the patient data
-  from 8 people; results on other diseases or tissues are not known.
+- **"Accuracy" depends on the answer key.** The same model scores differently against
+  RNA-based and protein-based labels, because the labs define some cell types differently.
+- **Simple fixes can beat big models.** One line of arithmetic per sample did more for the
+  patients (69% to 88%) than deep learning (69% to 74%).
+- **Few donors.** The test data comes from 2 + 8 healthy donors and 8 patients; results on
+  other diseases or tissues are not known.
 
 ## Glossary
 
@@ -173,13 +216,15 @@ the command line.
 | Lupus | An autoimmune disease in which the immune system attacks the body's own tissues |
 | Naive / memory cell | A T or B cell that has not yet met its target / one that has, and responds faster the next time |
 | scANVI | A deep-learning (neural network) method for single-cell data that can predict cell types |
+| CITE-seq | A technique that measures, in the same cell, gene activity (RNA) and surface proteins (with antibodies tagged with DNA barcodes) |
+| Per-sample correction | Subtracting each gene's average over a sample, so that what is left is how each cell differs from the rest of its sample |
 
 ## Reproduce
 
 ```bash
 python -m venv .venv && source .venv/bin/activate
 make install      # exact package versions, Python 3.13
-make all          # downloads ~200 MB of public data, runs the 3 notebooks and the tests (about 1 hour on 4 CPUs, mostly scANVI training)
+make all          # downloads ~420 MB of public data, runs the 4 notebooks and the tests (about 1 hour on 4 CPUs, mostly scANVI training)
 ```
 
 On every change pushed to GitHub, an automatic check (GitHub Actions) runs the tests, then
@@ -190,7 +235,7 @@ points on GitHub's machines) and scANVI (neural-network training also depends on
 processor).
 
 ```
-├── notebooks/            Parts 1, 2 and 3 (executed, with all outputs)
+├── notebooks/            Parts 1 to 4 (executed, with all outputs)
 ├── src/pbmc_celltype/    data download, labelling, model, evaluation, saved model, command line
 ├── app/                  the web app and its example file
 ├── pyproject.toml        makes the project installable with pip
@@ -198,6 +243,10 @@ processor).
 ├── tests/                automatic checks
 └── .github/workflows/    the automatic re-run on every change
 ```
+
+## How to cite
+
+See [CITATION.cff](CITATION.cff) (GitHub shows a "Cite this repository" button).
 
 ## License
 
