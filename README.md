@@ -267,10 +267,10 @@ make external
 
 On every change pushed to GitHub, an automatic check (GitHub Actions) runs the tests, then
 re-runs Parts 1 to 4 from the public data and fails if any result moves by more than
-2%. Two exceptions are allowed 5%: CellTypist's majority-voting scores (that step groups
-cells internally in a way that depends on the computer's processor, and moved by up to 2.5
-points on GitHub's machines) and scANVI (neural-network training also depends on the
-processor).
+2%. Three exceptions are allowed 5%, because they depend on the computer's processor:
+CellTypist's majority-voting scores (moved by up to 2.5 points on GitHub's machines),
+scANVI (neural-network training), and Part 4's per-type accuracy on the lupus patients
+(natural killer cells came out at 81.9% on some machines and 84.3% on others).
 
 ```
 ├── notebooks/            Parts 1 to 5 (executed, with all outputs)
