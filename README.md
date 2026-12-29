@@ -70,7 +70,7 @@ the predicted type, the model's confidence and the final call (the type, or *Unk
 
 An optional model, `--model part4`, corrects each sample separately. Use it only on whole
 blood samples with a usual mix of cells, never on sorted cells, and compare it with the default:
-it helps on some datasets and hurts on others (Part 5). If an `.h5ad` file holds several
+it helps on some datasets and fails when one cell type fills the sample (Part 5). If an `.h5ad` file holds several
 samples, say which column tells them apart: `--sample-column donor`.
 
 **In a web app** that lets you upload a file and download the result:
@@ -81,6 +81,8 @@ streamlit run app/streamlit_app.py
 ```
 
 The app includes an example file (500 cells), so it can be tried without any data.
+
+![The web app on the example file](docs/app_screenshot.png)
 
 ## The data
 
