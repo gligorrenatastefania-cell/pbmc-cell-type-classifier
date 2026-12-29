@@ -5,6 +5,7 @@ authors:
   - family-names: Gligor
     given-names: Renata
 version: 0.4.1
+doi: 10.5281/zenodo.25743570
 date-released: 2026-12-29
 repository-code: "https://github.com/gligorrenatastefania-cell/pbmc-cell-type-classifier"
 keywords:

@@ -1,5 +1,7 @@
 # Which immune cell is this?
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25743570.svg)](https://doi.org/10.5281/zenodo.25743570)
+
 **A machine-learning model that looks at the genes active in a single blood cell and says
 what kind of immune cell it is, tested honestly on data from other labs and other
 technologies, with an "I don't know" answer when it is unsure.**
@@ -246,7 +248,11 @@ processor).
 
 ## How to cite
 
-See [CITATION.cff](CITATION.cff) (GitHub shows a "Cite this repository" button).
+Gligor, R. (2026). *Which immune cell is this? A tested, explainable PBMC cell-type
+classifier.* Zenodo. https://doi.org/10.5281/zenodo.25743570
+
+This DOI always leads to the newest archived version. GitHub also shows a
+"Cite this repository" button, based on [CITATION.cff](CITATION.cff).
 
 ## License
 
