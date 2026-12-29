@@ -1,0 +1,928 @@
+gene,type,rival,healthy
+ADTRP,CD4+ T cell,Cytotoxic T cell,1.34
+ANK3,CD4+ T cell,Cytotoxic T cell,1.167
+AP3M2,CD4+ T cell,Cytotoxic T cell,1.338
+AQP3,CD4+ T cell,Cytotoxic T cell,1.251
+CCR7,CD4+ T cell,B cell,1.258
+CD28,CD4+ T cell,Cytotoxic T cell,1.118
+CD40LG,CD4+ T cell,Cytotoxic T cell,1.449
+FHIT,CD4+ T cell,Cytotoxic T cell,1.386
+ICOS,CD4+ T cell,Cytotoxic T cell,1.047
+IL6ST,CD4+ T cell,CD14+ monocyte,1.029
+INPP4B,CD4+ T cell,Cytotoxic T cell,1.376
+MAL,CD4+ T cell,Cytotoxic T cell,1.884
+RTKN2,CD4+ T cell,Cytotoxic T cell,1.181
+SUSD3,CD4+ T cell,B cell,1.018
+TBC1D4,CD4+ T cell,Cytotoxic T cell,1.204
+TRAT1,CD4+ T cell,Cytotoxic T cell,1.345
+TSHZ2,CD4+ T cell,B cell,2.097
+CD8A,Cytotoxic T cell,Natural killer cell,2.291
+CD8B,Cytotoxic T cell,CD4+ T cell,2.364
+ABCB4,B cell,Natural killer cell,1.619
+ADAM19,B cell,CD4+ T cell,1.556
+ADAM28,B cell,CD14+ monocyte,2.965
+ADK,B cell,CD4+ T cell,1.512
+AFF3,B cell,CD4+ T cell,3.425
+AGPAT5,B cell,CD4+ T cell,1.072
+AIM2,B cell,CD14+ monocyte,1.533
+AP1S3,B cell,Natural killer cell,1.041
+ARHGAP24,B cell,CD14+ monocyte,1.73
+BACE2,B cell,Natural killer cell,1.813
+BACH2,B cell,CD4+ T cell,1.373
+BANK1,B cell,CD14+ monocyte,4.962
+BCL11A,B cell,CD14+ monocyte,2.119
+BCL7A,B cell,CD4+ T cell,2.656
+BEND5,B cell,CD4+ T cell,1.096
+BLK,B cell,Cytotoxic T cell,3.313
+BLNK,B cell,CD14+ monocyte,2.736
+BTLA,B cell,CD4+ T cell,1.697
+C16orf74,B cell,CD14+ monocyte,1.54
+CAMK1D,B cell,CD14+ monocyte,1.06
+CAMK2D,B cell,CD14+ monocyte,1.205
+CCDC191,B cell,CD4+ T cell,1.566
+CCDC32,B cell,Natural killer cell,1.13
+CCDC50,B cell,CD14+ monocyte,1.768
+CD19,B cell,Cytotoxic T cell,3.031
+CD200,B cell,CD4+ T cell,1.363
+CD22,B cell,CD14+ monocyte,4.024
+CD37,B cell,CD14+ monocyte,1.877
+CD40,B cell,CD14+ monocyte,2.509
+CD72,B cell,Natural killer cell,1.982
+CD74,B cell,CD14+ monocyte,1.096
+CD79A,B cell,Cytotoxic T cell,5.818
+CD79B,B cell,Natural killer cell,3.803
+CD82,B cell,CD4+ T cell,1.139
+CDCA7L,B cell,CD4+ T cell,1.905
+CDK14,B cell,CD14+ monocyte,1.576
+CHD7,B cell,CD4+ T cell,1.009
+CLECL1P,B cell,CD14+ monocyte,1.641
+CNR2,B cell,Natural killer cell,1.607
+CNTNAP2,B cell,Natural killer cell,1.656
+COBLL1,B cell,CD4+ T cell,3.623
+COL19A1,B cell,Cytotoxic T cell,2.491
+COL4A4,B cell,Natural killer cell,1.073
+CPNE5,B cell,CD14+ monocyte,2.14
+CR2,B cell,CD4+ T cell,1.073
+DENND5B,B cell,CD14+ monocyte,2.099
+DERL3,B cell,Natural killer cell,1.423
+DMXL1,B cell,CD14+ monocyte,1.226
+DSP,B cell,CD14+ monocyte,1.363
+E2F5,B cell,Natural killer cell,1.751
+EAF2,B cell,CD14+ monocyte,1.722
+EBF1,B cell,Cytotoxic T cell,3.209
+ENSG00000227486.4,B cell,CD4+ T cell,1.093
+ENSG00000250850.3,B cell,Cytotoxic T cell,1.398
+ENSG00000257275.6,B cell,Cytotoxic T cell,1.641
+EZR,B cell,Cytotoxic T cell,1.163
+FADS3,B cell,Cytotoxic T cell,1.215
+FAM111B,B cell,Cytotoxic T cell,1.547
+FAM30A,B cell,Cytotoxic T cell,3.123
+FAM3C,B cell,Natural killer cell,1.096
+FCER2,B cell,CD14+ monocyte,3.365
+FCRL1,B cell,Cytotoxic T cell,3.831
+FCRL2,B cell,Cytotoxic T cell,3.162
+FCRL5,B cell,CD14+ monocyte,3.153
+FCRLA,B cell,CD14+ monocyte,3.252
+GGA2,B cell,Cytotoxic T cell,1.555
+GNG7,B cell,CD14+ monocyte,3.013
+GUCD1,B cell,CD14+ monocyte,1.111
+HIP1R,B cell,Natural killer cell,1.319
+HLA-DOA,B cell,CD14+ monocyte,1.783
+HLA-DOB,B cell,CD14+ monocyte,2.955
+HLA-DQA1,B cell,CD14+ monocyte,1.494
+HRK,B cell,CD14+ monocyte,1.429
+HVCN1,B cell,CD14+ monocyte,1.576
+IFT57,B cell,CD4+ T cell,2.128
+IL4R,B cell,CD4+ T cell,1.408
+IRF8,B cell,CD14+ monocyte,1.092
+ITM2C,B cell,CD4+ T cell,1.037
+ITPR1,B cell,CD14+ monocyte,1.317
+JCHAIN,B cell,Natural killer cell,4.095
+KHDRBS2,B cell,CD14+ monocyte,1.302
+KIAA0040,B cell,CD4+ T cell,1.21
+KLHL14,B cell,Cytotoxic T cell,1.54
+LARGE2,B cell,Cytotoxic T cell,1.1
+LINC00494,B cell,CD14+ monocyte,1.152
+LINC00926,B cell,Natural killer cell,4.471
+LINC01480,B cell,CD4+ T cell,1.05
+LINC01781,B cell,Cytotoxic T cell,2.615
+LINC01857,B cell,CD14+ monocyte,2.218
+LINC02397,B cell,Natural killer cell,2.683
+LINC02422,B cell,Natural killer cell,1.101
+MACROD2,B cell,Natural killer cell,1.805
+MEF2C,B cell,CD14+ monocyte,1.345
+MICAL3,B cell,CD4+ T cell,1.754
+MS4A1,B cell,Cytotoxic T cell,5.895
+MZB1,B cell,Natural killer cell,2.37
+NCOA3,B cell,CD14+ monocyte,1.217
+NEK8,B cell,Natural killer cell,1.151
+NIBAN3,B cell,CD14+ monocyte,4.139
+NUP88,B cell,Natural killer cell,1.114
+ORAI2,B cell,CD14+ monocyte,1.076
+OSBPL10,B cell,CD4+ T cell,2.014
+P2RX5,B cell,Cytotoxic T cell,3.313
+PAWR,B cell,Natural killer cell,1.999
+PAX5,B cell,CD14+ monocyte,3.973
+PCDH9,B cell,Natural killer cell,2.601
+PDLIM1,B cell,Natural killer cell,2.306
+PEG10,B cell,Cytotoxic T cell,1.124
+PKIG,B cell,CD4+ T cell,2.743
+PLEKHG1,B cell,CD4+ T cell,2.342
+PLPP5,B cell,Natural killer cell,2.681
+PNOC,B cell,CD14+ monocyte,2.386
+POU2AF1,B cell,CD4+ T cell,2.883
+PPP1R14A,B cell,CD14+ monocyte,2.319
+PTPRK,B cell,Cytotoxic T cell,1.131
+QRSL1,B cell,CD4+ T cell,1.578
+RAB30,B cell,CD4+ T cell,1.835
+RALGPS2,B cell,CD4+ T cell,4.298
+RASGRP3,B cell,CD4+ T cell,2.28
+RUBCNL,B cell,CD14+ monocyte,2.296
+SAV1,B cell,CD4+ T cell,1.665
+SCN3A,B cell,CD4+ T cell,1.179
+SEL1L3,B cell,CD4+ T cell,2.077
+SEMA4B,B cell,CD14+ monocyte,1.404
+SIPA1L3,B cell,CD14+ monocyte,1.378
+SLC38A11,B cell,Natural killer cell,1.003
+SMARCB1,B cell,Cytotoxic T cell,1.062
+SMC6,B cell,Natural killer cell,1.569
+SMIM14,B cell,CD14+ monocyte,1.137
+SNX22,B cell,CD4+ T cell,2.756
+SP140,B cell,Natural killer cell,1.424
+SPIB,B cell,CD14+ monocyte,3.338
+SSPN,B cell,CD4+ T cell,1.068
+STAP1,B cell,Natural killer cell,1.917
+STRBP,B cell,CD4+ T cell,2.263
+STX7,B cell,CD14+ monocyte,1.139
+SWAP70,B cell,CD14+ monocyte,2.475
+SYPL1,B cell,CD14+ monocyte,1.211
+TAPT1,B cell,CD4+ T cell,1.038
+TCF3,B cell,Cytotoxic T cell,1.346
+TCF4,B cell,CD14+ monocyte,2.755
+TCL1A,B cell,CD14+ monocyte,4.149
+TCTN1,B cell,CD4+ T cell,1.204
+TLR10,B cell,CD14+ monocyte,2.223
+TMEM156,B cell,CD4+ T cell,1.652
+TNFRSF13B,B cell,Natural killer cell,2.709
+TNFRSF13C,B cell,CD4+ T cell,3.807
+TP53INP1,B cell,CD14+ monocyte,1.151
+TPD52,B cell,Natural killer cell,1.825
+TRAF4,B cell,Cytotoxic T cell,1.074
+TSPAN13,B cell,Natural killer cell,2.838
+USP6NL,B cell,CD14+ monocyte,1.537
+VPREB3,B cell,CD14+ monocyte,3.488
+WDFY4,B cell,CD14+ monocyte,1.439
+ZCCHC7,B cell,CD4+ T cell,1.495
+ABHD5,CD14+ monocyte,Natural killer cell,1.533
+ACER3,CD14+ monocyte,Natural killer cell,1.571
+ACOT9,CD14+ monocyte,B cell,1.034
+ACP3,CD14+ monocyte,B cell,1.591
+ACSL1,CD14+ monocyte,Natural killer cell,2.329
+ACSL4,CD14+ monocyte,Cytotoxic T cell,1.347
+ACSS2,CD14+ monocyte,CD4+ T cell,1.063
+ADA2,CD14+ monocyte,Natural killer cell,2.575
+ADAM15,CD14+ monocyte,Natural killer cell,1.423
+ADAM9,CD14+ monocyte,Natural killer cell,1.485
+ADAMTSL4,CD14+ monocyte,CD4+ T cell,1.541
+ADAP2,CD14+ monocyte,B cell,1.987
+ADGRE1,CD14+ monocyte,CD4+ T cell,1.093
+ADGRE2,CD14+ monocyte,Natural killer cell,2.726
+ADISSP,CD14+ monocyte,Cytotoxic T cell,1.893
+ADM,CD14+ monocyte,CD4+ T cell,1.4
+AGFG1,CD14+ monocyte,B cell,1.097
+AGO4,CD14+ monocyte,Natural killer cell,1.067
+AGPAT2,CD14+ monocyte,B cell,1.231
+AGPAT3,CD14+ monocyte,CD4+ T cell,1.125
+AGTRAP,CD14+ monocyte,Natural killer cell,1.186
+AHR,CD14+ monocyte,CD4+ T cell,2.219
+AIF1,CD14+ monocyte,CD4+ T cell,4.331
+ALDH1A1,CD14+ monocyte,B cell,2.793
+ALDH2,CD14+ monocyte,B cell,3.647
+ALDH3B1,CD14+ monocyte,Natural killer cell,2.654
+AMPD2,CD14+ monocyte,Cytotoxic T cell,1.66
+ANKRD50,CD14+ monocyte,Natural killer cell,1.188
+ANO6,CD14+ monocyte,Natural killer cell,1.058
+ANPEP,CD14+ monocyte,B cell,2.894
+ANXA2,CD14+ monocyte,Natural killer cell,1.922
+ANXA5,CD14+ monocyte,CD4+ T cell,2.486
+AP1S2,CD14+ monocyte,B cell,3.122
+AP2S1,CD14+ monocyte,Natural killer cell,1.568
+AP5B1,CD14+ monocyte,Natural killer cell,1.52
+APAF1,CD14+ monocyte,Natural killer cell,1.089
+APLP2,CD14+ monocyte,B cell,2.364
+APOBEC3A,CD14+ monocyte,Natural killer cell,3.065
+AQP9,CD14+ monocyte,Natural killer cell,1.825
+ARAP1,CD14+ monocyte,Natural killer cell,1.446
+ARHGEF10L,CD14+ monocyte,B cell,1.677
+ARHGEF40,CD14+ monocyte,CD4+ T cell,2.72
+ARID3A,CD14+ monocyte,B cell,1.14
+ARPC1B,CD14+ monocyte,Natural killer cell,1.261
+ARPIN,CD14+ monocyte,CD4+ T cell,1.341
+ARRB2,CD14+ monocyte,Natural killer cell,1.514
+ARSB,CD14+ monocyte,Cytotoxic T cell,1.058
+ASAH1,CD14+ monocyte,Natural killer cell,2.389
+ASAP1,CD14+ monocyte,CD4+ T cell,1.046
+ASGR1,CD14+ monocyte,Cytotoxic T cell,3.05
+ASGR2,CD14+ monocyte,B cell,2.321
+ASRGL1,CD14+ monocyte,Natural killer cell,1.427
+ATF3,CD14+ monocyte,Natural killer cell,1.976
+ATF5,CD14+ monocyte,B cell,1.119
+ATG16L2,CD14+ monocyte,Natural killer cell,1.258
+ATG3,CD14+ monocyte,Natural killer cell,1.344
+ATG7,CD14+ monocyte,Natural killer cell,1.052
+ATP11A,CD14+ monocyte,B cell,1.407
+ATP6V0B,CD14+ monocyte,Natural killer cell,1.886
+ATP6V0D1,CD14+ monocyte,Natural killer cell,1.609
+ATP6V1A,CD14+ monocyte,Natural killer cell,1.846
+ATP6V1B2,CD14+ monocyte,Natural killer cell,2.04
+B3GNT5,CD14+ monocyte,CD4+ T cell,1.145
+BAIAP2-DT,CD14+ monocyte,CD4+ T cell,1.419
+BCKDK,CD14+ monocyte,Natural killer cell,1.6
+BCL2A1,CD14+ monocyte,B cell,1.498
+BCL3,CD14+ monocyte,Natural killer cell,1.31
+BCL6,CD14+ monocyte,B cell,2.017
+BEST1,CD14+ monocyte,CD4+ T cell,1.205
+BID,CD14+ monocyte,Natural killer cell,1.728
+BLVRA,CD14+ monocyte,CD4+ T cell,1.876
+BLVRB,CD14+ monocyte,Natural killer cell,2.949
+BNIP3L,CD14+ monocyte,B cell,1.48
+BRI3,CD14+ monocyte,B cell,2.977
+BST1,CD14+ monocyte,CD4+ T cell,3.24
+C15orf39,CD14+ monocyte,Natural killer cell,1.748
+C19orf38,CD14+ monocyte,B cell,3.006
+C1orf162,CD14+ monocyte,Natural killer cell,1.315
+C4orf48,CD14+ monocyte,Cytotoxic T cell,1.498
+C5AR1,CD14+ monocyte,B cell,4.093
+C9orf72_ENSG00000147894,CD14+ monocyte,B cell,1.623
+CACNA2D3,CD14+ monocyte,Natural killer cell,1.251
+CAMK1,CD14+ monocyte,Natural killer cell,1.716
+CAMKK2,CD14+ monocyte,CD4+ T cell,1.962
+CAPG,CD14+ monocyte,B cell,1.426
+CAPZA2,CD14+ monocyte,Natural killer cell,1.188
+CARD19,CD14+ monocyte,Cytotoxic T cell,1.339
+CARD9,CD14+ monocyte,Natural killer cell,1.661
+CASP1,CD14+ monocyte,Natural killer cell,1.496
+CAT,CD14+ monocyte,B cell,1.062
+CCDC149,CD14+ monocyte,Cytotoxic T cell,1.541
+CCDC170,CD14+ monocyte,Natural killer cell,1.24
+CCDC88A,CD14+ monocyte,B cell,2.557
+CCNY,CD14+ monocyte,CD4+ T cell,1.399
+CCR1,CD14+ monocyte,Natural killer cell,2.522
+CCR2,CD14+ monocyte,CD4+ T cell,1.472
+CD14,CD14+ monocyte,Natural killer cell,5.117
+CD163,CD14+ monocyte,B cell,3.072
+CD1D,CD14+ monocyte,B cell,2.026
+CD300C,CD14+ monocyte,Natural killer cell,1.29
+CD300E,CD14+ monocyte,B cell,3.76
+CD300LB,CD14+ monocyte,Natural killer cell,1.777
+CD300LF,CD14+ monocyte,Cytotoxic T cell,2.749
+CD302,CD14+ monocyte,CD4+ T cell,3.636
+CD33,CD14+ monocyte,Natural killer cell,2.881
+CD36,CD14+ monocyte,Cytotoxic T cell,4.41
+CD4,CD14+ monocyte,CD4+ T cell,1.196
+CD86,CD14+ monocyte,B cell,1.767
+CD93,CD14+ monocyte,Natural killer cell,3.441
+CDA,CD14+ monocyte,Natural killer cell,3.128
+CDC42EP3,CD14+ monocyte,Natural killer cell,1.278
+CDKN1A,CD14+ monocyte,B cell,2.019
+CEACAM4,CD14+ monocyte,CD4+ T cell,1.235
+CEBPA,CD14+ monocyte,Natural killer cell,1.771
+CEBPB,CD14+ monocyte,Natural killer cell,1.995
+CEBPD,CD14+ monocyte,Natural killer cell,2.519
+CES1,CD14+ monocyte,Cytotoxic T cell,1.349
+CFD,CD14+ monocyte,Cytotoxic T cell,4.322
+CFP,CD14+ monocyte,CD4+ T cell,3.921
+CHP1,CD14+ monocyte,Natural killer cell,1.693
+CHST15,CD14+ monocyte,B cell,1.486
+CKAP4,CD14+ monocyte,B cell,2.163
+CLCN5,CD14+ monocyte,B cell,1.02
+CLEC10A,CD14+ monocyte,Natural killer cell,1.657
+CLEC12A,CD14+ monocyte,Natural killer cell,3.825
+CLEC4A,CD14+ monocyte,B cell,2.679
+CLEC4D,CD14+ monocyte,B cell,1.846
+CLEC4E,CD14+ monocyte,B cell,3.206
+CLEC7A,CD14+ monocyte,B cell,4.637
+CLMN,CD14+ monocyte,B cell,1.03
+CLTA,CD14+ monocyte,Natural killer cell,1.026
+CNPY3,CD14+ monocyte,B cell,1.314
+CNTLN,CD14+ monocyte,Natural killer cell,1.731
+COLGALT1,CD14+ monocyte,B cell,1.098
+COMMD9,CD14+ monocyte,Natural killer cell,1.064
+COMT,CD14+ monocyte,Natural killer cell,1.254
+COTL1,CD14+ monocyte,B cell,2.349
+CPM,CD14+ monocyte,B cell,1.254
+CPNE8,CD14+ monocyte,Natural killer cell,1.215
+CPPED1,CD14+ monocyte,Natural killer cell,3.219
+CPVL,CD14+ monocyte,Natural killer cell,4.876
+CREB5,CD14+ monocyte,B cell,2.851
+CREG1,CD14+ monocyte,CD4+ T cell,2.531
+CRISPLD2,CD14+ monocyte,Natural killer cell,2.385
+CRTAP,CD14+ monocyte,CD4+ T cell,2.254
+CSF1R,CD14+ monocyte,B cell,3.232
+CSF2RA_ENSG00000198223,CD14+ monocyte,CD4+ T cell,2.91
+CSF2RB,CD14+ monocyte,B cell,1.953
+CSF3R,CD14+ monocyte,B cell,4.549
+CST3,CD14+ monocyte,Natural killer cell,5.227
+CSTA,CD14+ monocyte,Natural killer cell,4.718
+CSTB,CD14+ monocyte,Natural killer cell,1.12
+CTNNA1,CD14+ monocyte,B cell,1.903
+CTNND1,CD14+ monocyte,B cell,1.186
+CTSA,CD14+ monocyte,CD4+ T cell,1.372
+CTSB,CD14+ monocyte,CD4+ T cell,2.733
+CTSH,CD14+ monocyte,B cell,1.346
+CTSS,CD14+ monocyte,B cell,3.483
+CTSZ,CD14+ monocyte,B cell,1.421
+CUX1,CD14+ monocyte,Natural killer cell,1.325
+CXCL16,CD14+ monocyte,B cell,2.04
+CXCL8,CD14+ monocyte,Natural killer cell,4.091
+CYBB,CD14+ monocyte,B cell,2.471
+CYBRD1,CD14+ monocyte,Natural killer cell,1.109
+CYP1B1,CD14+ monocyte,B cell,2.973
+CYP27A1,CD14+ monocyte,B cell,2.031
+CYRIA,CD14+ monocyte,B cell,1.316
+DAPK1,CD14+ monocyte,Cytotoxic T cell,2.085
+DENND1A,CD14+ monocyte,B cell,1.525
+DENND5A,CD14+ monocyte,CD4+ T cell,1.139
+DENND6B,CD14+ monocyte,CD4+ T cell,1.287
+DHRS4L2,CD14+ monocyte,Natural killer cell,1.096
+DIAPH2,CD14+ monocyte,B cell,1.095
+DMXL2,CD14+ monocyte,Natural killer cell,3.665
+DNTTIP1,CD14+ monocyte,CD4+ T cell,1.124
+DOCK5,CD14+ monocyte,Natural killer cell,1.195
+DOK3,CD14+ monocyte,B cell,1.34
+DPYD,CD14+ monocyte,CD4+ T cell,1.742
+DPYSL2,CD14+ monocyte,Natural killer cell,2.545
+DSC2,CD14+ monocyte,Cytotoxic T cell,1.395
+DUSP3,CD14+ monocyte,CD4+ T cell,1.966
+DUSP6,CD14+ monocyte,Natural killer cell,3.482
+DYSF,CD14+ monocyte,Natural killer cell,1.225
+EHBP1L1,CD14+ monocyte,Natural killer cell,1.608
+EIF4EBP1,CD14+ monocyte,B cell,1.696
+EMILIN2,CD14+ monocyte,CD4+ T cell,3.314
+ENSG00000233461.6,CD14+ monocyte,CD4+ T cell,1.1
+ENSG00000262202.4,CD14+ monocyte,Natural killer cell,1.102
+EPB41L3,CD14+ monocyte,CD4+ T cell,2.552
+EREG,CD14+ monocyte,B cell,3.133
+ETS2,CD14+ monocyte,Cytotoxic T cell,2.388
+ETV6,CD14+ monocyte,B cell,1.143
+EVI2A,CD14+ monocyte,CD4+ T cell,1.331
+EVI5,CD14+ monocyte,B cell,1.266
+F13A1,CD14+ monocyte,B cell,2.368
+FAM20C,CD14+ monocyte,B cell,1.272
+FBN2,CD14+ monocyte,Cytotoxic T cell,1.038
+FBP1,CD14+ monocyte,Natural killer cell,1.791
+FBXL5,CD14+ monocyte,Natural killer cell,1.255
+FCAR,CD14+ monocyte,B cell,1.868
+FCGR1A,CD14+ monocyte,Natural killer cell,2.338
+FCGR1BP_ENSG00000198019,CD14+ monocyte,B cell,1.473
+FCGR2A,CD14+ monocyte,B cell,3.148
+FCGRT,CD14+ monocyte,CD4+ T cell,3.174
+FCN1,CD14+ monocyte,Natural killer cell,5.881
+FES,CD14+ monocyte,Natural killer cell,1.261
+FFAR2,CD14+ monocyte,Natural killer cell,1.159
+FGD4,CD14+ monocyte,B cell,2.064
+FGD6,CD14+ monocyte,B cell,1.28
+FGL2,CD14+ monocyte,Natural killer cell,3.929
+FGR,CD14+ monocyte,Natural killer cell,1.308
+FKBP15,CD14+ monocyte,Natural killer cell,1.494
+FKBP1A,CD14+ monocyte,CD4+ T cell,1.986
+FLII,CD14+ monocyte,Natural killer cell,1.019
+FOLR3,CD14+ monocyte,CD4+ T cell,2.017
+FOS,CD14+ monocyte,B cell,2.616
+FPR1,CD14+ monocyte,CD4+ T cell,3.969
+FPR2,CD14+ monocyte,Natural killer cell,1.202
+FRMD4B,CD14+ monocyte,CD4+ T cell,1.156
+FRY,CD14+ monocyte,Natural killer cell,1.104
+FTH1,CD14+ monocyte,B cell,2.16
+FTL,CD14+ monocyte,B cell,2.547
+FUCA1,CD14+ monocyte,Natural killer cell,1.06
+FUCA2,CD14+ monocyte,Natural killer cell,1.068
+FUT4,CD14+ monocyte,Cytotoxic T cell,1.06
+FXYD6,CD14+ monocyte,CD4+ T cell,1.184
+G0S2,CD14+ monocyte,B cell,3.696
+GAA,CD14+ monocyte,Natural killer cell,2.013
+GAB2,CD14+ monocyte,B cell,1.629
+GABARAP,CD14+ monocyte,B cell,1.564
+GALK1,CD14+ monocyte,Natural killer cell,1.173
+GAPDH,CD14+ monocyte,Natural killer cell,1.097
+GAS2L1,CD14+ monocyte,CD4+ T cell,1.214
+GAS7,CD14+ monocyte,Natural killer cell,1.791
+GASK1B,CD14+ monocyte,Natural killer cell,2.677
+GCA,CD14+ monocyte,B cell,2.059
+GLB1,CD14+ monocyte,Natural killer cell,1.403
+GLIPR1,CD14+ monocyte,B cell,1.523
+GLT1D1,CD14+ monocyte,Natural killer cell,2.03
+GLUL,CD14+ monocyte,Natural killer cell,2.021
+GNA15,CD14+ monocyte,CD4+ T cell,1.878
+GNAI2,CD14+ monocyte,Natural killer cell,1.154
+GNAQ,CD14+ monocyte,CD4+ T cell,1.203
+GNB2,CD14+ monocyte,Natural killer cell,1.082
+GNS,CD14+ monocyte,Natural killer cell,1.977
+GPAT3,CD14+ monocyte,CD4+ T cell,1.514
+GPBAR1,CD14+ monocyte,Natural killer cell,2.085
+GPCPD1,CD14+ monocyte,B cell,1.323
+GPR162,CD14+ monocyte,Cytotoxic T cell,1.057
+GPR35,CD14+ monocyte,Cytotoxic T cell,1.094
+GRINA,CD14+ monocyte,B cell,2.074
+GRN,CD14+ monocyte,B cell,3.411
+GSTO1,CD14+ monocyte,Natural killer cell,1.583
+GSTP1,CD14+ monocyte,Natural killer cell,1.232
+H1-0,CD14+ monocyte,CD4+ T cell,1.188
+HACD4,CD14+ monocyte,Natural killer cell,1.18
+HAL,CD14+ monocyte,B cell,1.078
+HBEGF,CD14+ monocyte,CD4+ T cell,2.713
+HCK,CD14+ monocyte,B cell,2.406
+HEBP1,CD14+ monocyte,CD4+ T cell,1.498
+HEXB,CD14+ monocyte,Natural killer cell,1.66
+HIPK3,CD14+ monocyte,Natural killer cell,1.073
+HK2,CD14+ monocyte,B cell,1.739
+HK3,CD14+ monocyte,CD4+ T cell,2.27
+HLX,CD14+ monocyte,B cell,1.397
+HMOX1,CD14+ monocyte,B cell,2.496
+HNMT,CD14+ monocyte,Natural killer cell,2.943
+HOMER3,CD14+ monocyte,B cell,1.409
+HPSE,CD14+ monocyte,CD4+ T cell,1.689
+HRH2,CD14+ monocyte,CD4+ T cell,1.862
+HSBP1,CD14+ monocyte,Natural killer cell,1.717
+HSD17B11,CD14+ monocyte,Cytotoxic T cell,1.199
+ICAM1,CD14+ monocyte,Natural killer cell,1.974
+ID1,CD14+ monocyte,Natural killer cell,1.474
+IER3,CD14+ monocyte,Natural killer cell,2.566
+IFI30,CD14+ monocyte,B cell,2.966
+IFNGR1,CD14+ monocyte,Natural killer cell,1.202
+IGF2BP2,CD14+ monocyte,Natural killer cell,1.25
+IGSF6,CD14+ monocyte,Cytotoxic T cell,4.204
+IL13RA1,CD14+ monocyte,B cell,1.883
+IL17RA,CD14+ monocyte,CD4+ T cell,1.863
+IL18,CD14+ monocyte,Natural killer cell,1.212
+IL1B,CD14+ monocyte,B cell,3.924
+IL1RN,CD14+ monocyte,B cell,2.522
+IMPA2,CD14+ monocyte,B cell,1.974
+IMPDH1,CD14+ monocyte,Natural killer cell,1.386
+INAFM2,CD14+ monocyte,Natural killer cell,1.105
+INPPL1,CD14+ monocyte,Natural killer cell,1.094
+INSR,CD14+ monocyte,B cell,1.821
+IQSEC2,CD14+ monocyte,Natural killer cell,1.15
+IRAK3,CD14+ monocyte,B cell,3.383
+IRF5,CD14+ monocyte,B cell,1.318
+ITPRID2,CD14+ monocyte,Natural killer cell,1.471
+ITPRIPL2,CD14+ monocyte,Cytotoxic T cell,1.663
+JAK2,CD14+ monocyte,Natural killer cell,1.424
+JAML,CD14+ monocyte,CD4+ T cell,2.576
+JDP2,CD14+ monocyte,B cell,2.282
+KBTBD11,CD14+ monocyte,CD4+ T cell,1.154
+KCNE1,CD14+ monocyte,B cell,1.076
+KCNE3,CD14+ monocyte,Natural killer cell,2.759
+KCNK6,CD14+ monocyte,CD4+ T cell,1.827
+KCNQ1,CD14+ monocyte,B cell,1.037
+KCTD12,CD14+ monocyte,CD4+ T cell,3.917
+KDM1B,CD14+ monocyte,B cell,1.432
+KIAA0513,CD14+ monocyte,Cytotoxic T cell,1.883
+KIAA0930,CD14+ monocyte,Natural killer cell,1.861
+KIF13A,CD14+ monocyte,Natural killer cell,1.953
+KLF10,CD14+ monocyte,Natural killer cell,2.459
+KLF11,CD14+ monocyte,B cell,1.199
+KLF4,CD14+ monocyte,B cell,3.675
+LACTB,CD14+ monocyte,B cell,2.122
+LAMP2,CD14+ monocyte,Natural killer cell,1.406
+LAP3,CD14+ monocyte,Natural killer cell,1.522
+LDLRAD3,CD14+ monocyte,Cytotoxic T cell,1.018
+LEPROT,CD14+ monocyte,CD4+ T cell,1.289
+LGALS1,CD14+ monocyte,Natural killer cell,1.605
+LGALS2,CD14+ monocyte,Natural killer cell,4.191
+LGALS3,CD14+ monocyte,Natural killer cell,3.404
+LGALS9,CD14+ monocyte,B cell,1.456
+LILRA1,CD14+ monocyte,Natural killer cell,2.411
+LILRA2,CD14+ monocyte,B cell,2.97
+LILRA5,CD14+ monocyte,Cytotoxic T cell,3.408
+LILRA6,CD14+ monocyte,B cell,1.941
+LILRB2,CD14+ monocyte,B cell,3.768
+LILRB3,CD14+ monocyte,CD4+ T cell,3.364
+LILRB4,CD14+ monocyte,Cytotoxic T cell,2.333
+LIN7A,CD14+ monocyte,B cell,1.262
+LINC00877,CD14+ monocyte,B cell,1.811
+LINC00937,CD14+ monocyte,B cell,2.005
+LINC01503,CD14+ monocyte,CD4+ T cell,1.143
+LIPA,CD14+ monocyte,Natural killer cell,1.109
+LMO2,CD14+ monocyte,B cell,2.666
+LPCAT2,CD14+ monocyte,B cell,2.468
+LRMDA,CD14+ monocyte,Natural killer cell,1.76
+LRP1,CD14+ monocyte,B cell,3.766
+LRRC25,CD14+ monocyte,B cell,3.285
+LRRK2,CD14+ monocyte,B cell,1.885
+LST1,CD14+ monocyte,CD4+ T cell,4.126
+LTA4H,CD14+ monocyte,B cell,1.354
+LTBR,CD14+ monocyte,Natural killer cell,2.381
+LUCAT1,CD14+ monocyte,Natural killer cell,1.454
+LY96,CD14+ monocyte,B cell,1.747
+LYZ,CD14+ monocyte,Natural killer cell,6.699
+MACROH2A1,CD14+ monocyte,Natural killer cell,2.048
+MAFB,CD14+ monocyte,Natural killer cell,4.103
+MAFG,CD14+ monocyte,B cell,1.097
+MAML3,CD14+ monocyte,B cell,1.275
+MAP3K20,CD14+ monocyte,B cell,1.9
+MAP3K3,CD14+ monocyte,Natural killer cell,1.236
+MAPKAPK3,CD14+ monocyte,Natural killer cell,1.602
+MARCO,CD14+ monocyte,B cell,2.434
+MARVELD1,CD14+ monocyte,CD4+ T cell,1.455
+MBOAT7,CD14+ monocyte,Natural killer cell,2.341
+MCEMP1,CD14+ monocyte,Natural killer cell,2.078
+MCL1,CD14+ monocyte,Natural killer cell,1.712
+MCTP1,CD14+ monocyte,CD4+ T cell,2.264
+MEFV,CD14+ monocyte,CD4+ T cell,2.828
+MEGF9,CD14+ monocyte,Natural killer cell,2.441
+METTL9,CD14+ monocyte,CD4+ T cell,1.425
+MFSD1,CD14+ monocyte,B cell,1.975
+MGAT1,CD14+ monocyte,Natural killer cell,1.171
+MGST1,CD14+ monocyte,Natural killer cell,2.968
+MGST2,CD14+ monocyte,Natural killer cell,1.39
+MICAL2,CD14+ monocyte,Natural killer cell,1.13
+MIR22HG,CD14+ monocyte,Natural killer cell,1.333
+MNDA,CD14+ monocyte,B cell,4.439
+MOB1B,CD14+ monocyte,Natural killer cell,1.011
+MPEG1,CD14+ monocyte,B cell,2.785
+MPP1,CD14+ monocyte,Natural killer cell,1.927
+MS4A6A,CD14+ monocyte,B cell,4.893
+MS4A7,CD14+ monocyte,B cell,2.632
+MSRB1,CD14+ monocyte,Natural killer cell,1.971
+MSRB2,CD14+ monocyte,Natural killer cell,1.358
+MTARC1,CD14+ monocyte,B cell,1.651
+MTMR11,CD14+ monocyte,CD4+ T cell,2.31
+MXD1,CD14+ monocyte,Natural killer cell,1.313
+MYADM,CD14+ monocyte,Cytotoxic T cell,1.85
+MYCL,CD14+ monocyte,B cell,1.669
+MYD88,CD14+ monocyte,Natural killer cell,1.357
+MYOF,CD14+ monocyte,B cell,1.71
+NAAA,CD14+ monocyte,CD4+ T cell,1.438
+NACC2,CD14+ monocyte,Natural killer cell,1.548
+NADK,CD14+ monocyte,B cell,1.37
+NAGA,CD14+ monocyte,Natural killer cell,2.114
+NAGK,CD14+ monocyte,B cell,1.365
+NAIP,CD14+ monocyte,B cell,1.767
+NAMPT,CD14+ monocyte,B cell,3.557
+NAPRT,CD14+ monocyte,CD4+ T cell,1.672
+NCEH1,CD14+ monocyte,B cell,1.104
+NCF2,CD14+ monocyte,B cell,4.084
+NCKAP5L,CD14+ monocyte,Natural killer cell,1.012
+NEAT1,CD14+ monocyte,Natural killer cell,2.015
+NFAM1,CD14+ monocyte,B cell,2.908
+NFE2,CD14+ monocyte,Natural killer cell,1.822
+NFKBIZ,CD14+ monocyte,CD4+ T cell,1.52
+NIBAN2,CD14+ monocyte,CD4+ T cell,1.499
+NID1,CD14+ monocyte,B cell,1.502
+NINJ1,CD14+ monocyte,Cytotoxic T cell,2.159
+NIPSNAP3A,CD14+ monocyte,B cell,1.044
+NKIRAS2,CD14+ monocyte,Natural killer cell,1.208
+NLN,CD14+ monocyte,B cell,1.051
+NLRP12,CD14+ monocyte,B cell,2.012
+NLRP3,CD14+ monocyte,Cytotoxic T cell,3.45
+NOD2,CD14+ monocyte,CD4+ T cell,1.616
+NOTCH2,CD14+ monocyte,B cell,1.132
+NPC2,CD14+ monocyte,B cell,2.119
+NPL,CD14+ monocyte,Cytotoxic T cell,1.805
+NQO2,CD14+ monocyte,Cytotoxic T cell,1.217
+NRGN,CD14+ monocyte,B cell,2.602
+NUDT16,CD14+ monocyte,Natural killer cell,1.624
+NUMB,CD14+ monocyte,B cell,1.217
+NUP214,CD14+ monocyte,Natural killer cell,2.124
+OAF,CD14+ monocyte,Natural killer cell,1.885
+OAZ1,CD14+ monocyte,B cell,1.177
+OAZ2,CD14+ monocyte,B cell,1.416
+ODF3B,CD14+ monocyte,B cell,2.224
+OGFRL1,CD14+ monocyte,B cell,2.374
+OLIG1,CD14+ monocyte,B cell,1.418
+OSBPL1A,CD14+ monocyte,CD4+ T cell,1.024
+OSCAR,CD14+ monocyte,Cytotoxic T cell,2.814
+P2RY13,CD14+ monocyte,B cell,2.995
+PADI2,CD14+ monocyte,CD4+ T cell,1.783
+PADI4,CD14+ monocyte,Cytotoxic T cell,1.949
+PAK1,CD14+ monocyte,Cytotoxic T cell,2.447
+PDK4,CD14+ monocyte,B cell,1.429
+PDLIM7,CD14+ monocyte,B cell,1.297
+PDXK,CD14+ monocyte,Natural killer cell,1.447
+PEA15,CD14+ monocyte,B cell,1.348
+PELATON,CD14+ monocyte,B cell,2.923
+PELI2,CD14+ monocyte,Natural killer cell,1.212
+PFKFB3,CD14+ monocyte,CD4+ T cell,1.548
+PFKFB4,CD14+ monocyte,Cytotoxic T cell,1.165
+PGD,CD14+ monocyte,Natural killer cell,2.828
+PGLS,CD14+ monocyte,Natural killer cell,1.338
+PHAF1,CD14+ monocyte,Natural killer cell,1.024
+PHLDA2,CD14+ monocyte,CD4+ T cell,1.11
+PICALM,CD14+ monocyte,Natural killer cell,1.222
+PID1,CD14+ monocyte,Cytotoxic T cell,2.624
+PILRA,CD14+ monocyte,Natural killer cell,3.388
+PIP4P2,CD14+ monocyte,CD4+ T cell,1.098
+PKM,CD14+ monocyte,CD4+ T cell,1.382
+PLA2G7,CD14+ monocyte,B cell,1.929
+PLAGL2,CD14+ monocyte,CD4+ T cell,1.29
+PLAUR,CD14+ monocyte,CD4+ T cell,4.11
+PLBD1,CD14+ monocyte,B cell,4.12
+PLD3,CD14+ monocyte,Natural killer cell,1.26
+PLEKHB2,CD14+ monocyte,Natural killer cell,1.03
+PLEKHO1,CD14+ monocyte,B cell,1.21
+PLEKHO2,CD14+ monocyte,Natural killer cell,1.288
+PLIN3,CD14+ monocyte,B cell,1.423
+PLPPR2,CD14+ monocyte,Natural killer cell,1.62
+PLSCR1,CD14+ monocyte,Natural killer cell,1.653
+PLXDC2,CD14+ monocyte,Natural killer cell,3.252
+PLXNB2,CD14+ monocyte,B cell,2.971
+PLXNC1,CD14+ monocyte,B cell,1.678
+PLXND1,CD14+ monocyte,Natural killer cell,1.326
+PPIF,CD14+ monocyte,B cell,1.974
+PPM1F,CD14+ monocyte,Natural killer cell,2.02
+PPT1,CD14+ monocyte,CD4+ T cell,2.121
+PRAM1,CD14+ monocyte,CD4+ T cell,3.321
+PRCP,CD14+ monocyte,B cell,1.233
+PRDX3,CD14+ monocyte,CD4+ T cell,1.569
+PRELID1,CD14+ monocyte,Natural killer cell,1.113
+PRKACA,CD14+ monocyte,Natural killer cell,1.708
+PRKAG2,CD14+ monocyte,Natural killer cell,1.032
+PRKCD,CD14+ monocyte,B cell,1.455
+PRRG4,CD14+ monocyte,Natural killer cell,1.668
+PSAP,CD14+ monocyte,Natural killer cell,3.32
+PSEN1,CD14+ monocyte,B cell,1.09
+PSTPIP2,CD14+ monocyte,Natural killer cell,1.063
+PTAFR,CD14+ monocyte,B cell,3.011
+PTGIR,CD14+ monocyte,CD4+ T cell,1.359
+PTGS2,CD14+ monocyte,CD4+ T cell,2.693
+PTPRE,CD14+ monocyte,Natural killer cell,1.298
+PTTG1IP,CD14+ monocyte,Natural killer cell,1.059
+PTX3,CD14+ monocyte,Natural killer cell,1.543
+PYCARD,CD14+ monocyte,Natural killer cell,2.114
+PYGL,CD14+ monocyte,Natural killer cell,3.006
+QKI,CD14+ monocyte,Natural killer cell,1.363
+QPCT,CD14+ monocyte,Natural killer cell,2.468
+QSOX1,CD14+ monocyte,Natural killer cell,1.477
+RAB10,CD14+ monocyte,Natural killer cell,1.207
+RAB11FIP1,CD14+ monocyte,Natural killer cell,1.062
+RAB20,CD14+ monocyte,B cell,1.669
+RAB31,CD14+ monocyte,B cell,2.746
+RAB32,CD14+ monocyte,Natural killer cell,3.333
+RAB34,CD14+ monocyte,B cell,1.624
+RAB3D,CD14+ monocyte,CD4+ T cell,2.711
+RAC1,CD14+ monocyte,Natural killer cell,1.187
+RARA,CD14+ monocyte,B cell,1.524
+RASGRP4,CD14+ monocyte,CD4+ T cell,2.051
+RASSF2,CD14+ monocyte,B cell,1.574
+RASSF4,CD14+ monocyte,Natural killer cell,1.256
+RBM47,CD14+ monocyte,B cell,2.67
+RBP7,CD14+ monocyte,Natural killer cell,3.585
+RBPJ,CD14+ monocyte,CD4+ T cell,1.151
+RCOR1,CD14+ monocyte,B cell,1.219
+RELT,CD14+ monocyte,B cell,1.406
+RETN,CD14+ monocyte,Cytotoxic T cell,2.572
+RGS18,CD14+ monocyte,Natural killer cell,2.281
+RGS2,CD14+ monocyte,B cell,2.182
+RHOB,CD14+ monocyte,B cell,1.061
+RHOG,CD14+ monocyte,Natural killer cell,1.205
+RHOU,CD14+ monocyte,Cytotoxic T cell,1.435
+RILP,CD14+ monocyte,Natural killer cell,1.19
+RILPL2,CD14+ monocyte,CD4+ T cell,2.012
+RIN2,CD14+ monocyte,CD4+ T cell,2.153
+RIPK2,CD14+ monocyte,Natural killer cell,1.35
+RNASE2,CD14+ monocyte,CD4+ T cell,2.154
+RNASE6,CD14+ monocyte,B cell,1.486
+RNF130,CD14+ monocyte,Natural killer cell,3.273
+RNF135,CD14+ monocyte,B cell,1.003
+RNF144B,CD14+ monocyte,B cell,1.857
+RNF149,CD14+ monocyte,Natural killer cell,1.105
+RNF19B,CD14+ monocyte,Cytotoxic T cell,1.289
+RNF217,CD14+ monocyte,Natural killer cell,1.021
+RNH1,CD14+ monocyte,Natural killer cell,1.332
+RNPEP,CD14+ monocyte,Natural killer cell,1.254
+ROGDI,CD14+ monocyte,CD4+ T cell,1.895
+RP2,CD14+ monocyte,B cell,1.335
+RPH3A,CD14+ monocyte,B cell,1.348
+RPS6KA4,CD14+ monocyte,Natural killer cell,1.166
+RRAS,CD14+ monocyte,CD4+ T cell,1.125
+RRP12,CD14+ monocyte,B cell,1.417
+RTN1,CD14+ monocyte,CD4+ T cell,2.083
+RTN3,CD14+ monocyte,Natural killer cell,1.911
+RXRA,CD14+ monocyte,Natural killer cell,2.951
+S100A10,CD14+ monocyte,Cytotoxic T cell,1.459
+S100A11,CD14+ monocyte,Natural killer cell,2.866
+S100A12,CD14+ monocyte,Natural killer cell,5.093
+S100A4,CD14+ monocyte,Natural killer cell,1.378
+S100A6,CD14+ monocyte,Cytotoxic T cell,2.072
+S100A8,CD14+ monocyte,B cell,6.197
+S100A9,CD14+ monocyte,Natural killer cell,6.463
+S100Z,CD14+ monocyte,B cell,1.657
+S1PR3,CD14+ monocyte,Cytotoxic T cell,1.502
+SAMHD1,CD14+ monocyte,CD4+ T cell,1.181
+SAT1,CD14+ monocyte,B cell,2.458
+SAT2,CD14+ monocyte,Natural killer cell,1.089
+SBF2,CD14+ monocyte,Natural killer cell,1.198
+SCARF1,CD14+ monocyte,CD4+ T cell,1.012
+SCPEP1,CD14+ monocyte,B cell,1.433
+SDCBP,CD14+ monocyte,CD4+ T cell,1.65
+SECTM1,CD14+ monocyte,CD4+ T cell,2.809
+SEMA4A,CD14+ monocyte,B cell,2.274
+SERPINA1,CD14+ monocyte,Natural killer cell,4.894
+SERPINB1,CD14+ monocyte,Natural killer cell,1.238
+SETD7,CD14+ monocyte,B cell,1.013
+SGK1,CD14+ monocyte,CD4+ T cell,3.154
+SGK3,CD14+ monocyte,CD4+ T cell,1.133
+SGMS2,CD14+ monocyte,Natural killer cell,1.638
+SH2B3,CD14+ monocyte,Natural killer cell,1.912
+SH3BGRL,CD14+ monocyte,B cell,1.013
+SHKBP1,CD14+ monocyte,Natural killer cell,1.006
+SHTN1,CD14+ monocyte,CD4+ T cell,2.988
+SIGLEC14,CD14+ monocyte,B cell,1.5
+SIGLEC9,CD14+ monocyte,Natural killer cell,1.348
+SIRPA,CD14+ monocyte,B cell,2.846
+SIRPB1,CD14+ monocyte,CD4+ T cell,2.645
+SIRPB2,CD14+ monocyte,Cytotoxic T cell,1.593
+SLC11A1,CD14+ monocyte,B cell,3.761
+SLC15A3,CD14+ monocyte,B cell,2.195
+SLC16A3,CD14+ monocyte,Natural killer cell,1.319
+SLC24A4,CD14+ monocyte,Natural killer cell,2.559
+SLC27A1,CD14+ monocyte,Natural killer cell,1.036
+SLC30A1,CD14+ monocyte,Natural killer cell,1.23
+SLC31A1,CD14+ monocyte,Natural killer cell,1.226
+SLC31A2,CD14+ monocyte,Cytotoxic T cell,2.32
+SLC36A4,CD14+ monocyte,B cell,1.071
+SLC43A2,CD14+ monocyte,B cell,1.963
+SLC43A3,CD14+ monocyte,Cytotoxic T cell,1.24
+SLC44A1,CD14+ monocyte,CD4+ T cell,1.074
+SLC6A6,CD14+ monocyte,B cell,1.539
+SLC7A7,CD14+ monocyte,B cell,3.13
+SLC8A1,CD14+ monocyte,Natural killer cell,2.896
+SMARCD3,CD14+ monocyte,CD4+ T cell,2.039
+SMCO4,CD14+ monocyte,CD4+ T cell,2.461
+SMPDL3A,CD14+ monocyte,B cell,1.079
+SNX18,CD14+ monocyte,Natural killer cell,1.149
+SNX27,CD14+ monocyte,CD4+ T cell,1.513
+SNX30,CD14+ monocyte,Cytotoxic T cell,1.417
+SORT1,CD14+ monocyte,Natural killer cell,2.339
+SPATA6,CD14+ monocyte,CD4+ T cell,1.004
+SPG21,CD14+ monocyte,B cell,1.112
+SPI1,CD14+ monocyte,B cell,2.735
+SQOR,CD14+ monocyte,Cytotoxic T cell,1.365
+SRC,CD14+ monocyte,B cell,1.112
+ST3GAL6,CD14+ monocyte,Natural killer cell,1.365
+STAB1,CD14+ monocyte,Natural killer cell,2.106
+STAC3,CD14+ monocyte,B cell,1.075
+STEAP4,CD14+ monocyte,B cell,1.315
+STRN4,CD14+ monocyte,Natural killer cell,1.002
+STX10,CD14+ monocyte,Natural killer cell,1.041
+STX11,CD14+ monocyte,Natural killer cell,2.706
+STX3,CD14+ monocyte,Natural killer cell,1.44
+STXBP2,CD14+ monocyte,Natural killer cell,1.826
+SULT1A1,CD14+ monocyte,CD4+ T cell,2.426
+TALDO1,CD14+ monocyte,CD4+ T cell,2.647
+TBC1D8,CD14+ monocyte,B cell,1.095
+TBXAS1,CD14+ monocyte,Natural killer cell,1.963
+TCF7L2,CD14+ monocyte,Natural killer cell,1.518
+TCN2,CD14+ monocyte,B cell,1.091
+TET2,CD14+ monocyte,Natural killer cell,1.197
+TET3,CD14+ monocyte,Natural killer cell,1.427
+TFEC,CD14+ monocyte,B cell,1.582
+TGFBI,CD14+ monocyte,B cell,4.062
+THBS1,CD14+ monocyte,Natural killer cell,2.418
+TIMP1,CD14+ monocyte,CD4+ T cell,1.79
+TIMP2,CD14+ monocyte,B cell,3.175
+TKT,CD14+ monocyte,B cell,3.073
+TLR2,CD14+ monocyte,B cell,2.944
+TLR4,CD14+ monocyte,B cell,2.852
+TLR5,CD14+ monocyte,CD4+ T cell,1.407
+TLR8,CD14+ monocyte,B cell,2.154
+TMEM127,CD14+ monocyte,Natural killer cell,1.233
+TMEM167A,CD14+ monocyte,Natural killer cell,1.323
+TMEM170B,CD14+ monocyte,Natural killer cell,2.944
+TMEM176A,CD14+ monocyte,Cytotoxic T cell,3.033
+TMEM176B,CD14+ monocyte,B cell,3.713
+TMEM205,CD14+ monocyte,B cell,1.448
+TMEM91,CD14+ monocyte,Natural killer cell,1.146
+TMTC2,CD14+ monocyte,CD4+ T cell,1.023
+TNFAIP2,CD14+ monocyte,B cell,4.73
+TNFRSF1A,CD14+ monocyte,Natural killer cell,1.195
+TNFRSF1B,CD14+ monocyte,Natural killer cell,1.705
+TNFSF10,CD14+ monocyte,CD4+ T cell,1.152
+TNFSF13B,CD14+ monocyte,CD4+ T cell,3.667
+TNNT1,CD14+ monocyte,Natural killer cell,1.295
+TOM1,CD14+ monocyte,CD4+ T cell,1.382
+TP53I3,CD14+ monocyte,B cell,1.087
+TPCN1,CD14+ monocyte,B cell,1.015
+TPP1,CD14+ monocyte,Natural killer cell,1.821
+TPPP3,CD14+ monocyte,Cytotoxic T cell,1.884
+TREM1,CD14+ monocyte,B cell,3.052
+TRIB1,CD14+ monocyte,B cell,2.697
+TRIOBP,CD14+ monocyte,Natural killer cell,1.269
+TRIQK,CD14+ monocyte,B cell,1.049
+TSEN34,CD14+ monocyte,Natural killer cell,1.297
+TSPAN4,CD14+ monocyte,Natural killer cell,1.189
+TSPO,CD14+ monocyte,Natural killer cell,2.281
+TST,CD14+ monocyte,Natural killer cell,1.043
+TTYH3,CD14+ monocyte,Natural killer cell,2.053
+TYMP,CD14+ monocyte,B cell,3.964
+TYROBP,CD14+ monocyte,Natural killer cell,1.309
+UBE2D1,CD14+ monocyte,B cell,1.89
+UBE2R2,CD14+ monocyte,B cell,1.247
+UBXN11,CD14+ monocyte,CD4+ T cell,1.504
+ULK1,CD14+ monocyte,Natural killer cell,1.132
+UNC93B1,CD14+ monocyte,B cell,1.048
+UPK3A,CD14+ monocyte,B cell,1.183
+UQCRC1,CD14+ monocyte,Natural killer cell,1.07
+VAMP3,CD14+ monocyte,Natural killer cell,1.206
+VCAN,CD14+ monocyte,B cell,6.065
+VDR,CD14+ monocyte,CD4+ T cell,1.141
+VEGFA,CD14+ monocyte,B cell,2.299
+VENTX,CD14+ monocyte,B cell,1.556
+VIM,CD14+ monocyte,CD4+ T cell,1.774
+VMP1,CD14+ monocyte,Natural killer cell,1.824
+VNN1,CD14+ monocyte,Cytotoxic T cell,1.059
+VNN2,CD14+ monocyte,Natural killer cell,1.437
+VSIR,CD14+ monocyte,Cytotoxic T cell,2.353
+VSTM1,CD14+ monocyte,Cytotoxic T cell,1.809
+WARS1,CD14+ monocyte,B cell,2.879
+WDFY3,CD14+ monocyte,Natural killer cell,2.048
+WLS,CD14+ monocyte,B cell,1.326
+YWHAE,CD14+ monocyte,B cell,1.124
+YWHAG,CD14+ monocyte,B cell,1.024
+ZDHHC1,CD14+ monocyte,Cytotoxic T cell,1.619
+ZDHHC7,CD14+ monocyte,Natural killer cell,1.759
+ZFAND5,CD14+ monocyte,Natural killer cell,1.513
+ZFYVE16,CD14+ monocyte,Natural killer cell,1.169
+ZMIZ1,CD14+ monocyte,Natural killer cell,1.395
+ZNF106,CD14+ monocyte,B cell,1.366
+ZNF185,CD14+ monocyte,B cell,1.247
+ZNF385A,CD14+ monocyte,B cell,3.009
+ZNF467,CD14+ monocyte,CD4+ T cell,2.518
+ZNF503,CD14+ monocyte,Natural killer cell,1.582
+ZNF516,CD14+ monocyte,B cell,1.324
+ZNF703,CD14+ monocyte,B cell,1.342
+ZSWIM6,CD14+ monocyte,B cell,1.451
+ZYX,CD14+ monocyte,Natural killer cell,1.738
+ADGRG1,Natural killer cell,Cytotoxic T cell,1.603
+AKR1C3,Natural killer cell,Cytotoxic T cell,2.409
+APMAP,Natural killer cell,Cytotoxic T cell,1.426
+B3GNT7,Natural killer cell,B cell,1.688
+BNC2,Natural killer cell,Cytotoxic T cell,1.571
+CD160,Natural killer cell,Cytotoxic T cell,2.051
+CD247,Natural killer cell,Cytotoxic T cell,1.754
+CD300A,Natural killer cell,CD14+ monocyte,1.051
+CD38,Natural killer cell,B cell,1.516
+CD7,Natural killer cell,Cytotoxic T cell,1.492
+CEP78,Natural killer cell,Cytotoxic T cell,1.452
+CHST2,Natural killer cell,CD14+ monocyte,2.074
+CLIC3,Natural killer cell,Cytotoxic T cell,2.809
+CST7,Natural killer cell,Cytotoxic T cell,1.43
+CTSW,Natural killer cell,Cytotoxic T cell,1.497
+CX3CR1,Natural killer cell,CD14+ monocyte,1.478
+DTHD1,Natural killer cell,Cytotoxic T cell,1.127
+FCGR3A,Natural killer cell,Cytotoxic T cell,2.584
+FGFBP2,Natural killer cell,Cytotoxic T cell,1.973
+GFOD1,Natural killer cell,B cell,1.28
+GK5,Natural killer cell,Cytotoxic T cell,1.368
+GNLY,Natural killer cell,Cytotoxic T cell,2.462
+GNPTAB,Natural killer cell,Cytotoxic T cell,1.441
+GZMA,Natural killer cell,Cytotoxic T cell,1.436
+GZMB,Natural killer cell,Cytotoxic T cell,2.68
+HES6,Natural killer cell,Cytotoxic T cell,1.022
+HOPX,Natural killer cell,Cytotoxic T cell,2.101
+IFITM2,Natural killer cell,Cytotoxic T cell,1.286
+IGFBP7,Natural killer cell,CD14+ monocyte,1.747
+IL18RAP,Natural killer cell,Cytotoxic T cell,1.677
+IL2RB,Natural killer cell,Cytotoxic T cell,2.898
+JAK1,Natural killer cell,Cytotoxic T cell,1.151
+KLRC1,Natural killer cell,Cytotoxic T cell,2.379
+KLRC2,Natural killer cell,Cytotoxic T cell,1.456
+KLRD1,Natural killer cell,Cytotoxic T cell,1.805
+KLRF1,Natural killer cell,Cytotoxic T cell,3.38
+LINC00299,Natural killer cell,Cytotoxic T cell,1.19
+LPCAT1,Natural killer cell,Cytotoxic T cell,1.083
+MAFF,Natural killer cell,CD14+ monocyte,1.106
+MATK,Natural killer cell,Cytotoxic T cell,1.311
+MCTP2,Natural killer cell,B cell,1.349
+MLC1,Natural killer cell,Cytotoxic T cell,1.592
+MVD,Natural killer cell,Cytotoxic T cell,1.085
+MYOM2,Natural killer cell,Cytotoxic T cell,2.112
+NCAM1,Natural killer cell,Cytotoxic T cell,2.368
+NCR1,Natural killer cell,Cytotoxic T cell,1.99
+NCR3,Natural killer cell,Cytotoxic T cell,1.328
+NKG7,Natural killer cell,Cytotoxic T cell,1.66
+NMUR1,Natural killer cell,Cytotoxic T cell,1.326
+OSBPL5,Natural killer cell,Cytotoxic T cell,1.222
+PDGFD,Natural killer cell,Cytotoxic T cell,1.124
+PLEKHG3,Natural killer cell,Cytotoxic T cell,1.142
+PRF1,Natural killer cell,Cytotoxic T cell,2.233
+PRSS23,Natural killer cell,Cytotoxic T cell,1.712
+PTGDR,Natural killer cell,Cytotoxic T cell,1.788
+PTGDS,Natural killer cell,Cytotoxic T cell,1.991
+RAB27B,Natural killer cell,Cytotoxic T cell,1.06
+RAMP1,Natural killer cell,Cytotoxic T cell,1.684
+RHOBTB3,Natural killer cell,Cytotoxic T cell,1.553
+RHOC,Natural killer cell,Cytotoxic T cell,1.792
+RNF165,Natural killer cell,Cytotoxic T cell,1.384
+S1PR5,Natural killer cell,Cytotoxic T cell,1.468
+SH2D1B,Natural killer cell,Cytotoxic T cell,2.737
+SLFN13,Natural killer cell,Cytotoxic T cell,1.276
+SPON2,Natural killer cell,Cytotoxic T cell,3.069
+TBX21,Natural killer cell,Cytotoxic T cell,1.378
+TFDP2,Natural killer cell,Cytotoxic T cell,1.111
+TTC38,Natural killer cell,Cytotoxic T cell,1.755
+XCL1,Natural killer cell,Cytotoxic T cell,1.807
+XCL2,Natural killer cell,Cytotoxic T cell,2.157
+YPEL1,Natural killer cell,B cell,1.518
+ZBTB16,Natural killer cell,B cell,1.44
