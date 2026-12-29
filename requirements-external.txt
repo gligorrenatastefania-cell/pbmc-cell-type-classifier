@@ -1,0 +1,5 @@
+# Only needed to download the five extra patient datasets (scripts/fetch_external.py).
+tiledbsoma==2.3.0
+anndata
+pandas
+scipy

@@ -27,6 +27,7 @@ automatically, then asks the questions that matter before anyone should trust it
 6. Can it be made better, and which ideas do **not** work?
 7. Does it hold up on **patients**, against **deep learning**, on **finer cell types**?
 8. What do **labels measured with proteins** say, and can the drop on patients be **fixed**?
+9. Does that fix **survive a test on new patients**?
 
 ## Results at a glance
 
@@ -39,18 +40,20 @@ automatically, then asks the questions that matter before anyone should trust it
 | Reproducible? | One command rebuilds everything from public data; an automatic check reruns it on every change |
 | Versus CellTypist (on these 8 broad types) | First model 76% vs CellTypist 69-72%; but CellTypist recognises rare types this model cannot |
 | Ideas that did **not** help | Training on many technologies (same average); a distance-based "I don't know" (worse) |
-| Blood from lupus patients | Clearly harder: about **67–71%** for this model and **51–52%** for CellTypist; interferon stimulation is not the main cause (fixed in Part 4, below) |
+| Blood from lupus patients (Kang 2018) | Clearly harder: about **67–71%** for this model and **51–52%** for CellTypist; interferon stimulation is not the main cause |
 | Deep learning (scANVI) | About the same on the 7 technologies (**84.3%** vs **83.0%**), better on the lupus patients (**74.3%** vs **69.0%**), much slower |
 | Finer cell types (12) | **95.0%** inside the training sample; separating naive from memory CD4+ T cells on another study's labels is hard for both tools |
 | One big sample or several smaller ones? | Four smaller samples pooled to the same size do at least as well (**83.0–84.2%** vs **82.9%**) |
 | Labels made with proteins (Hao 2021, 8 new donors, 49,147 cells) | **90%** (CellTypist **93%**); the model's "cytotoxic T cell" turns out to mean *T cells that kill*, so naive CD8+ T cells are called CD4+ |
-| A simple correction for each sample | Lupus patients from **69%** to **88%**, healthy test sets unchanged; this is now the default model |
+| A simple correction for each sample | Looked excellent on those lupus patients (**69%** to **88%**), but **did not hold up on 73 new patients** from five other studies: it helped in one, hurt in one and made no clear difference in three. Not used by default |
+| Accuracy on those 73 new patients (default model) | **85–87%** in four studies, **68%** in the fifth (CellTypist: 80–93% and 73%) |
 
 Every number in this README is produced by the notebooks and stored in
 [`results/metrics.json`](results/metrics.json),
 [`results/metrics_part2.json`](results/metrics_part2.json),
-[`results/metrics_part3.json`](results/metrics_part3.json) and
-[`results/metrics_part4.json`](results/metrics_part4.json).
+[`results/metrics_part3.json`](results/metrics_part3.json),
+[`results/metrics_part4.json`](results/metrics_part4.json) and
+[`results/metrics_part5.json`](results/metrics_part5.json).
 
 ## Try it
 
@@ -65,10 +68,10 @@ The input can be a 10x Genomics `.h5` file, a 10x folder (`matrix.mtx`, `genes.t
 `barcodes.tsv`) or an AnnData `.h5ad` file with raw counts. The output has, for every cell,
 the predicted type, the model's confidence and the final call (the type, or *Unknown*).
 
-The default model corrects each sample separately (Part 4), so give it **whole blood
-samples**, not sorted cells. If an `.h5ad` file holds several samples, say which column
-tells them apart: `--sample-column donor`. The older model without the correction is still
-available with `--model part2`.
+An optional model, `--model part4`, corrects each sample separately. Use it only on whole
+blood samples with a usual mix of cells, never on sorted cells, and compare it with the default:
+it helps on some datasets and hurts on others (Part 5). If an `.h5ad` file holds several
+samples, say which column tells them apart: `--sample-column donor`.
 
 **In a web app** that lets you upload a file and download the result:
 
@@ -87,6 +90,7 @@ The app includes an example file (500 cells), so it can be tried without any dat
 | Training, improved model | [10x Genomics PBMC 10k (v3)](https://cf.10xgenomics.com/samples/cell-exp/3.0.0/pbmc_10k_v3/pbmc_10k_v3_filtered_feature_bc_matrix.h5): ~11,800 cells, newer chemistry | This project, same method |
 | Training, sample comparison | Three more 10x Genomics blood samples: [PBMC 6k (v1)](https://cf.10xgenomics.com/samples/cell-exp/1.1.0/pbmc6k/pbmc6k_filtered_gene_bc_matrices.tar.gz), [PBMC 8k (v2)](https://cf.10xgenomics.com/samples/cell-exp/2.1.0/pbmc8k/pbmc8k_filtered_gene_bc_matrices.tar.gz), [PBMC 5k (v3)](https://cf.10xgenomics.com/samples/cell-exp/3.0.2/5k_pbmc_v3/5k_pbmc_v3_filtered_feature_bc_matrix.h5) | This project, same method |
 | Test, patients | Kang et al. 2018, *Nature Biotechnology* 36:89 ([GEO GSE96583](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE96583)), via the `ifnb` SeuratData package: blood cells from 8 lupus patients, untreated and stimulated with interferon-beta | The Seurat team |
+| Test, new patients (Part 5) | Five studies from [CELLxGENE Census](https://chanzuckerberg.github.io/cellxgene-census/) 2025-01-30, 73 patients and 43 healthy donors: lupus ([Perez 2022](https://doi.org/10.1126/science.abf1970)), [juvenile dermatomyositis](https://doi.org/10.1172/jci.insight.176963), [rheumatoid arthritis](https://doi.org/10.1172/jci.insight.178499), COVID-19 ([Wilk 2020](https://doi.org/10.1038/s41591-020-0944-y)), COVID-19 and influenza ([Lee 2020](https://doi.org/10.1126/sciimmunol.abd1554)) | Each study's own authors |
 | Test, protein-based labels | Hao et al. 2021, *Cell* 184:3573 ([GEO GSE164378](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE164378), 5' part): 49,147 blood cells from 8 healthy donors, measured with 10x Genomics' 5' kit together with 228 surface proteins (CITE-seq) | The study's authors, using RNA **and** proteins |
 | Test | Ding et al. 2020, *Nature Biotechnology* 38:737 ([GEO GSE132044](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE132044)): blood cells measured with 7 technologies (Smart-seq2, CEL-Seq2, Drop-seq, inDrops, Seq-Well, 10x Chromium v2 and v3) | The study's own authors, independently of this project |
 
@@ -165,7 +169,7 @@ Part 3 left open:
   two healthy test sets it does not change (82.8% vs 83.0%; 89.8% vs 89.8%). It still helps
   when 80% of the monocytes or of the T cells are removed, and works on samples of 200
   cells. It assumes a normal mix of blood cells, so it is not meant for sorted cells.
-  **Kept: this is the default model (`part4`) used by the app and the command line.**
+  **Saved as an optional model (`part4`), not the default: see Part 5.**
 - **Two ideas that did not work:** self-training on the new sample (no change) and a
   separate "I don't know" cut-off per cell type (worse on all three test sets).
 - **Why classical monocytes looked like CD16+ ones on the patients:** their typical genes
@@ -173,6 +177,28 @@ Part 3 left open:
   the training sample were nearly absent, and interferon genes and FCGR3A (the gene for CD16)
   were stronger. All are whole-sample shifts; with the correction these cells go from 42% to
   92% correct.
+
+**Part 5** ([notebook](notebooks/05_external_patients.ipynb)) checks the correction on
+patients it has never seen. The idea had been chosen while looking at one lupus dataset, so
+the rules of this test were [written down first](protocols/external_patients.md), both models were
+left untouched, and all results are reported:
+
+| Patients (number) | Without correction | With correction | CellTypist | Verdict |
+|---|---|---|---|---|
+| Lupus, Perez 2022 (20) | 87.1% | 89.4% | 88.6% | helps |
+| Rheumatoid arthritis (18) | 68.1% | 69.5% | 72.8% | unclear |
+| COVID-19 and influenza, Lee 2020 (13) | 86.6% | 85.6% | 86.3% | unclear |
+| Juvenile dermatomyositis (15) | 84.9% | 83.2% | 93.3% | unclear |
+| COVID-19, Wilk 2020 (7) | 86.6% | 81.7% | 79.9% | **hurts** |
+
+- **The big gain did not hold.** Only the second lupus study improves clearly, and by 2 points
+  instead of 19. The default model is therefore the plain one.
+- **One reason, shown by experiment:** if one cell type fills the sample, the sample's
+  average *is* that type, and subtracting it erases the signal. When samples were made 80% B
+  cells, accuracy on the same cells fell from 96% to 43%.
+- **Rheumatoid arthritis is hard for both tools**; the cause was not investigated.
+
+![New patients](results/figures/16_external_patients.png)
 
 ## What I learned (and the limits)
 
@@ -194,10 +220,11 @@ Part 3 left open:
   healthy blood, for far more computing time.
 - **"Accuracy" depends on the answer key.** The same model scores differently against
   RNA-based and protein-based labels, because the labs define some cell types differently.
-- **Simple fixes can beat big models.** One line of arithmetic per sample did more for the
-  patients (69% to 88%) than deep learning (69% to 74%).
-- **Few donors.** The test data comes from 2 + 8 healthy donors and 8 patients; results on
-  other diseases or tissues are not known.
+- **One good result is not proof.** The per-sample correction gained 19 points on one set
+  of patients and passed several checks there, yet failed to hold on five new sets. Only
+  the test with rules fixed in advance showed it.
+- **Still a research model.** The tests cover eight studies of healthy people and patients, but only blood,
+  and only a few diseases. It is not a medical tool.
 
 ## Glossary
 
@@ -226,18 +253,27 @@ Part 3 left open:
 ```bash
 python -m venv .venv && source .venv/bin/activate
 make install      # exact package versions, Python 3.13
-make all          # downloads ~420 MB of public data, runs the 4 notebooks and the tests (about 1 hour on 4 CPUs, mostly scANVI training)
+make all          # downloads ~420 MB of public data, runs notebooks 1 to 4 and the tests (about 1 hour on 4 CPUs, mostly scANVI training)
+```
+
+Part 5 needs one extra download (about 224,000 cells, a few minutes), with its own small
+environment, and is not part of `make all` or of the automatic check:
+
+```bash
+python -m venv .venv-ext && .venv-ext/bin/pip install -r requirements-external.txt
+.venv-ext/bin/python scripts/fetch_external.py
+make external
 ```
 
 On every change pushed to GitHub, an automatic check (GitHub Actions) runs the tests, then
-re-runs the whole analysis from the public data and fails if any result moves by more than
+re-runs Parts 1 to 4 from the public data and fails if any result moves by more than
 2%. Two exceptions are allowed 5%: CellTypist's majority-voting scores (that step groups
 cells internally in a way that depends on the computer's processor, and moved by up to 2.5
 points on GitHub's machines) and scANVI (neural-network training also depends on the
 processor).
 
 ```
-├── notebooks/            Parts 1 to 4 (executed, with all outputs)
+├── notebooks/            Parts 1 to 5 (executed, with all outputs)
 ├── src/pbmc_celltype/    data download, labelling, model, evaluation, saved model, command line
 ├── app/                  the web app and its example file
 ├── pyproject.toml        makes the project installable with pip

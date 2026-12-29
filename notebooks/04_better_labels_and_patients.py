@@ -12,7 +12,9 @@
 #   bring it back, and can the "I don't know" rule be made smarter?
 # * **C. Why classical monocytes were called CD16+ monocytes** on the patients, gene by gene.
 #
-# The model saved at the end (`part4`) is the one used by the app and the command line.
+# The model saved at the end (`part4`) is optional: **Part 5 tested it on 73 new patients
+# and the gain seen here did not hold in general**, so the app and the command line use
+# the Part 2 model.
 
 # %%
 import json
@@ -398,7 +400,7 @@ cut_table.round(3)
 # and catch fewer of the unseen pDCs. One cut-off stays. (True conformal prediction would
 # need labelled cells from each new sample, which a user does not have.)
 #
-# **The new saved model.** The per-sample correction is kept: the final model (`part4`) is
+# **The new saved model.** The per-sample correction is saved as a second model: `part4` is
 # the Part 2 model retrained on corrected data, with its own "I don't know" cut-off chosen
 # the same way (95% of correct cross-validated cells kept).
 

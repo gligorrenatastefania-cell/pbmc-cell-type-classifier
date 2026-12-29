@@ -3,9 +3,9 @@
 INPUT is a 10x Genomics .h5 file, a folder with matrix.mtx/genes.tsv/barcodes.tsv,
 or an AnnData .h5ad file, holding raw counts with human gene symbols.
 
-The default model corrects each sample separately, so it should be given whole blood
-samples (not sorted cells). If an .h5ad file holds several samples, name the column
-that tells them apart with --sample-column.
+--model part4 corrects each sample separately. Use it only on whole blood samples with a
+usual mix of cells; if an .h5ad file holds several samples, name the column that tells
+them apart with --sample-column.
 """
 from __future__ import annotations
 
@@ -41,8 +41,8 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("-o", "--output", type=Path, default=Path("cell_types.csv"))
     p.add_argument("--sample-column", default=None,
                    help="column of an .h5ad file's cell table that names each cell's sample")
-    p.add_argument("--model", default=DEFAULT_MODEL, choices=["part4", "part2"],
-                   help="part4 (default) corrects each sample separately; part2 does not")
+    p.add_argument("--model", default=DEFAULT_MODEL, choices=["part2", "part4"],
+                   help="part2 (default), or part4, which corrects each sample separately")
     args = parser.parse_args(argv)
 
     adata = read_counts(args.input)

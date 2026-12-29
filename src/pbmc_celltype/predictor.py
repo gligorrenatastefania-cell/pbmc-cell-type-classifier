@@ -3,9 +3,10 @@
 Each model is stored as plain numbers (`model_files/<name>.npz`) and a small JSON file,
 not as a pickle, so it can be inspected and loaded safely.
 
-* `part2`: the Part 2 model (trained on PBMC 10k).
-* `part4` (default): the same training data with a per-sample correction: every gene's
-  average over the cells of a sample is subtracted before predicting (Part 4).
+* `part2` (default): the Part 2 model (trained on PBMC 10k).
+* `part4`: the same training data with a per-sample correction: every gene's average
+  over the cells of a sample is subtracted before predicting (Part 4). It helped on lupus
+  patients but not on patients in general (Part 5), so it is optional.
 """
 from __future__ import annotations
 
@@ -20,7 +21,7 @@ import pandas as pd
 from .model import feature_matrix
 
 MODEL_DIR = Path(__file__).resolve().parent / "model_files"
-DEFAULT_MODEL = "part4"
+DEFAULT_MODEL = "part2"
 
 
 @dataclass

@@ -5,7 +5,9 @@ NB2 = notebooks/02_improvements
 NB3 = notebooks/03_harder_tests
 NB4 = notebooks/04_better_labels_and_patients
 
-.PHONY: all install notebook test clean app
+NB5 = notebooks/05_external_patients
+
+.PHONY: all install notebook external test clean app
 
 all: notebook test
 
@@ -18,6 +20,12 @@ notebook:
 		$(PYTHON) -m jupyter nbconvert --to notebook --execute --inplace \
 			--ExecutePreprocessor.timeout=3600 $$nb.ipynb || exit 1; \
 	done
+
+# Part 5 (new patients): first run scripts/fetch_external.py in an environment with
+# requirements-external.txt; not part of `make all`.
+external:
+	$(PYTHON) -m jupytext --to ipynb $(NB5).py -o $(NB5).ipynb
+	$(PYTHON) -m jupyter nbconvert --to notebook --execute --inplace $(NB5).ipynb
 
 app:
 	$(PYTHON) -m streamlit run app/streamlit_app.py

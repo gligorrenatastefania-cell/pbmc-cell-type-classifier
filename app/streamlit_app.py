@@ -25,8 +25,7 @@ st.markdown(
     "monocyte, dendritic cell or megakaryocyte. When it is not confident it answers "
     "**Unknown** instead of guessing.\n\n"
     "Accepted files: a 10x Genomics `.h5` file (filtered matrix) or an AnnData `.h5ad` file "
-    "with **raw counts** and gene symbols, holding **one whole blood sample** (the model "
-    "corrects for each sample's overall profile, so sorted cells are not suitable). "
+    "with **raw counts** and gene symbols. "
     "Data is processed in memory and not stored."
 )
 
@@ -86,6 +85,5 @@ if adata is not None:
                        result.drop(columns="genes_in_model_found").to_csv().encode(),
                        file_name="cell_type_predictions.csv")
 
-st.caption("Model: logistic regression trained on the 10x Genomics PBMC 10k sample, "
-           "with a per-sample correction. "
+st.caption("Model: logistic regression trained on the 10x Genomics PBMC 10k sample. "
            "Details and honest limits: see the project README.")

@@ -33,6 +33,7 @@ def test_example_looks_like_blood(result):
 
 
 def test_both_saved_models_load():
+    assert not Predictor.load().per_sample_centering  # the plain model is the default
     assert not Predictor.load("part2").per_sample_centering
     assert Predictor.load("part4").per_sample_centering
 

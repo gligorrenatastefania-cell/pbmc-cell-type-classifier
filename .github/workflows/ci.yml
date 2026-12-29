@@ -20,7 +20,7 @@ jobs:
         run: |
           pip install .
           pbmc-celltype predict app/example_pbmc_500cells.h5ad -o /tmp/predictions.csv
-          pbmc-celltype predict app/example_pbmc_500cells.h5ad --model part2 -o /tmp/predictions_part2.csv
+          pbmc-celltype predict app/example_pbmc_500cells.h5ad --model part4 -o /tmp/predictions_part4.csv
 
   reproduce:
     # Re-runs the whole analysis from the public data and checks that every
