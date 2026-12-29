@@ -27,6 +27,6 @@ All numbers: `results/identity_vs_disease.json`.
   from 84% to 92% between the new studies (60% to 87% before).
 * The labels come largely from the same RNA, so errors shared by the authors and the model are invisible.
 * These are infections, mostly COVID-19. Autoimmune disease was seen only in the exploration.
-* RNASE2 in monocytes of severe COVID-19 was already published
-  ([Xu 2020](https://www.nature.com/articles/s41421-020-00225-2)). We have not shown that this gene set is new.
+* Higher RNASE2 in severe COVID-19 was already published
+  ([s41421-020-00225-2](https://www.nature.com/articles/s41421-020-00225-2)). We have not shown that this gene set is new.
 * FCGR1BP could not be scored: its name carries a suffix in the gene table, so the set has 12 genes at most.
