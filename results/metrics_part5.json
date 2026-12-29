@@ -29,9 +29,9 @@
       "verdict": "helps",
       "balanced, without": 0.8269,
       "balanced, with": 0.8697,
-      "Unknown, without": 0.246,
-      "Unknown, with": 0.4004,
-      "kept accuracy, without": 0.862,
+      "Unknown, without": 0.2466,
+      "Unknown, with": 0.4009,
+      "kept accuracy, without": 0.8619,
       "kept accuracy, with": 0.9461
     },
     "Juvenile dermatomyositis (CITE-seq) / patients": {
@@ -80,9 +80,9 @@
       "verdict": "unclear",
       "balanced, without": 0.4715,
       "balanced, with": 0.6118,
-      "Unknown, without": 0.2346,
-      "Unknown, with": 0.6999,
-      "kept accuracy, without": 0.7894,
+      "Unknown, without": 0.4024,
+      "Unknown, with": 0.7393,
+      "kept accuracy, without": 0.8173,
       "kept accuracy, with": 0.8833
     },
     "Rheumatoid arthritis / healthy": {
@@ -97,10 +97,10 @@
       "verdict": "unclear",
       "balanced, without": 0.4703,
       "balanced, with": 0.6199,
-      "Unknown, without": 0.2527,
-      "Unknown, with": 0.6687,
-      "kept accuracy, without": 0.7866,
-      "kept accuracy, with": 0.887
+      "Unknown, without": 0.4594,
+      "Unknown, with": 0.7163,
+      "kept accuracy, without": 0.8205,
+      "kept accuracy, with": 0.8871
     },
     "COVID-19 (Wilk 2020) / patients": {
       "people": 7,
@@ -114,10 +114,10 @@
       "verdict": "unclear",
       "balanced, without": 0.7541,
       "balanced, with": 0.7723,
-      "Unknown, without": 0.3758,
-      "Unknown, with": 0.4202,
-      "kept accuracy, without": 0.9042,
-      "kept accuracy, with": 0.9362
+      "Unknown, without": 0.3759,
+      "Unknown, with": 0.4203,
+      "kept accuracy, without": 0.9043,
+      "kept accuracy, with": 0.9363
     },
     "COVID-19 (Wilk 2020) / healthy": {
       "people": 6,
@@ -148,10 +148,10 @@
       "verdict": "unclear",
       "balanced, without": 0.8831,
       "balanced, with": 0.8756,
-      "Unknown, without": 0.1772,
-      "Unknown, with": 0.1997,
+      "Unknown, without": 0.1773,
+      "Unknown, with": 0.1998,
       "kept accuracy, without": 0.9221,
-      "kept accuracy, with": 0.929
+      "kept accuracy, with": 0.9291
     },
     "COVID-19 and influenza (Lee 2020) / healthy": {
       "people": 4,

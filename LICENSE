@@ -9,3 +9,9 @@ permission from the copyright holder.
 
 The public datasets used by the analysis are not included here; they are
 downloaded from their original sources and remain under their own terms.
+
+Exception: app/example_pbmc_500cells.h5ad is not covered by the terms above.
+It is a random selection of 500 cells from the dataset "3k PBMCs from a Healthy
+Donor" by 10x Genomics, converted to the AnnData format, and is distributed under
+that dataset's licence, Creative Commons Attribution 4.0 (CC BY 4.0,
+https://creativecommons.org/licenses/by/4.0/).

@@ -221,9 +221,9 @@
     "tests": {
       "7 technologies (Ding)": {
         "accuracy": 0.8297361331991822,
-        "set aside as Unknown": 0.332381292395573,
-        "accuracy on cells kept": 0.928099173553719,
-        "unseen pDCs called Unknown": 0.8536585365853658,
+        "set aside as Unknown": 0.36921878549868553,
+        "accuracy on cells kept": 0.93630048880885,
+        "unseen pDCs called Unknown": 0.8597560975609756,
         "per technology": {
           "10x Chromium (v2)": 0.9523,
           "10x Chromium (v2) A": 0.8667,

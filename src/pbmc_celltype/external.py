@@ -76,3 +76,12 @@ LABELS = {
     ],
 }
 LABEL_MAP = {label: ours for ours, labels in LABELS.items() for label in labels}
+
+# Hao et al. 2021 (Part 4): the authors' fine labels -> this project's 8 types
+HAO_MAP = {"CD14 Mono": "CD14+ monocyte", "CD16 Mono": "CD16+ monocyte",
+           "CD4 Naive": "CD4+ T cell", "CD4 TCM": "CD4+ T cell", "CD4 TEM": "CD4+ T cell",
+           "Treg": "CD4+ T cell", "CD8 Naive": "Cytotoxic T cell", "CD8 TCM": "Cytotoxic T cell",
+           "CD8 TEM": "Cytotoxic T cell", "NK": "Natural killer cell",
+           "NK_CD56bright": "Natural killer cell", "B naive": "B cell", "B intermediate": "B cell",
+           "B memory": "B cell", "cDC1": "Dendritic cell", "cDC2": "Dendritic cell",
+           "Platelet": "Megakaryocyte", "pDC": "Plasmacytoid dendritic cell"}

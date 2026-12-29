@@ -15,31 +15,34 @@ import streamlit as st
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
-from pbmc_celltype.predictor import Predictor  # noqa: E402
+from pbmc_celltype.predictor import DISPLAY_NAMES, MIN_GENES_PER_CELL, InputError, Predictor  # noqa: E402
 
 EXAMPLE = ROOT / "app" / "example_pbmc_500cells.h5ad"
 
 # For each cell type: its fixed color, what it does, and genes typically active in it.
 CELL_TYPES = {
     "CD4+ T cell": ("#257de0", "The coordinator. It recognises a threat and directs other immune "
-                    "cells. Young CD8+ T cells that do not kill yet are usually placed here too.",
+                    "cells. In practice this class means T cells that do not kill: naive CD8+ T "
+                    "cells look very similar and are usually placed here too.",
                     "CD3D, IL7R, CCR7"),
     "Cytotoxic T cell": ("#f47230", "The trained killer. It destroys cells infected by a virus and "
-                         "some cancer cells.", "CD8A, GZMA, NKG7"),
+                         "some cancer cells. The model recognises it by its killing genes, so a few "
+                         "CD4+ T cells that kill are placed here too.", "CD3D, CD8A, GZMA, NKG7"),
     "Natural killer cell": ("#00b894", "The fast killer. It attacks abnormal cells without having "
                             "met them before.", "GNLY, NKG7, KLRD1"),
     "B cell": ("#f2a600", "The antibody maker. Once activated, it can turn into a cell that "
                "releases antibodies.", "MS4A1, CD79A, CD79B"),
     "CD14+ monocyte": ("#ee7fac", "The classical monocyte. It swallows microbes and can enter "
-                       "tissue, where it becomes a macrophage.", "CD14, LYZ, S100A8"),
+                       "tissue, where it may become a macrophage.", "CD14, LYZ, S100A8"),
     "CD16+ monocyte": ("#008a17", "The patrolling monocyte. It moves along the vessel wall and "
-                       "looks for damage.", "FCGR3A, MS4A7, LST1"),
+                       "looks for damage. Cells between the two monocyte types also carry CD16.", "FCGR3A, MS4A7, LST1"),
     "Dendritic cell": ("#6a4ce2", "The messenger. It shows pieces of microbes to T cells, which "
-                       "starts a targeted response.", "FCER1A, CLEC10A, CD1C"),
-    "Megakaryocyte": ("#ec4647", "The platelet maker. In blood samples this is mostly platelets, "
-                      "the fragments that help blood clot.", "PPBP, PF4, GP9"),
+                       "starts a targeted response. The model learned the most common blood type "
+                       "(conventional, mostly cDC2), not plasmacytoid dendritic cells.", "FCER1A, CLEC10A, CD1C"),
+    "Platelet / megakaryocyte": ("#ec4647", "Platelets are small cell fragments that help blood clot. The "
+                                 "large cells that make them, megakaryocytes, live mostly in the bone marrow.", "PPBP, PF4, GP9"),
     "Unknown": ("#9a9a9a", "The model is not sure enough to give a name. The cell may be of a type "
-                "it never learned, be damaged, or lie between two types.", ""),
+                "it never learned, be of poor quality, or lie between two types.", ""),
 }
 
 st.set_page_config(page_title="Which immune cell is this?", layout="wide")
@@ -51,7 +54,8 @@ st.markdown(
     "**Unknown** instead of guessing.\n\n"
     "Accepted files: a 10x Genomics `.h5` file (filtered matrix) or an AnnData `.h5ad` file "
     "with **raw counts** and gene symbols. "
-    "Data is processed in memory and not stored."
+    "Your file is used only for this analysis: the server keeps it in memory while the page is open, "
+    "writes it to a temporary file to read it, and deletes that file at once."
 )
 
 
@@ -151,12 +155,15 @@ elif upload is not None:
 
 present: set[str] = set()
 if adata is not None:
-    result = model.predict(adata)
+    try:
+        result = model.predict(adata).replace(DISPLAY_NAMES)
+    except InputError as err:
+        st.error(str(err))
+        adata = None
+
+if adata is not None:
     present = set(result["call"])
     found = int(result["genes_in_model_found"].iloc[0])
-    if found < 0.5 * len(model.genes):
-        st.warning("Fewer than half of the model's genes are in this file. Check that genes are "
-                   "named with human gene symbols (e.g. CD3E, MS4A1) and that it holds raw counts.")
     unknown = int((result["call"] == "Unknown").sum())
     boxes = st.columns(4)
     boxes[0].metric("Cells read", f"{adata.n_obs:,}")
@@ -169,8 +176,17 @@ if adata is not None:
     left.altair_chart(type_chart(result["call"]))
     right.subheader("How sure is the model?")
     right.altair_chart(confidence_chart(result, model.threshold))
-    right.caption(f"Cells to the left of the dashed line are called Unknown: the model gives a name "
-                  f"only when it is at least {model.threshold:.0%} confident.")
+    right.caption(f"Cells to the left of the dashed line are called Unknown. This confidence is the model's own "
+                  "score, not the chance of being right: on data from other labs, named cells were "
+                  "right 82% to 93% of the time. "
+                  f"Cells with fewer than {MIN_GENES_PER_CELL} detected genes are Unknown at any confidence.")
+    if unknown:
+        why = result["why_unknown"].value_counts()
+        meaning = {"ambiguous": "two types are both plausible",
+                   "low confidence": "the evidence points to no type clearly",
+                   "poor quality": f"fewer than {MIN_GENES_PER_CELL} genes were detected in the cell"}
+        left.markdown("**Why Unknown?**  \n" + "  \n".join(
+            f"{why[k]:,} {k}: {text}" for k, text in meaning.items() if k in why))
 
 st.subheader("What each cell type does")
 type_guide(present)
@@ -179,8 +195,10 @@ if adata is not None:
     st.subheader("Result for each cell")
     table = result.drop(columns="genes_in_model_found")
     st.dataframe(table.head(500).rename_axis("cell").rename(columns={
-        "cell_type": "most likely type", "call": "final answer"}),
-        column_order=["final answer", "confidence", "most likely type"])
+        "cell_type": "most likely type", "call": "final answer",
+        "why_unknown": "why Unknown", "second_type": "second most likely", "genes_detected": "genes detected"}),
+        column_order=["final answer", "why Unknown", "confidence", "most likely type",
+                      "second most likely", "genes detected"])
     if len(table) > 500:
         st.caption("The first 500 cells are shown; the download has all of them.")
     st.download_button("Download all predictions (CSV)", table.to_csv().encode(),

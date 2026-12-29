@@ -1,0 +1,218 @@
+{
+ "genes": {
+  "genes shared with the test set (used model)": {
+   "genes": 1636,
+   "accuracy on 7 technologies": 0.7974
+  },
+  "genes chosen from the training sample alone": {
+   "genes": 2000,
+   "accuracy on 7 technologies": 0.7907
+  }
+ },
+ "validation": {
+  "genes chosen once, on all cells (used in Part 2)": 0.9853,
+  "genes chosen again inside each fold": 0.9851
+ },
+ "confidence": {
+  "7 technologies (Ding)": {
+   "set aside as Unknown": 0.2986,
+   "mean stated confidence": 0.9869,
+   "really correct": 0.8895,
+   "unseen pDCs called Unknown": 0.878
+  },
+  "protein labels (Hao)": {
+   "set aside as Unknown": 0.1368,
+   "mean stated confidence": 0.9894,
+   "really correct": 0.9344,
+   "unseen pDCs called Unknown": 0.6992
+  },
+  "Lupus (Perez 2022)": {
+   "set aside as Unknown": 0.2376,
+   "mean stated confidence": 0.9848,
+   "really correct": 0.8877,
+   "unseen pDCs called Unknown": 0.7241
+  },
+  "Juvenile dermatomyositis (CITE-seq)": {
+   "set aside as Unknown": 0.0567,
+   "mean stated confidence": 0.9938,
+   "really correct": 0.8596,
+   "unseen pDCs called Unknown": 0.8617
+  },
+  "Rheumatoid arthritis": {
+   "set aside as Unknown": 0.4302,
+   "mean stated confidence": 0.9882,
+   "really correct": 0.8188
+  },
+  "COVID-19 (Wilk 2020)": {
+   "set aside as Unknown": 0.3675,
+   "mean stated confidence": 0.9827,
+   "really correct": 0.896,
+   "unseen pDCs called Unknown": 0.8411
+  },
+  "COVID-19 and influenza (Lee 2020)": {
+   "set aside as Unknown": 0.1892,
+   "mean stated confidence": 0.9891,
+   "really correct": 0.9231
+  }
+ },
+ "quality": {
+  "7 technologies (Ding)": {
+   "under 200": {
+    "cells": 2019,
+    "accuracy": 0.5126,
+    "above the cut-off": 1330,
+    "accuracy above the cut-off": 0.5338
+   },
+   "200-499": {
+    "cells": 6498,
+    "accuracy": 0.6447,
+    "above the cut-off": 3650,
+    "accuracy above the cut-off": 0.7496
+   },
+   "500-999": {
+    "cells": 11923,
+    "accuracy": 0.854,
+    "above the cut-off": 9074,
+    "accuracy above the cut-off": 0.9162
+   },
+   "1000 or more": {
+    "cells": 10371,
+    "accuracy": 0.8834,
+    "above the cut-off": 8888,
+    "accuracy above the cut-off": 0.9198
+   }
+  },
+  "protein labels (Hao)": {
+   "500-999": {
+    "cells": 11844,
+    "accuracy": 0.8842,
+    "above the cut-off": 10103,
+    "accuracy above the cut-off": 0.9251
+   },
+   "1000 or more": {
+    "cells": 34623,
+    "accuracy": 0.8972,
+    "above the cut-off": 30007,
+    "accuracy above the cut-off": 0.9375
+   }
+  },
+  "Lupus (Perez 2022)": {
+   "under 200": {
+    "cells": 11,
+    "accuracy": 1.0,
+    "above the cut-off": 11,
+    "accuracy above the cut-off": 1.0
+   },
+   "200-499": {
+    "cells": 8527,
+    "accuracy": 0.7415,
+    "above the cut-off": 5410,
+    "accuracy above the cut-off": 0.8322
+   },
+   "500-999": {
+    "cells": 38317,
+    "accuracy": 0.8496,
+    "above the cut-off": 29452,
+    "accuracy above the cut-off": 0.8848
+   },
+   "1000 or more": {
+    "cells": 12233,
+    "accuracy": 0.8901,
+    "above the cut-off": 10192,
+    "accuracy above the cut-off": 0.9254
+   }
+  },
+  "Juvenile dermatomyositis (CITE-seq)": {
+   "200-499": {
+    "cells": 539,
+    "accuracy": 0.8776,
+    "above the cut-off": 449,
+    "accuracy above the cut-off": 0.9421
+   },
+   "500-999": {
+    "cells": 3342,
+    "accuracy": 0.8773,
+    "above the cut-off": 2911,
+    "accuracy above the cut-off": 0.9069
+   },
+   "1000 or more": {
+    "cells": 33093,
+    "accuracy": 0.8426,
+    "above the cut-off": 31519,
+    "accuracy above the cut-off": 0.8541
+   }
+  },
+  "Rheumatoid arthritis": {
+   "under 200": {
+    "cells": 16374,
+    "accuracy": 0.6025,
+    "above the cut-off": 12745,
+    "accuracy above the cut-off": 0.6944
+   },
+   "200-499": {
+    "cells": 45641,
+    "accuracy": 0.7261,
+    "above the cut-off": 33923,
+    "accuracy above the cut-off": 0.7988
+   },
+   "500-999": {
+    "cells": 6225,
+    "accuracy": 0.8848,
+    "above the cut-off": 4962,
+    "accuracy above the cut-off": 0.9553
+   }
+  },
+  "COVID-19 (Wilk 2020)": {
+   "under 200": {
+    "cells": 1,
+    "accuracy": 0.0,
+    "above the cut-off": 1,
+    "accuracy above the cut-off": 0.0
+   },
+   "200-499": {
+    "cells": 508,
+    "accuracy": 0.5177,
+    "above the cut-off": 242,
+    "accuracy above the cut-off": 0.6322
+   },
+   "500-999": {
+    "cells": 10355,
+    "accuracy": 0.7364,
+    "above the cut-off": 6031,
+    "accuracy above the cut-off": 0.8599
+   },
+   "1000 or more": {
+    "cells": 8329,
+    "accuracy": 0.8636,
+    "above the cut-off": 5868,
+    "accuracy above the cut-off": 0.9441
+   }
+  },
+  "COVID-19 and influenza (Lee 2020)": {
+   "under 200": {
+    "cells": 2,
+    "accuracy": 0.5,
+    "above the cut-off": 2,
+    "accuracy above the cut-off": 0.5
+   },
+   "200-499": {
+    "cells": 2286,
+    "accuracy": 0.7419,
+    "above the cut-off": 1802,
+    "accuracy above the cut-off": 0.823
+   },
+   "500-999": {
+    "cells": 1826,
+    "accuracy": 0.8467,
+    "above the cut-off": 1321,
+    "accuracy above the cut-off": 0.9205
+   },
+   "1000 or more": {
+    "cells": 24280,
+    "accuracy": 0.8865,
+    "above the cut-off": 19899,
+    "accuracy above the cut-off": 0.9324
+   }
+  }
+ }
+}

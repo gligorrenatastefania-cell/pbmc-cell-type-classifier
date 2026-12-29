@@ -41,6 +41,7 @@ from sklearn.metrics import accuracy_score
 from sklearn.model_selection import StratifiedKFold, cross_val_predict
 
 from pbmc_celltype import annotate as an
+from pbmc_celltype.external import HAO_MAP
 from pbmc_celltype import data, evaluate as ev, model as mdl
 from pbmc_celltype.predictor import Predictor
 
@@ -78,13 +79,6 @@ kang_truth = kang.obs["seurat_annotations"].astype(str).map(KANG_MAP).fillna("le
 kang_groups = kang.obs["stim"].astype(str).values
 
 hao = data.load_hao5p()
-HAO_MAP = {"CD14 Mono": "CD14+ monocyte", "CD16 Mono": "CD16+ monocyte",
-           "CD4 Naive": "CD4+ T cell", "CD4 TCM": "CD4+ T cell", "CD4 TEM": "CD4+ T cell",
-           "Treg": "CD4+ T cell", "CD8 Naive": "Cytotoxic T cell", "CD8 TCM": "Cytotoxic T cell",
-           "CD8 TEM": "Cytotoxic T cell", "NK": "Natural killer cell",
-           "NK_CD56bright": "Natural killer cell", "B naive": "B cell", "B intermediate": "B cell",
-           "B memory": "B cell", "cDC1": "Dendritic cell", "cDC2": "Dendritic cell",
-           "Platelet": "Megakaryocyte", "pDC": "Plasmacytoid dendritic cell"}
 hao_l2 = hao.obs["celltype.l2"].astype(str).values
 hao_truth = pd.Series(hao_l2).map(HAO_MAP).fillna("left out").values
 hao_donor = hao.obs["donor"].astype(str).values
@@ -432,10 +426,10 @@ print(f"cut-off {cut_c:.3f}; saved model agrees with the in-memory one on {same:
 pd.DataFrame({k: {m: v for m, v in d.items() if m != "per technology"} for k, d in final_rows.items()}).T.round(3)
 
 # %% [markdown]
-# Compared with the Part 2 model (table in B), the corrected model sets aside more cells as
-# "Unknown" on the 7 technologies (about 33% instead of 26%) and about the same share on
+# Compared with the Part 2 model, the corrected model sets aside more cells as
+# "Unknown" on the 7 technologies (about 37% instead of 30%, counting cells with fewer than 200 genes) and about the same share on
 # the patients (about half), but the cells it keeps are right more often: about 93% instead
-# of 87% on the 7 technologies, and about 97% instead of 83% on the patients. The cut-off
+# of 89% on the 7 technologies, and about 97% instead of 83% on the patients. The cut-off
 # can be changed in `src/pbmc_celltype/model_files/part4.json`.
 
 # %% [markdown]

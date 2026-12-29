@@ -7,7 +7,7 @@ NB4 = notebooks/04_better_labels_and_patients
 
 NB5 = notebooks/05_external_patients
 
-.PHONY: all install notebook external test clean app
+.PHONY: all install notebook external robustness test clean app
 
 all: notebook test
 
@@ -26,6 +26,9 @@ notebook:
 external:
 	$(PYTHON) -m jupytext --to ipynb $(NB5).py -o $(NB5).ipynb
 	$(PYTHON) -m jupyter nbconvert --to notebook --execute --inplace $(NB5).ipynb
+
+robustness:
+	$(PYTHON) scripts/check_robustness.py
 
 app:
 	$(PYTHON) -m streamlit run app/streamlit_app.py

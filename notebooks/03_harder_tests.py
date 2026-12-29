@@ -275,8 +275,8 @@ naive_memory.round(3)
 # (v1, v2, v3). Each is labelled with the Part 2 method, then models are trained on:
 # each sample alone; four smaller samples pooled and randomly cut down to the size of
 # PBMC 10k (three different random cuts); and all samples together. All are tested on the
-# 7-technology benchmark. (10x does not say whether these samples come from different
-# people, so "several samples" is not guaranteed to mean "several donors".)
+# 7-technology benchmark. (10x states that the 3k and 6k samples come from the same donor,
+# so four samples do not mean four donors.)
 
 # %%
 samples = {

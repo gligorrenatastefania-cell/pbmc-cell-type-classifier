@@ -5,6 +5,6 @@
   "upload_type": "software",
   "access_right": "open",
   "license": "other-closed",
-  "version": "0.5.1",
+  "version": "0.5.2",
   "keywords": ["single-cell RNA-seq", "cell type annotation", "PBMC", "machine learning"]
 }

@@ -203,8 +203,9 @@ per_type.round(2)
 # with a usual mix of cells that look technically different from healthy 10x data.
 #
 # Two other points. In the rheumatoid arthritis study both this model and CellTypist do
-# poorly, and almost no cell labelled "dendritic" by the authors is recognised by either. That may
-# come from the labels or the data; it was not investigated. And in juvenile dermatomyositis,
+# poorly, and almost no cell labelled "dendritic" by the authors is recognised by either. A later
+# check (`results/robustness.json`) points to the data: 91% of these cells have fewer than 500
+# detected genes, and accuracy rises from 60% (under 200 genes) to 88% (500 or more). And in juvenile dermatomyositis,
 # where proteins helped to make the labels, naive CD8+ T cells are again called CD4+, the known limit from Part 4;
 # CellTypist is clearly better there.
 

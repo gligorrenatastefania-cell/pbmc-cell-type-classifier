@@ -17,11 +17,47 @@ from pathlib import Path
 import anndata as ad
 import numpy as np
 import pandas as pd
+import scipy.sparse as sp
 
 from .model import feature_matrix
 
 MODEL_DIR = Path(__file__).resolve().parent / "model_files"
 DEFAULT_MODEL = "part2"
+
+# A cell with fewer detected genes than this is not named. It is the usual quality limit,
+# the same one applied to the training cells, so the model never learned from such cells.
+MIN_GENES_PER_CELL = 200
+# A file must hold at least this share of the model's genes.
+MIN_GENE_COVERAGE = 0.5
+# Names shown to users. In blood samples this class is mostly platelets.
+DISPLAY_NAMES = {"Megakaryocyte": "Platelet / megakaryocyte"}
+
+
+class InputError(ValueError):
+    """The file cannot be used; the message says why, in plain words."""
+
+
+def check_counts(counts: ad.AnnData, genes: list[str]) -> None:
+    """Refuse input that would give confident but meaningless answers."""
+    if counts.n_obs == 0:
+        raise InputError("The file has no cells.")
+    found = int(pd.Index(counts.var_names).isin(genes).sum())
+    if found < MIN_GENE_COVERAGE * len(genes):
+        raise InputError(f"Only {found:,} of the model's {len(genes):,} genes are in the file (at least half "
+                         "are needed). Check that genes are named with human gene symbols, such as CD3E.")
+    values = np.asarray(counts.X.data if sp.issparse(counts.X) else counts.X).ravel()
+    if not np.isfinite(values).all():
+        raise InputError("The file has missing or infinite values. Raw counts are needed.")
+    if (values < 0).any():
+        raise InputError("The file has negative values, so it was scaled or corrected. Raw counts are needed.")
+    if (values != np.round(values)).any():
+        # Some methods give fractional counts, which is fine. Normalised data is recognised by
+        # small values (log scale) or by the same total in every cell.
+        totals = np.asarray(counts.X.sum(axis=1)).ravel()
+        totals = totals[totals > 0]
+        same_total = len(totals) > 1 and np.ptp(totals) < 1e-3 * totals.mean()
+        if values.max() < 25 or same_total:
+            raise InputError("The values look normalised or log-transformed. Raw counts are needed.")
 
 
 @dataclass
@@ -53,7 +89,13 @@ class Predictor:
         `samples` (one value per cell) says which cells belong to the same sample; it is
         only used by a model with per-sample centering. By default all cells are treated
         as one sample.
+
+        `call` is the final answer: a cell type, or "Unknown". `why_unknown` gives the reason:
+        "poor quality" (too few genes detected), "ambiguous" (two types together reach the
+        cut-off, see `second_type`) or "low confidence" (the evidence is spread wider).
+        Raises InputError if the data cannot be used.
         """
+        check_counts(counts, self.genes)
         x = feature_matrix(counts, self.genes)
         logits = np.asarray(x @ self.coef.T) + self.intercept
         if self.per_sample_centering:
@@ -69,6 +111,17 @@ class Predictor:
         conf = proba.max(axis=1)
         label = np.array(self.classes, dtype=object)[best]
         out = pd.DataFrame({"cell_type": label, "confidence": conf.round(4)}, index=counts.obs_names)
-        out["call"] = np.where(conf >= self.threshold, out["cell_type"], "Unknown")
+        n_genes = np.asarray((counts.X > 0).sum(axis=1)).ravel()
+        poor = n_genes < MIN_GENES_PER_CELL
+        unsure = conf < self.threshold
+        rest = proba.copy()
+        rest[np.arange(len(best)), best] = -1
+        second = rest.argmax(axis=1)
+        ambiguous = conf + rest.max(axis=1) >= self.threshold
+        out["call"] = np.where(poor | unsure, "Unknown", out["cell_type"])
+        out["why_unknown"] = np.select([poor, unsure & ambiguous, unsure],
+                                       ["poor quality", "ambiguous", "low confidence"], default="")
+        out["second_type"] = np.array(self.classes, dtype=object)[second]
+        out["genes_detected"] = n_genes
         out["genes_in_model_found"] = int(pd.Index(counts.var_names).isin(self.genes).sum())
         return out

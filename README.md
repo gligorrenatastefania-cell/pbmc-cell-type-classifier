@@ -44,7 +44,7 @@ automatically, then asks the questions that matter before anyone should trust it
 | Deep learning (scANVI) | Better on the 7 technologies (**84%** vs **80%**) and on the lupus patients (**74%** vs **62%**), but much slower and harder to explain |
 | Finer cell types (12) | **95.0%** inside the training sample; separating naive from memory CD4+ T cells on another study's labels is hard for both tools |
 | One big sample or several smaller ones? | Four smaller samples pooled to the same size do about as well (**78–80%** vs **80%**) |
-| Labels made with proteins (Hao 2021, 8 new donors, 49,147 cells) | **90%** (CellTypist **93%**); the model's "cytotoxic T cell" turns out to mean *T cells that kill*, so naive CD8+ T cells are called CD4+ |
+| Labels made with proteins (Hao 2021, 8 new donors, 49,147 cells) | **89.4%** (CellTypist **92.8%**); the model's "cytotoxic T cell" turns out to mean *T cells that kill*, so naive CD8+ T cells are called CD4+ |
 | A simple correction for each sample | Looked excellent on those lupus patients (**62%** to **88%**), but **did not hold up on 73 new patients** from five other studies: it helped clearly in one and made no clear difference in four. Not used by default |
 | Accuracy on those 73 new patients (default model) | **80–86%** in four studies, **72%** in the fifth (CellTypist: 80–93% and 73%) |
 
@@ -66,7 +66,10 @@ pbmc-celltype predict my_sample_filtered_feature_bc_matrix.h5 -o cell_types.csv
 
 The input can be a 10x Genomics `.h5` file, a 10x folder (`matrix.mtx`, `genes.tsv`,
 `barcodes.tsv`) or an AnnData `.h5ad` file with raw counts. The output has, for every cell,
-the predicted type, the model's confidence and the final call (the type, or *Unknown*).
+the predicted type, the model's confidence, the final call (the type, or *Unknown*) and, for an
+*Unknown* cell, the reason: *poor quality* (fewer than 200 genes detected), *ambiguous* (two types
+are both plausible) or *low confidence*. Files with normalised, negative or missing values, or with
+fewer than half of the model's genes, are refused with an explanation.
 
 An optional model, `--model part4`, corrects each sample separately. Use it only on whole
 blood samples with a usual mix of cells, never on sorted cells, and compare it with the default:
@@ -90,7 +93,7 @@ The app includes an example file (500 cells), so it can be tried without any dat
 |---|---|---|
 | Training, first model | [10x Genomics PBMC 3k](https://cf.10xgenomics.com/samples/cell-exp/1.1.0/pbmc3k/pbmc3k_filtered_gene_bc_matrices.tar.gz): 2,700 blood cells from one healthy donor | This project, from known marker genes |
 | Training, improved model | [10x Genomics PBMC 10k (v3)](https://cf.10xgenomics.com/samples/cell-exp/3.0.0/pbmc_10k_v3/pbmc_10k_v3_filtered_feature_bc_matrix.h5): ~11,800 cells, newer chemistry | This project, same method |
-| Training, sample comparison | Three more 10x Genomics blood samples: [PBMC 6k (v1)](https://cf.10xgenomics.com/samples/cell-exp/1.1.0/pbmc6k/pbmc6k_filtered_gene_bc_matrices.tar.gz), [PBMC 8k (v2)](https://cf.10xgenomics.com/samples/cell-exp/2.1.0/pbmc8k/pbmc8k_filtered_gene_bc_matrices.tar.gz), [PBMC 5k (v3)](https://cf.10xgenomics.com/samples/cell-exp/3.0.2/5k_pbmc_v3/5k_pbmc_v3_filtered_feature_bc_matrix.h5) | This project, same method |
+| Training, sample comparison | Three more 10x Genomics blood samples: [PBMC 6k (v1)](https://cf.10xgenomics.com/samples/cell-exp/1.1.0/pbmc6k/pbmc6k_filtered_gene_bc_matrices.tar.gz), [PBMC 8k (v2)](https://cf.10xgenomics.com/samples/cell-exp/2.1.0/pbmc8k/pbmc8k_filtered_gene_bc_matrices.tar.gz), [PBMC 5k (v3)](https://cf.10xgenomics.com/samples/cell-exp/3.0.2/5k_pbmc_v3/5k_pbmc_v3_filtered_feature_bc_matrix.h5). 10x Genomics states that the 3k and 6k samples come from the same donor | This project, same method |
 | Test, patients | Kang et al. 2018, *Nature Biotechnology* 36:89 ([GEO GSE96583](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE96583)), via the `ifnb` SeuratData package: blood cells from 8 lupus patients, untreated and stimulated with interferon-beta | The Seurat team |
 | Test, new patients (Part 5) | Five studies from [CELLxGENE Census](https://chanzuckerberg.github.io/cellxgene-census/) 2025-01-30, 73 patients and 43 healthy donors: lupus ([Perez 2022](https://doi.org/10.1126/science.abf1970)), [juvenile dermatomyositis](https://doi.org/10.1172/jci.insight.176963), [rheumatoid arthritis](https://doi.org/10.1172/jci.insight.178499), COVID-19 ([Wilk 2020](https://doi.org/10.1038/s41591-020-0944-y)), COVID-19 and influenza ([Lee 2020](https://doi.org/10.1126/sciimmunol.abd1554)) | Each study's own authors |
 | Test, protein-based labels | Hao et al. 2021, *Cell* 184:3573 ([GEO GSE164378](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE164378), 5' part): 49,147 blood cells from 8 healthy donors, measured with 10x Genomics' 5' kit together with 228 surface proteins (CITE-seq) | The study's authors, using RNA **and** proteins |
@@ -156,7 +159,7 @@ The improved model is saved as plain numbers in
 Part 3 left open:
 
 - **Labels made with proteins.** On Hao et al.'s 8 donors, labelled with RNA and 228
-  surface proteins, the model is right on 90% of cells (CellTypist 93%). The errors are
+  surface proteins, the model is right on 89.4% of cells (CellTypist 92.8%). The errors are
   instructive: the model's "cytotoxic T cell" class was defined by killing genes, so 94% of
   naive CD8+ T cells (which do not kill yet) are called CD4+, and a quarter of effector-memory
   CD4+ T cells (which do) are called cytotoxic. The model learned exactly the rule it was
@@ -200,7 +203,10 @@ are reported:
 - **One reason, shown by experiment:** if one cell type fills the sample, the sample's
   average *is* that type, and subtracting it erases the signal. When samples were made 80% B
   cells, accuracy on the same cells fell from 96% to 47%.
-- **Rheumatoid arthritis is hard for both tools**; the cause was not investigated.
+- **Rheumatoid arthritis is hard for both tools, mostly because its cells carry little
+  information**: 91% of them have fewer than 500 detected genes. The model is right on 60% of
+  cells with under 200 genes, 73% with 200 to 499 and 88% with 500 or more (checked after the
+  results were known).
 - **These numbers replace those of v0.5.0** (see [Correction](#correction-in-v051) below). The same
   rules and cells were used, with both models trained to the end.
 
@@ -221,6 +227,26 @@ both. The setting was not re-tuned to
 win the points back, because that would mean tuning on the test data. The per-sample
 correction (Part 4) barely moved. In Part 5 one verdict changed: "hurts" became "unclear" for
 the COVID-19 patients of Wilk 2020.
+
+## Added in v0.5.2 after an outside review
+
+- **An empty cell used to be called a CD4+ T cell with 99.95% confidence.** With no gene
+  detected, only the model's built-in preference for the most common type was left. Cells with
+  fewer than 200 detected genes, the usual quality limit, are now always *Unknown*, and
+  unsuitable files are refused. The accuracy figures in this README count every cell and do not
+  depend on this change. The share of *Unknown* grew: from 26% to 30% on the 7 technologies and
+  from 24% to 43% in the rheumatoid arthritis study, where many cells carry few genes; it barely changed
+  elsewhere. Cells that do get a name are now right more often in both (87% to 89%; 79% to 82%).
+- **The model is too sure of itself on data from other labs.** When it names a cell, its average
+  confidence is 98–99%, but it is right 82% to 93% of the time, depending on the study. Its confidence
+  is good for ranking cells, not as a probability.
+- **The choice of genes did not flatter the results.** The model uses only genes that the
+  7-technology test set also measures. Choosing genes without looking at that set gives 79.1%
+  instead of 79.7%. Choosing them again inside each cross-validation fold leaves the internal
+  score at 98.5%.
+
+The numbers are in [`results/robustness.json`](results/robustness.json), from
+[`scripts/check_robustness.py`](scripts/check_robustness.py).
 
 ## What I learned (and the limits)
 
@@ -249,6 +275,11 @@ the COVID-19 patients of Wilk 2020.
   the test with rules fixed in advance showed it.
 - **Check that training has finished.** A result can depend on where the computer happened to
   stop. Re-running everything on other machines is what revealed it.
+- **No untouched test set is left.** The 7 technologies and the first lupus patients guided
+  choices in Parts 2 to 4, and the five patient studies have now been used twice. A future model needs
+  new data for its final test.
+- **The internal score is optimistic by design.** All training cells come from one person, and
+  their labels come from the same genes the model reads. The outside tests are the ones to trust.
 - **Still a research model.** The tests cover eight studies of healthy people and patients, but only blood,
   and only a few diseases. It is not a medical tool.
 
@@ -283,7 +314,7 @@ make all          # downloads ~420 MB of public data, runs notebooks 1 to 4 and 
 ```
 
 Part 5 needs one extra download (about 224,000 cells, a few minutes), with its own small
-environment, and is not part of `make all` or of the automatic check:
+environment, so it is not part of `make all`:
 
 ```bash
 python -m venv .venv-ext && .venv-ext/bin/pip install -r requirements-external.txt
@@ -292,7 +323,7 @@ make external
 ```
 
 On every change pushed to GitHub, an automatic check (GitHub Actions) runs the tests, then
-re-runs Parts 1 to 4 from the public data and fails if any result moves by more than
+re-runs Parts 1 to 5 from the public data and fails if any result moves by more than
 2%. Two exceptions are allowed 5%, because they still depend on the computer's processor:
 CellTypist's majority-voting scores (moved by up to 2.5 points on GitHub's machines) and
 scANVI (neural-network training).
@@ -318,4 +349,7 @@ This DOI always leads to the newest archived version. GitHub also shows a
 ## License
 
 All rights reserved; see [LICENSE](LICENSE). This repository is public for viewing only.
-The example file in `app/` is a 500-cell subset of the 10x Genomics PBMC 3k dataset.
+
+The example file in `app/` is an exception: it is a random selection of 500 cells from the 10x
+Genomics dataset *3k PBMCs from a Healthy Donor*, converted to AnnData, and stays under that
+dataset's licence, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).

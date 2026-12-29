@@ -10,13 +10,12 @@ them apart with --sample-column.
 from __future__ import annotations
 
 import argparse
-import sys
 from pathlib import Path
 
 import anndata as ad
 import scanpy as sc
 
-from .predictor import DEFAULT_MODEL, Predictor
+from .predictor import DEFAULT_MODEL, DISPLAY_NAMES, InputError, Predictor
 
 
 def read_counts(path: Path) -> ad.AnnData:
@@ -52,14 +51,17 @@ def main(argv: list[str] | None = None) -> int:
             raise SystemExit(f"column {args.sample_column!r} not found in the cell table")
         samples = adata.obs[args.sample_column].astype(str).values
     model = Predictor.load(args.model)
-    result = model.predict(adata, samples=samples)
+    try:
+        result = model.predict(adata, samples=samples).replace(DISPLAY_NAMES)
+    except InputError as err:
+        raise SystemExit(f"error: {err}")
     found = int(result["genes_in_model_found"].iloc[0])
     result.drop(columns="genes_in_model_found").to_csv(args.output)
     print(f"{adata.n_obs} cells, {found}/{len(model.genes)} model genes found -> {args.output}")
     print(result["call"].value_counts().to_string())
-    if found < 0.5 * len(model.genes):
-        print("warning: fewer than half of the model's genes were found; check gene symbols and raw counts",
-              file=sys.stderr)
+    reasons = result["why_unknown"][result["why_unknown"] != ""].value_counts()
+    if len(reasons):
+        print("why Unknown: " + ", ".join(f"{k} {v}" for k, v in reasons.items()))
     return 0
 
 
