@@ -117,4 +117,17 @@ Published classifiers may have seen related diseases in training.
 
 ## Changes after this version
 
-None.
+**2026-12-30, after development, before any expression or protein value of the test cohorts was read.** Only file structure
+(antibody names, cell counts, sample sheets) had been seen by then.
+
+1. **GSE189050 (lupus) leaves the test.** Its antibody list has no CD3, and the fixed rules need CD3 for every type. It was a secondary cohort;
+   the primary comparison does not change.
+2. **CellTypist is also run with its majority voting**, as a separate competitor that must be beaten too. This makes the test harder.
+3. **SingleR**: the Monaco reference comes from the original GEO deposit (GSE107011), because the packaged copy could not be reached.
+4. **Who counts as what.** Sepsis: 32 patients; 3 healthy; the 5 intensive-care patients without sepsis are neither, and are shown apart.
+   Infections: the sample the authors call "acute"; healthy = two healthy donors and the malaria volunteers before infection (they
+   also appear among the patients, a month later). Kidney-transplant patients before BK virus are left out, as are all recovery samples.
+5. **At most 2,500 cells per person**, drawn at random after the protein rules were applied to all cells.
+   In the infection cohort a cell belongs to a person only if exactly that person's two hashtags are positive.
+6. Training used at most 800 cells per cohort and type.
+7. The chosen settings and both models are frozen in `models/robust/` and `results/robust/development.json`, in the same commit as this note.

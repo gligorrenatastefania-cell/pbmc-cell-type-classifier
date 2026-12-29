@@ -1,0 +1,986 @@
+{
+ "genes in all cohorts": 13969,
+ "people": {
+  "GSE144744": 42,
+  "GSE194315": 88,
+  "Hao": 8,
+  "Stephenson": 116
+ },
+ "cells": 72874,
+ "grid": [
+  {
+   "kind": "stable",
+   "k": 200,
+   "C": 0.001,
+   "held": "Hao",
+   "score": 0.9623,
+   "score_t": 0.9834
+  },
+  {
+   "kind": "stable",
+   "k": 200,
+   "C": 0.01,
+   "held": "Hao",
+   "score": 0.9656,
+   "score_t": 0.9804
+  },
+  {
+   "kind": "stable",
+   "k": 200,
+   "C": 0.1,
+   "held": "Hao",
+   "score": 0.9625,
+   "score_t": 0.9768
+  },
+  {
+   "kind": "stable",
+   "k": 500,
+   "C": 0.001,
+   "held": "Hao",
+   "score": 0.9656,
+   "score_t": 0.9858
+  },
+  {
+   "kind": "stable",
+   "k": 500,
+   "C": 0.01,
+   "held": "Hao",
+   "score": 0.9717,
+   "score_t": 0.9846
+  },
+  {
+   "kind": "stable",
+   "k": 500,
+   "C": 0.1,
+   "held": "Hao",
+   "score": 0.9608,
+   "score_t": 0.972
+  },
+  {
+   "kind": "stable",
+   "k": 1000,
+   "C": 0.001,
+   "held": "Hao",
+   "score": 0.9686,
+   "score_t": 0.9877
+  },
+  {
+   "kind": "stable",
+   "k": 1000,
+   "C": 0.01,
+   "held": "Hao",
+   "score": 0.9679,
+   "score_t": 0.9831
+  },
+  {
+   "kind": "stable",
+   "k": 1000,
+   "C": 0.1,
+   "held": "Hao",
+   "score": 0.9539,
+   "score_t": 0.9672
+  },
+  {
+   "kind": "stable",
+   "k": 2000,
+   "C": 0.001,
+   "held": "Hao",
+   "score": 0.9702,
+   "score_t": 0.9887
+  },
+  {
+   "kind": "stable",
+   "k": 2000,
+   "C": 0.01,
+   "held": "Hao",
+   "score": 0.9691,
+   "score_t": 0.9836
+  },
+  {
+   "kind": "stable",
+   "k": 2000,
+   "C": 0.1,
+   "held": "Hao",
+   "score": 0.9643,
+   "score_t": 0.9784
+  },
+  {
+   "kind": "variable",
+   "k": 200,
+   "C": 0.001,
+   "held": "Hao",
+   "score": 0.9544,
+   "score_t": 0.9829
+  },
+  {
+   "kind": "variable",
+   "k": 200,
+   "C": 0.01,
+   "held": "Hao",
+   "score": 0.9638,
+   "score_t": 0.9824
+  },
+  {
+   "kind": "variable",
+   "k": 200,
+   "C": 0.1,
+   "held": "Hao",
+   "score": 0.9614,
+   "score_t": 0.9763
+  },
+  {
+   "kind": "variable",
+   "k": 500,
+   "C": 0.001,
+   "held": "Hao",
+   "score": 0.9644,
+   "score_t": 0.9884
+  },
+  {
+   "kind": "variable",
+   "k": 500,
+   "C": 0.01,
+   "held": "Hao",
+   "score": 0.9704,
+   "score_t": 0.9858
+  },
+  {
+   "kind": "variable",
+   "k": 500,
+   "C": 0.1,
+   "held": "Hao",
+   "score": 0.9628,
+   "score_t": 0.977
+  },
+  {
+   "kind": "variable",
+   "k": 1000,
+   "C": 0.001,
+   "held": "Hao",
+   "score": 0.963,
+   "score_t": 0.9872
+  },
+  {
+   "kind": "variable",
+   "k": 1000,
+   "C": 0.01,
+   "held": "Hao",
+   "score": 0.9657,
+   "score_t": 0.9838
+  },
+  {
+   "kind": "variable",
+   "k": 1000,
+   "C": 0.1,
+   "held": "Hao",
+   "score": 0.9451,
+   "score_t": 0.9635
+  },
+  {
+   "kind": "variable",
+   "k": 2000,
+   "C": 0.001,
+   "held": "Hao",
+   "score": 0.9637,
+   "score_t": 0.987
+  },
+  {
+   "kind": "variable",
+   "k": 2000,
+   "C": 0.01,
+   "held": "Hao",
+   "score": 0.9612,
+   "score_t": 0.9787
+  },
+  {
+   "kind": "variable",
+   "k": 2000,
+   "C": 0.1,
+   "held": "Hao",
+   "score": 0.9489,
+   "score_t": 0.9664
+  },
+  {
+   "kind": "stable",
+   "k": 200,
+   "C": 0.001,
+   "held": "GSE144744",
+   "score": 0.8781,
+   "score_t": 0.8892
+  },
+  {
+   "kind": "stable",
+   "k": 200,
+   "C": 0.01,
+   "held": "GSE144744",
+   "score": 0.8565,
+   "score_t": 0.8385
+  },
+  {
+   "kind": "stable",
+   "k": 200,
+   "C": 0.1,
+   "held": "GSE144744",
+   "score": 0.7858,
+   "score_t": 0.7558
+  },
+  {
+   "kind": "stable",
+   "k": 500,
+   "C": 0.001,
+   "held": "GSE144744",
+   "score": 0.906,
+   "score_t": 0.927
+  },
+  {
+   "kind": "stable",
+   "k": 500,
+   "C": 0.01,
+   "held": "GSE144744",
+   "score": 0.8826,
+   "score_t": 0.866
+  },
+  {
+   "kind": "stable",
+   "k": 500,
+   "C": 0.1,
+   "held": "GSE144744",
+   "score": 0.7734,
+   "score_t": 0.6786
+  },
+  {
+   "kind": "stable",
+   "k": 1000,
+   "C": 0.001,
+   "held": "GSE144744",
+   "score": 0.9174,
+   "score_t": 0.9397
+  },
+  {
+   "kind": "stable",
+   "k": 1000,
+   "C": 0.01,
+   "held": "GSE144744",
+   "score": 0.8754,
+   "score_t": 0.8555
+  },
+  {
+   "kind": "stable",
+   "k": 1000,
+   "C": 0.1,
+   "held": "GSE144744",
+   "score": 0.795,
+   "score_t": 0.7069
+  },
+  {
+   "kind": "stable",
+   "k": 2000,
+   "C": 0.001,
+   "held": "GSE144744",
+   "score": 0.9093,
+   "score_t": 0.9078
+  },
+  {
+   "kind": "stable",
+   "k": 2000,
+   "C": 0.01,
+   "held": "GSE144744",
+   "score": 0.8607,
+   "score_t": 0.7924
+  },
+  {
+   "kind": "stable",
+   "k": 2000,
+   "C": 0.1,
+   "held": "GSE144744",
+   "score": 0.8269,
+   "score_t": 0.7137
+  },
+  {
+   "kind": "variable",
+   "k": 200,
+   "C": 0.001,
+   "held": "GSE144744",
+   "score": 0.889,
+   "score_t": 0.9186
+  },
+  {
+   "kind": "variable",
+   "k": 200,
+   "C": 0.01,
+   "held": "GSE144744",
+   "score": 0.8801,
+   "score_t": 0.8849
+  },
+  {
+   "kind": "variable",
+   "k": 200,
+   "C": 0.1,
+   "held": "GSE144744",
+   "score": 0.8469,
+   "score_t": 0.7957
+  },
+  {
+   "kind": "variable",
+   "k": 500,
+   "C": 0.001,
+   "held": "GSE144744",
+   "score": 0.9102,
+   "score_t": 0.9339
+  },
+  {
+   "kind": "variable",
+   "k": 500,
+   "C": 0.01,
+   "held": "GSE144744",
+   "score": 0.8848,
+   "score_t": 0.8656
+  },
+  {
+   "kind": "variable",
+   "k": 500,
+   "C": 0.1,
+   "held": "GSE144744",
+   "score": 0.818,
+   "score_t": 0.7488
+  },
+  {
+   "kind": "variable",
+   "k": 1000,
+   "C": 0.001,
+   "held": "GSE144744",
+   "score": 0.9129,
+   "score_t": 0.9258
+  },
+  {
+   "kind": "variable",
+   "k": 1000,
+   "C": 0.01,
+   "held": "GSE144744",
+   "score": 0.8625,
+   "score_t": 0.8131
+  },
+  {
+   "kind": "variable",
+   "k": 1000,
+   "C": 0.1,
+   "held": "GSE144744",
+   "score": 0.7775,
+   "score_t": 0.6855
+  },
+  {
+   "kind": "variable",
+   "k": 2000,
+   "C": 0.001,
+   "held": "GSE144744",
+   "score": 0.9143,
+   "score_t": 0.9098
+  },
+  {
+   "kind": "variable",
+   "k": 2000,
+   "C": 0.01,
+   "held": "GSE144744",
+   "score": 0.8152,
+   "score_t": 0.7568
+  },
+  {
+   "kind": "variable",
+   "k": 2000,
+   "C": 0.1,
+   "held": "GSE144744",
+   "score": 0.7328,
+   "score_t": 0.6657
+  },
+  {
+   "kind": "stable",
+   "k": 200,
+   "C": 0.001,
+   "held": "GSE194315",
+   "score": 0.9444,
+   "score_t": 0.972
+  },
+  {
+   "kind": "stable",
+   "k": 200,
+   "C": 0.01,
+   "held": "GSE194315",
+   "score": 0.9459,
+   "score_t": 0.9697
+  },
+  {
+   "kind": "stable",
+   "k": 200,
+   "C": 0.1,
+   "held": "GSE194315",
+   "score": 0.9411,
+   "score_t": 0.9635
+  },
+  {
+   "kind": "stable",
+   "k": 500,
+   "C": 0.001,
+   "held": "GSE194315",
+   "score": 0.9553,
+   "score_t": 0.9786
+  },
+  {
+   "kind": "stable",
+   "k": 500,
+   "C": 0.01,
+   "held": "GSE194315",
+   "score": 0.9569,
+   "score_t": 0.9736
+  },
+  {
+   "kind": "stable",
+   "k": 500,
+   "C": 0.1,
+   "held": "GSE194315",
+   "score": 0.941,
+   "score_t": 0.9553
+  },
+  {
+   "kind": "stable",
+   "k": 1000,
+   "C": 0.001,
+   "held": "GSE194315",
+   "score": 0.9583,
+   "score_t": 0.9806
+  },
+  {
+   "kind": "stable",
+   "k": 1000,
+   "C": 0.01,
+   "held": "GSE194315",
+   "score": 0.9555,
+   "score_t": 0.9741
+  },
+  {
+   "kind": "stable",
+   "k": 1000,
+   "C": 0.1,
+   "held": "GSE194315",
+   "score": 0.9373,
+   "score_t": 0.9564
+  },
+  {
+   "kind": "stable",
+   "k": 2000,
+   "C": 0.001,
+   "held": "GSE194315",
+   "score": 0.958,
+   "score_t": 0.9794
+  },
+  {
+   "kind": "stable",
+   "k": 2000,
+   "C": 0.01,
+   "held": "GSE194315",
+   "score": 0.958,
+   "score_t": 0.9761
+  },
+  {
+   "kind": "stable",
+   "k": 2000,
+   "C": 0.1,
+   "held": "GSE194315",
+   "score": 0.9517,
+   "score_t": 0.97
+  },
+  {
+   "kind": "variable",
+   "k": 200,
+   "C": 0.001,
+   "held": "GSE194315",
+   "score": 0.9416,
+   "score_t": 0.9714
+  },
+  {
+   "kind": "variable",
+   "k": 200,
+   "C": 0.01,
+   "held": "GSE194315",
+   "score": 0.9478,
+   "score_t": 0.9684
+  },
+  {
+   "kind": "variable",
+   "k": 200,
+   "C": 0.1,
+   "held": "GSE194315",
+   "score": 0.943,
+   "score_t": 0.9598
+  },
+  {
+   "kind": "variable",
+   "k": 500,
+   "C": 0.001,
+   "held": "GSE194315",
+   "score": 0.9525,
+   "score_t": 0.9792
+  },
+  {
+   "kind": "variable",
+   "k": 500,
+   "C": 0.01,
+   "held": "GSE194315",
+   "score": 0.9564,
+   "score_t": 0.9748
+  },
+  {
+   "kind": "variable",
+   "k": 500,
+   "C": 0.1,
+   "held": "GSE194315",
+   "score": 0.9421,
+   "score_t": 0.9584
+  },
+  {
+   "kind": "variable",
+   "k": 1000,
+   "C": 0.001,
+   "held": "GSE194315",
+   "score": 0.9581,
+   "score_t": 0.9815
+  },
+  {
+   "kind": "variable",
+   "k": 1000,
+   "C": 0.01,
+   "held": "GSE194315",
+   "score": 0.9564,
+   "score_t": 0.9756
+  },
+  {
+   "kind": "variable",
+   "k": 1000,
+   "C": 0.1,
+   "held": "GSE194315",
+   "score": 0.9379,
+   "score_t": 0.9566
+  },
+  {
+   "kind": "variable",
+   "k": 2000,
+   "C": 0.001,
+   "held": "GSE194315",
+   "score": 0.9583,
+   "score_t": 0.9816
+  },
+  {
+   "kind": "variable",
+   "k": 2000,
+   "C": 0.01,
+   "held": "GSE194315",
+   "score": 0.9559,
+   "score_t": 0.9773
+  },
+  {
+   "kind": "variable",
+   "k": 2000,
+   "C": 0.1,
+   "held": "GSE194315",
+   "score": 0.9452,
+   "score_t": 0.9671
+  },
+  {
+   "kind": "stable",
+   "k": 200,
+   "C": 0.001,
+   "held": "Stephenson",
+   "score": 0.9206,
+   "score_t": 0.9049
+  },
+  {
+   "kind": "stable",
+   "k": 200,
+   "C": 0.01,
+   "held": "Stephenson",
+   "score": 0.9256,
+   "score_t": 0.9061
+  },
+  {
+   "kind": "stable",
+   "k": 200,
+   "C": 0.1,
+   "held": "Stephenson",
+   "score": 0.9219,
+   "score_t": 0.9
+  },
+  {
+   "kind": "stable",
+   "k": 500,
+   "C": 0.001,
+   "held": "Stephenson",
+   "score": 0.918,
+   "score_t": 0.9056
+  },
+  {
+   "kind": "stable",
+   "k": 500,
+   "C": 0.01,
+   "held": "Stephenson",
+   "score": 0.9285,
+   "score_t": 0.9059
+  },
+  {
+   "kind": "stable",
+   "k": 500,
+   "C": 0.1,
+   "held": "Stephenson",
+   "score": 0.9252,
+   "score_t": 0.9003
+  },
+  {
+   "kind": "stable",
+   "k": 1000,
+   "C": 0.001,
+   "held": "Stephenson",
+   "score": 0.92,
+   "score_t": 0.9064
+  },
+  {
+   "kind": "stable",
+   "k": 1000,
+   "C": 0.01,
+   "held": "Stephenson",
+   "score": 0.9279,
+   "score_t": 0.9046
+  },
+  {
+   "kind": "stable",
+   "k": 1000,
+   "C": 0.1,
+   "held": "Stephenson",
+   "score": 0.9248,
+   "score_t": 0.9028
+  },
+  {
+   "kind": "stable",
+   "k": 2000,
+   "C": 0.001,
+   "held": "Stephenson",
+   "score": 0.9198,
+   "score_t": 0.906
+  },
+  {
+   "kind": "stable",
+   "k": 2000,
+   "C": 0.01,
+   "held": "Stephenson",
+   "score": 0.9269,
+   "score_t": 0.9039
+  },
+  {
+   "kind": "stable",
+   "k": 2000,
+   "C": 0.1,
+   "held": "Stephenson",
+   "score": 0.927,
+   "score_t": 0.9026
+  },
+  {
+   "kind": "variable",
+   "k": 200,
+   "C": 0.001,
+   "held": "Stephenson",
+   "score": 0.9056,
+   "score_t": 0.899
+  },
+  {
+   "kind": "variable",
+   "k": 200,
+   "C": 0.01,
+   "held": "Stephenson",
+   "score": 0.9206,
+   "score_t": 0.9001
+  },
+  {
+   "kind": "variable",
+   "k": 200,
+   "C": 0.1,
+   "held": "Stephenson",
+   "score": 0.9146,
+   "score_t": 0.8921
+  },
+  {
+   "kind": "variable",
+   "k": 500,
+   "C": 0.001,
+   "held": "Stephenson",
+   "score": 0.9123,
+   "score_t": 0.9022
+  },
+  {
+   "kind": "variable",
+   "k": 500,
+   "C": 0.01,
+   "held": "Stephenson",
+   "score": 0.922,
+   "score_t": 0.9019
+  },
+  {
+   "kind": "variable",
+   "k": 500,
+   "C": 0.1,
+   "held": "Stephenson",
+   "score": 0.9062,
+   "score_t": 0.874
+  },
+  {
+   "kind": "variable",
+   "k": 1000,
+   "C": 0.001,
+   "held": "Stephenson",
+   "score": 0.9148,
+   "score_t": 0.9028
+  },
+  {
+   "kind": "variable",
+   "k": 1000,
+   "C": 0.01,
+   "held": "Stephenson",
+   "score": 0.9215,
+   "score_t": 0.8973
+  },
+  {
+   "kind": "variable",
+   "k": 1000,
+   "C": 0.1,
+   "held": "Stephenson",
+   "score": 0.9096,
+   "score_t": 0.8814
+  },
+  {
+   "kind": "variable",
+   "k": 2000,
+   "C": 0.001,
+   "held": "Stephenson",
+   "score": 0.9152,
+   "score_t": 0.9028
+  },
+  {
+   "kind": "variable",
+   "k": 2000,
+   "C": 0.01,
+   "held": "Stephenson",
+   "score": 0.923,
+   "score_t": 0.895
+  },
+  {
+   "kind": "variable",
+   "k": 2000,
+   "C": 0.1,
+   "held": "Stephenson",
+   "score": 0.9169,
+   "score_t": 0.8856
+  }
+ ],
+ "chosen": {
+  "stable": {
+   "genes": 1000,
+   "C": 0.001,
+   "temperature": 0.7760999868008952,
+   "threshold": 0.5893751382827759,
+   "accuracy, all named": 0.9303418148579239,
+   "share given a name": 0.9494328967596783,
+   "left-out cohort": {
+    "Hao": [
+     0.9685678951133514,
+     0.9876740779416917
+    ],
+    "GSE144744": [
+     0.917421507045667,
+     0.9396625774437531
+    ],
+    "GSE194315": [
+     0.9582653515951187,
+     0.9806034908583795
+    ],
+    "Stephenson": [
+     0.9199806252746894,
+     0.9063610440212274
+    ]
+   }
+  },
+  "variable": {
+   "genes": 2000,
+   "C": 0.001,
+   "temperature": 0.7738571038136697,
+   "threshold": 0.6021353602409363,
+   "accuracy, all named": 0.9292707699764853,
+   "share given a name": 0.9422758675713759,
+   "left-out cohort": {
+    "Hao": [
+     0.9637078843785838,
+     0.9870364569437041
+    ],
+    "GSE144744": [
+     0.9142916554548043,
+     0.9098188271282203
+    ],
+    "GSE194315": [
+     0.958257392918599,
+     0.9816406509623117
+    ],
+    "Stephenson": [
+     0.9151790152741287,
+     0.9028438593194995
+    ]
+   }
+  }
+ },
+ "genes shared by the two lists": 509,
+ "comparison (new models: cohort left out of training)": [
+  {
+   "cohort": "GSE144744",
+   "sick": "healthy",
+   "v0.5.2": 0.7877,
+   "CellTypist": 0.8911,
+   "CellTypist, voting": 0.8969,
+   "SingleR": 0.8729,
+   "all-gene model": 0.9234,
+   "stable-gene model": 0.931,
+   "people": 18
+  },
+  {
+   "cohort": "GSE144744",
+   "sick": "patients",
+   "v0.5.2": 0.8048,
+   "CellTypist": 0.8645,
+   "CellTypist, voting": 0.8777,
+   "SingleR": 0.8402,
+   "all-gene model": 0.9052,
+   "stable-gene model": 0.9039,
+   "people": 18
+  },
+  {
+   "cohort": "GSE194315",
+   "sick": "healthy",
+   "v0.5.2": 0.8574,
+   "CellTypist": 0.916,
+   "CellTypist, voting": 0.9196,
+   "SingleR": 0.8446,
+   "all-gene model": 0.954,
+   "stable-gene model": 0.9534,
+   "people": 20
+  },
+  {
+   "cohort": "GSE194315",
+   "sick": "patients",
+   "v0.5.2": 0.8621,
+   "CellTypist": 0.9178,
+   "CellTypist, voting": 0.9168,
+   "SingleR": 0.8583,
+   "all-gene model": 0.9596,
+   "stable-gene model": 0.9598,
+   "people": 62
+  },
+  {
+   "cohort": "Hao",
+   "sick": "healthy",
+   "v0.5.2": 0.8653,
+   "CellTypist": 0.9204,
+   "CellTypist, voting": 0.9375,
+   "SingleR": 0.8724,
+   "all-gene model": 0.9637,
+   "stable-gene model": 0.9686,
+   "people": 8
+  },
+  {
+   "cohort": "Stephenson",
+   "sick": "healthy",
+   "v0.5.2": 0.8212,
+   "CellTypist": 0.8755,
+   "CellTypist, voting": 0.8707,
+   "SingleR": 0.8695,
+   "all-gene model": 0.9199,
+   "stable-gene model": 0.9238,
+   "people": 13
+  },
+  {
+   "cohort": "Stephenson",
+   "sick": "patients",
+   "v0.5.2": 0.7997,
+   "CellTypist": 0.8745,
+   "CellTypist, voting": 0.8631,
+   "SingleR": 0.8617,
+   "all-gene model": 0.9139,
+   "stable-gene model": 0.9189,
+   "people": 48
+  }
+ ],
+ "v0.5.2 in detail": {
+  "GSE144744, healthy": {
+   "balanced accuracy": 0.7877077178945482,
+   "balanced accuracy, T cells as one": 0.9022814592396086,
+   "accuracy, all scored cells": 0.8332715983070711,
+   "Unknown share": 0.12810060444009802,
+   "Unknown share, all cells": 0.1611904761904762,
+   "accuracy when named": 0.8715270028556235,
+   "stated minus true, named cells": 0.11860855998821714,
+   "calibration error": 0.13349916605675402
+  },
+  "GSE144744, patients": {
+   "balanced accuracy": 0.8047889463760541,
+   "balanced accuracy, T cells as one": 0.9530595489122612,
+   "accuracy, all scored cells": 0.860111595557232,
+   "Unknown share": 0.1515464294775058,
+   "Unknown share, all cells": 0.1748809523809524,
+   "accuracy when named": 0.8934079271509786,
+   "stated minus true, named cells": 0.09535646674534737,
+   "calibration error": 0.10755280468716581
+  },
+  "GSE194315, healthy": {
+   "balanced accuracy": 0.8574230213766411,
+   "balanced accuracy, T cells as one": 0.9471781085365374,
+   "accuracy, all scored cells": 0.834121495560216,
+   "Unknown share": 0.11731216833417993,
+   "Unknown share, all cells": 0.1312882728703324,
+   "accuracy when named": 0.8653807519032805,
+   "stated minus true, named cells": 0.12606454402681233,
+   "calibration error": 0.14057736176888982
+  },
+  "GSE194315, patients": {
+   "balanced accuracy": 0.8620950202228976,
+   "balanced accuracy, T cells as one": 0.9646119043720662,
+   "accuracy, all scored cells": 0.87143701848103,
+   "Unknown share": 0.08112283680475302,
+   "Unknown share, all cells": 0.09176279372951815,
+   "accuracy when named": 0.8944557810489775,
+   "stated minus true, named cells": 0.09879859510273777,
+   "calibration error": 0.10891690785510795
+  },
+  "Hao, healthy": {
+   "balanced accuracy": 0.8652561688934746,
+   "balanced accuracy, T cells as one": 0.9744096048643588,
+   "accuracy, all scored cells": 0.8633731467615342,
+   "Unknown share": 0.08727314530595383,
+   "Unknown share, all cells": 0.0925,
+   "accuracy when named": 0.8858460994539803,
+   "stated minus true, named cells": 0.10591699622991092,
+   "calibration error": 0.11227619783815858
+  },
+  "Stephenson, healthy": {
+   "balanced accuracy": 0.8212354153029656,
+   "balanced accuracy, T cells as one": 0.9459217254051959,
+   "accuracy, all scored cells": 0.8366683252619597,
+   "Unknown share": 0.12459776216352744,
+   "Unknown share, all cells": 0.14732919254658386,
+   "accuracy when named": 0.8755647867620837,
+   "stated minus true, named cells": 0.11325918233560438,
+   "calibration error": 0.13008707759093097
+  },
+  "Stephenson, patients": {
+   "balanced accuracy": 0.7997247664671489,
+   "balanced accuracy, T cells as one": 0.8489827880917266,
+   "accuracy, all scored cells": 0.8031126023079335,
+   "Unknown share": 0.1657068215888912,
+   "Unknown share, all cells": 0.19488721804511283,
+   "accuracy when named": 0.8490841437828702,
+   "stated minus true, named cells": 0.1393116582632672,
+   "calibration error": 0.15553066793153295
+  }
+ }
+}
