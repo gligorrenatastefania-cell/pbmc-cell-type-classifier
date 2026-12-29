@@ -131,3 +131,10 @@ Published classifiers may have seen related diseases in training.
    In the infection cohort a cell belongs to a person only if exactly that person's two hashtags are positive.
 6. Training used at most 800 cells per cohort and type.
 7. The chosen settings and both models are frozen in `models/robust/` and `results/robust/development.json`, in the same commit as this note.
+
+**2026-12-30, after the protein rules were applied to the test cohorts, before any prediction was scored.**
+
+8. **GSE272583 (trisomy 8) is unusable by the rule fixed above**: proteins name 23.6% of its cells, below the limit of 25%. It is shown apart
+   and takes no part in the tests. The primary comparison rests on two cohorts, so "positive in all three" becomes "positive in both".
+9. In the sepsis cohort dendritic cells cannot be named (CD123, CD304 and HLA-DR do not separate), so that type is not scored there.
+10. Scoring fix: malaria volunteers count once as healthy and once as patients instead of being merged.

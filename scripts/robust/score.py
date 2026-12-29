@@ -1,8 +1,8 @@
 """Score all classifiers against the protein names (protocols/disease_robust_identity.md).
 
-Usage: python scripts/robust/score.py FOLDER OUT.json NAME[,NAME...]:COHORT ...
+Usage: python scripts/robust/score.py FOLDER OUT.json NAME[,NAME...]:COHORT[:apart] ...
 Each NAME needs FOLDER/NAME.plab (protein names), NAME.pred (predictions) and NAME.obs (donor, disease; "healthy" for controls).
-The first three cohorts given are the primary ones when OUT is the final test.
+Cohorts marked "apart" are described but take no part in the tests. "ICU control" is neither patient nor healthy.
 """
 import json
 import sys
@@ -26,8 +26,8 @@ def read(folder, names, cohort):
         rows.append(d)
     d = pd.concat(rows)
     d["cohort"] = cohort
-    d["person"] = cohort + "|" + d.donor
     d["sick"] = d.disease != "healthy"
+    d["person"] = cohort + "|" + d.donor + np.where(d.sick, "", "|healthy")   # malaria volunteers appear in both groups
     return d
 
 
@@ -99,23 +99,26 @@ def errors(d, m):
 
 def main(folder, out, *specs):
     rng = np.random.default_rng(0)
-    cohorts = [s.split(":")[1] for s in specs]
-    d = pd.concat([read(folder, *s.split(":")) for s in specs])
+    specs = [s.split(":") for s in specs]
+    d = pd.concat([read(folder, *s[:2]) for s in specs])
     d.index = np.arange(len(d))
     report = {"cohorts": {}, "by disease": {}, "errors": {}}
-    for (c, s), g in d.groupby(["cohort", "sick"]):
-        key = f"{c}, {'patients' if s else 'healthy'}"
+    d["group"] = np.where(d.disease == "ICU control", "ICU controls", np.where(d.sick, "patients", "healthy"))
+    for (c, s), g in d.groupby(["cohort", "group"]):
+        key = f"{c}, {s}"
         report["cohorts"][key] = {"people": int(g.person.nunique()), "cells": len(g), "named by protein": float(g.truth.notna().mean()),
                                   "types": g.truth.value_counts().to_dict(), "models": group_report(g)}
         report["errors"][key] = {m: errors(g, m) for m in MODELS}
     for merge, title in ((False, "7 types"), (True, "T cells as one")):
         t = person_table(d, merge)
         people = d.drop_duplicates("person").set_index("person")[["cohort", "sick", "disease"]].loc[t.index]
+        others = (people.disease == "ICU control").to_numpy()
         if not merge:
             t.join(people).round(5).to_csv(Path(out).with_suffix(".people.csv"))
             report["by disease"] = json.loads(t.join(people).groupby(["cohort", "disease"])[MODELS].agg(["mean", "size"]).stack(0, future_stack=True)
                                               .round(4).reset_index().to_json(orient="records"))
-        primary = cohorts[:3]
+        primary = [s[1] for s in specs if len(s) == 2]
+        t, people = t[~others], people[~others]
         sick = people.sick.to_numpy()
         test = {m: boot((t[NEW] - t[m])[sick], people[sick], primary, rng) for m in OLD + [CONTROL]}
         wins = {m: r["ci"][0] > 0 and min(r["by cohort"].values()) > 0 for m, r in test.items()}
