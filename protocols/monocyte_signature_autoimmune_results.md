@@ -6,7 +6,10 @@ The classifier (v0.5.2) was not changed.
 
 ## Verdict: refuted as a shared response in autoimmune disease
 
-287 patients and 164 controls, 16 studies, 16 disease labels. Effect = patients minus controls, log2 units.
+**Status: closed (2026-12-29).** The signature is not changed afterwards to obtain a positive result.
+
+277 patients and 164 controls, 16 studies, 16 disease labels, **one sample per patient**. Effect = patients minus controls,
+log2 units. The first run also contained 10 repeated samples; it gave the same verdict (see "Donor overlap").
 
 | Rule fixed in advance | Result | Met? |
 |---|---|---|
@@ -15,8 +18,25 @@ The classifier (v0.5.2) was not changed.
 | 3. Rule 1 without RNASE2 | +0.10 (-0.03 to +0.23), p = 0.11 | **no** |
 | 4. Beats 95% of 1,000 matched random gene sets | beats all of them | yes |
 
-For comparison, the effect in COVID-19 was +0.63 to +0.92. Studies differ strongly (tau 0.26), so the average describes
-no disease well.
+Studies differ strongly (tau 0.26), so the average describes no disease well.
+
+**The same score in COVID-19.** The first stage used the authors' cell labels and slightly different averaging (+0.63 to +0.92).
+Recomputed with exactly the definition used here (same cells called by the classifier, same reference genes):
+
+| Infection | Study | Patients / healthy | 12 genes | Without RNASE2 |
+|---|---|---|---|---|
+| COVID-19 | COMBAT | 28 / 10 | +0.82 (+0.65 to +0.99) | +0.72 (+0.57 to +0.87) |
+| COVID-19 | Stephenson | 25 / 22 | +0.75 (+0.57 to +0.92) | +0.58 (+0.43 to +0.73) |
+| COVID-19 | Arunachalam | 7 / 5 | +0.74 (+0.35 to +1.12) | +0.59 (+0.27 to +0.92) |
+| COVID-19 | IFN autoantibody | 30 / 11 | +0.57 (+0.43 to +0.70) | +0.47 (+0.34 to +0.59) |
+| COVID-19 | Schulte-Schrepping (chemistry differs) | 17 / 21 | +0.53 (+0.34 to +0.73) | +0.39 (+0.21 to +0.56) |
+| **COVID-19, combined** | 5 studies | | **+0.67 (+0.51 to +0.83)** | **+0.55 (+0.38 to +0.71)** |
+| Influenza | COMBAT | 10 / 10 | +1.10 (+0.78 to +1.41) | +0.95 (+0.68 to +1.21) |
+| Other respiratory disease | IFN autoantibody | 15 / 11 | +0.51 (+0.34 to +0.67) | +0.43 (+0.27 to +0.60) |
+| **Autoimmune disease, combined** | 16 studies | | **+0.12 (-0.03 to +0.27)** | **+0.10 (-0.03 to +0.23)** |
+
+With the authors' labels the COVID-19 result is +0.66 (+0.51 to +0.82). The signature marks these acute infections and does not
+generalise to autoimmune disease.
 
 ## Every disease and study
 
@@ -24,7 +44,7 @@ no disease well.
 |---|---|---|---|---|
 | Kawasaki disease, before treatment | GSE168732 | 6 / 3 | +0.95 (+0.64 to +1.26) | 3.4 |
 | Systemic juvenile arthritis, active | GSE207633 | 7 / 5 | +0.65 (+0.37 to +0.94) | 2.5 |
-| Systemic juvenile arthritis, lung disease | GSE207633 | 6 / 5 | +0.53 (+0.42 to +0.65) | 5.5 |
+| Systemic juvenile arthritis, lung disease | GSE207633 | 5 / 5 | +0.54 (+0.39 to +0.68) | 5.2 |
 | Systemic juvenile arthritis, inactive | GSE207633 | 5 / 5 | +0.08 (-0.14 to +0.30) | 0.5 |
 | Lupus, children | GSE135779 | 33 / 11 | +0.40 (+0.30 to +0.49) | 1.7 |
 | Lupus, adults | GSE135779 | 7 / 5 | +0.17 (-0.09 to +0.44) | 0.7 |
@@ -37,7 +57,7 @@ no disease well.
 | Type 1 diabetes, adults, remission | GSE221297 | 3 / 3 | +0.22 (+0.02 to +0.42) | 2.1 |
 | Multiple sclerosis (controls not healthy) | GSE138266 | 5 / 5 | **-0.20** (-0.38 to -0.01) | -1.5 |
 | Multiple sclerosis, relapsing, before natalizumab | GSE144744 | 9 / 10 | +0.04 (-0.10 to +0.18) | 0.3 |
-| Multiple sclerosis, relapsing, on natalizumab | GSE144744 | 10 / 10 | +0.03 (-0.09 to +0.16) | 0.2 |
+| Multiple sclerosis, same patients on natalizumab (not in the combined result) | GSE144744 | 10 / 10 | +0.03 (-0.09 to +0.16) | 0.2 |
 | Multiple sclerosis, relapsing, second cohort | GSE144744 | 11 / 11 | 0.00 (-0.13 to +0.13) | 0.0 |
 | Multiple sclerosis, primary progressive | GSE144744 | 10 / 10 | +0.05 (-0.09 to +0.18) | 0.3 |
 | Myasthenia gravis, seronegative, before treatment | GSE227835 | 10 / 10 | +0.13 (+0.02 to +0.24) | 1.1 |
@@ -51,7 +71,7 @@ no disease well.
 | Vitiligo | GSE231794 | 5 / 3 | +0.06 (-0.24 to +0.35) | 0.4 |
 | Palmoplantar pustulosis | GSE185857 | 7 / 4 | 0.00 (-0.19 to +0.19) | 0.0 |
 
-These intervals are not corrected for 28 comparisons.
+These intervals are not corrected for the number of comparisons.
 
 **Hypothesis, not a finding:** the signature may mark strong, body-wide, active inflammation (COVID-19, Kawasaki disease,
 active systemic juvenile arthritis, childhood lupus) rather than autoimmunity. We saw this pattern after the test, and the first two of
@@ -112,9 +132,9 @@ Same scoring, same donors, the 12 genes removed from every set.
   affected were IgA vasculitis (8.7%, 4 patients), sorted Behcet's monocytes (5.6%, few genes measurable) and Kawasaki disease (4.6%). No
   gene lost contrast consistently.
 * **Shared changes: none proven.** Of 658 CD14+ monocyte genes measurable in at least 12 studies, 0 pass a 5% false discovery rate.
-  21 have p < 0.01 where about 7 are expected by chance, so there is some weak shared signal (for example FPR2, NAIP up; TPPP3 down).
+  20 have p < 0.01 where about 7 are expected by chance, so there is some weak shared signal (for example FPR2, NAIP up; TPPP3 down).
 * **Disease-specific changes: candidates only.** Genes changed at 5% FDR by more than 0.5 log2: Sjogren's 63, type 1 diabetes 39, Kawasaki 38, lupus 26,
-  myasthenia 25, systemic juvenile arthritis 17. Clearest: RNASE2, S100A12 and MCEMP1 up in Kawasaki disease; RETN up and LGALS2 down in systemic
+  myasthenia 25, systemic juvenile arthritis 14. Clearest: RNASE2, S100A12 and MCEMP1 up in Kawasaki disease; RETN up and LGALS2 down in systemic
   juvenile arthritis; PLSCR1, LAP3 and TYMP (interferon genes) up in lupus.
 * **Many "specific" genes are not trustworthy:** IL1B, G0S2, EREG, ATF3, PPIF and IER3 in Sjogren's and type 1 diabetes are switched on within an hour or so by
   sample handling. With one or two studies per disease, disease and laboratory cannot be separated. The two Sjogren's
@@ -129,9 +149,9 @@ yet be separated reproducibly with these data.
 * **Not excluded:** GSE194315 (psoriasis, arthritis) comes from the same university as three earlier data sets. The check based on
   inherited gene presence/absence had only five usable genes; each donor matched about 23 of 105 others, so it cannot
   decide. This study's effect is about 0, and leaving it out changes nothing (+0.13, -0.03 to +0.29).
-* Within the new data, nine multiple sclerosis patients appear both before and during natalizumab, and the GEO table gives two lung disease samples the
-  same patient number. We noticed this after the main test. Keeping one sample per patient (277 patients): +0.12 (-0.03 to +0.27),
-  without RNASE2 +0.10 (-0.03 to +0.23). Same verdict. The covariate table above uses this version.
+* Within the new data, nine multiple sclerosis patients appeared both before and during natalizumab, and the GEO table gives two lung disease samples the
+  same patient number. We noticed this after the first run of the test. All results here now use one sample per patient. The first run (287 samples)
+  gave +0.12 (-0.03 to +0.27), without RNASE2 +0.10 (-0.03 to +0.23): the same.
 
 ## Natural killer cells in COMBAT (exploratory)
 
