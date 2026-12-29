@@ -1,0 +1,10 @@
+{
+  "title": "Which immune cell is this? A tested, explainable PBMC cell-type classifier",
+  "description": "<p>A transparent machine-learning model that names the type of each immune cell in a blood sample from single-cell RNA-seq data, tested on data from other labs, seven technologies, lupus patients and protein-based labels, with an \"I don't know\" answer when it is unsure. Everything is rebuilt from public data with one command.</p><p>All rights reserved: the archive is public for viewing only; see the LICENSE file.</p>",
+  "creators": [{"name": "Gligor, Renata"}],
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "other-closed",
+  "version": "0.4.1",
+  "keywords": ["single-cell RNA-seq", "cell type annotation", "PBMC", "machine learning"]
+}
