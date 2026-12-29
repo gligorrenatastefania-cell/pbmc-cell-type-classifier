@@ -1,0 +1,5 @@
+# Everything for the patient analyses: the 12-gene test and the disease-robust test (scripts/robust).
+-r requirements.txt
+singler==0.5.0
+statsmodels==0.15.0
+openpyxl==3.1.5

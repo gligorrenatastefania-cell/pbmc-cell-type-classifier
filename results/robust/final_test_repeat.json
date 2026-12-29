@@ -1,0 +1,4168 @@
+{
+ "cohorts": {
+  "Infections, healthy": {
+   "people": 6,
+   "cells": 13178,
+   "named by protein": 0.7942783426923661,
+   "types": {
+    "CD4+ T cell": 3336,
+    "CD8+ T cell": 2705,
+    "CD14+ monocyte": 2476,
+    "B cell": 841,
+    "Natural killer cell": 641,
+    "CD16+ monocyte": 372,
+    "Dendritic cell": 96
+   },
+   "models": {
+    "v0.5.2": {
+     "balanced accuracy": 0.8599489082393621,
+     "balanced accuracy, T cells as one": 0.9239002788590737,
+     "accuracy, all scored cells": 0.8509458242448437,
+     "Unknown share": 0.07242266615735632,
+     "Unknown share, all cells": 0.09007413962635201,
+     "accuracy when named": 0.8717693441849671,
+     "stated minus true, named cells": 0.12115180953505349,
+     "calibration error": 0.12666873857208694
+    },
+    "CellTypist": {
+     "balanced accuracy": 0.9247514875062816,
+     "balanced accuracy, T cells as one": 0.9338806913045969,
+     "accuracy, all scored cells": 0.9220694829131219,
+     "Unknown share": 0.11143413551872682,
+     "Unknown share, all cells": 0.13725683382497542,
+     "accuracy when named": 0.942774530115229,
+     "stated minus true, named cells": -0.008031068612498367,
+     "calibration error": 0.11109210928275655
+    },
+    "CellTypist, voting": {
+     "balanced accuracy": 0.9127048209776434,
+     "balanced accuracy, T cells as one": 0.9294449638142379,
+     "accuracy, all scored cells": 0.9110633711672019
+    },
+    "SingleR": {
+     "balanced accuracy": 0.8681330736355032,
+     "balanced accuracy, T cells as one": 0.8991226624182945,
+     "accuracy, all scored cells": 0.826693773030177
+    },
+    "all-gene model": {
+     "balanced accuracy": 0.9443000870561195,
+     "balanced accuracy, T cells as one": 0.9433448441437835,
+     "accuracy, all scored cells": 0.9444954997758418,
+     "Unknown share": 0.03856725097980235,
+     "Unknown share, all cells": 0.05528692232055064,
+     "accuracy when named": 0.9592829281640288,
+     "stated minus true, named cells": -0.021863022819161415,
+     "calibration error": 0.055330639214747394
+    },
+    "stable-gene model": {
+     "balanced accuracy": 0.9448645369228474,
+     "balanced accuracy, T cells as one": 0.9429645771732998,
+     "accuracy, all scored cells": 0.9463837801003098,
+     "Unknown share": 0.03360839475647351,
+     "Unknown share, all cells": 0.05273274336283187,
+     "accuracy when named": 0.958677120240254,
+     "stated minus true, named cells": -0.02376380003988743,
+     "calibration error": 0.05774057210569026
+    }
+   }
+  },
+  "Infections, patients": {
+   "people": 32,
+   "cells": 64442,
+   "named by protein": 0.7850625368548462,
+   "types": {
+    "CD4+ T cell": 15652,
+    "CD14+ monocyte": 12259,
+    "CD8+ T cell": 10419,
+    "B cell": 5237,
+    "Natural killer cell": 4480,
+    "CD16+ monocyte": 2203,
+    "Dendritic cell": 341
+   },
+   "models": {
+    "v0.5.2": {
+     "balanced accuracy": 0.8180829814315159,
+     "balanced accuracy, T cells as one": 0.8812534055334218,
+     "accuracy, all scored cells": 0.8017992992307147,
+     "Unknown share": 0.14753022578854413,
+     "Unknown share, all cells": 0.1539962474726894,
+     "accuracy when named": 0.838043426473218,
+     "stated minus true, named cells": 0.15218600784604547,
+     "calibration error": 0.1549957813441964
+    },
+    "CellTypist": {
+     "balanced accuracy": 0.8688040830514574,
+     "balanced accuracy, T cells as one": 0.8942801946312112,
+     "accuracy, all scored cells": 0.847708425265104,
+     "Unknown share": 0.207735279728182,
+     "Unknown share, all cells": 0.23163369378022847,
+     "accuracy when named": 0.8920170100739394,
+     "stated minus true, named cells": 0.017867155722782267,
+     "calibration error": 0.16002077751610502
+    },
+    "CellTypist, voting": {
+     "balanced accuracy": 0.8580207660548282,
+     "balanced accuracy, T cells as one": 0.8860315152916586,
+     "accuracy, all scored cells": 0.8400381703062918
+    },
+    "SingleR": {
+     "balanced accuracy": 0.8069597500255764,
+     "balanced accuracy, T cells as one": 0.8551752407539387,
+     "accuracy, all scored cells": 0.7684077927116109
+    },
+    "all-gene model": {
+     "balanced accuracy": 0.9149420426966198,
+     "balanced accuracy, T cells as one": 0.9204634426076248,
+     "accuracy, all scored cells": 0.8954981373809179,
+     "Unknown share": 0.06926682320669514,
+     "Unknown share, all cells": 0.09248140774637258,
+     "accuracy when named": 0.9232872667884592,
+     "stated minus true, named cells": 0.0018519684672355652,
+     "calibration error": 0.06985893662476883
+    },
+    "stable-gene model": {
+     "balanced accuracy": 0.9142901251709591,
+     "balanced accuracy, T cells as one": 0.9183783698406361,
+     "accuracy, all scored cells": 0.8949302494914821,
+     "Unknown share": 0.07313092472015784,
+     "Unknown share, all cells": 0.09904689188015492,
+     "accuracy when named": 0.9231301004424124,
+     "stated minus true, named cells": -0.0030398136004805565,
+     "calibration error": 0.07289078994217273
+    }
+   }
+  },
+  "Sepsis, ICU controls": {
+   "people": 5,
+   "cells": 12500,
+   "named by protein": 0.56792,
+   "types": {
+    "CD4+ T cell": 2218,
+    "CD14+ monocyte": 1704,
+    "CD8+ T cell": 1344,
+    "B cell": 1271,
+    "Natural killer cell": 306,
+    "CD16+ monocyte": 256
+   },
+   "models": {
+    "v0.5.2": {
+     "balanced accuracy": 0.859056092692877,
+     "balanced accuracy, T cells as one": 0.9132609294583277,
+     "accuracy, all scored cells": 0.8808202363977784,
+     "Unknown share": 0.1534838679505613,
+     "Unknown share, all cells": 0.2012,
+     "accuracy when named": 0.9218185273873832,
+     "stated minus true, named cells": 0.06554048795599651,
+     "calibration error": 0.0767486119252895
+    },
+    "CellTypist": {
+     "balanced accuracy": 0.9040118616241047,
+     "balanced accuracy, T cells as one": 0.9277658295141598,
+     "accuracy, all scored cells": 0.9138870856843537,
+     "Unknown share": 0.0996983653277939,
+     "Unknown share, all cells": 0.10912,
+     "accuracy when named": 0.927538122874898,
+     "stated minus true, named cells": 0.007290433598969581,
+     "calibration error": 0.10624888391723179
+    },
+    "CellTypist, voting": {
+     "balanced accuracy": 0.8820292153092577,
+     "balanced accuracy, T cells as one": 0.9162075665175691,
+     "accuracy, all scored cells": 0.8961606514218972
+    },
+    "SingleR": {
+     "balanced accuracy": 0.8932249771535664,
+     "balanced accuracy, T cells as one": 0.9192490290046553,
+     "accuracy, all scored cells": 0.901611980285139
+    },
+    "all-gene model": {
+     "balanced accuracy": 0.9248871556306367,
+     "balanced accuracy, T cells as one": 0.9326494092208876,
+     "accuracy, all scored cells": 0.9402663707128784,
+     "Unknown share": 0.06557093337001073,
+     "Unknown share, all cells": 0.09999999999999999,
+     "accuracy when named": 0.9674045985591793,
+     "stated minus true, named cells": -0.045997120440006256,
+     "calibration error": 0.04890197879898182
+    },
+    "stable-gene model": {
+     "balanced accuracy": 0.9318101651564585,
+     "balanced accuracy, T cells as one": 0.9379921120940903,
+     "accuracy, all scored cells": 0.9449417939994555,
+     "Unknown share": 0.048460316260776244,
+     "Unknown share, all cells": 0.08168,
+     "accuracy when named": 0.9640034805058237,
+     "stated minus true, named cells": -0.0431174710392952,
+     "calibration error": 0.04808429375683403
+    }
+   }
+  },
+  "Sepsis, healthy": {
+   "people": 3,
+   "cells": 7500,
+   "named by protein": 0.6449333333333334,
+   "types": {
+    "CD4+ T cell": 2100,
+    "CD8+ T cell": 1145,
+    "B cell": 633,
+    "Natural killer cell": 610,
+    "CD14+ monocyte": 292,
+    "CD16+ monocyte": 57
+   },
+   "models": {
+    "v0.5.2": {
+     "balanced accuracy": 0.8869588069109434,
+     "balanced accuracy, T cells as one": 0.9170777418079048,
+     "accuracy, all scored cells": 0.8929482582679023,
+     "Unknown share": 0.10579587875189428,
+     "Unknown share, all cells": 0.12560000000000002,
+     "accuracy when named": 0.922582171147082,
+     "stated minus true, named cells": 0.06889892059086343,
+     "calibration error": 0.07529389691151823
+    },
+    "CellTypist": {
+     "balanced accuracy": 0.8801254642777282,
+     "balanced accuracy, T cells as one": 0.8895553885639448,
+     "accuracy, all scored cells": 0.8987928138705591,
+     "Unknown share": 0.08570150723891995,
+     "Unknown share, all cells": 0.09773333333333334,
+     "accuracy when named": 0.9122455543100704,
+     "stated minus true, named cells": 0.028594365942826033,
+     "calibration error": 0.1021776473093392
+    },
+    "CellTypist, voting": {
+     "balanced accuracy": 0.9045720538925138,
+     "balanced accuracy, T cells as one": 0.9242756827860727,
+     "accuracy, all scored cells": 0.9096822214693415
+    },
+    "SingleR": {
+     "balanced accuracy": 0.8734720882986359,
+     "balanced accuracy, T cells as one": 0.8919598404971271,
+     "accuracy, all scored cells": 0.8843802951456854
+    },
+    "all-gene model": {
+     "balanced accuracy": 0.9417054810819933,
+     "balanced accuracy, T cells as one": 0.941946912786515,
+     "accuracy, all scored cells": 0.9628401564639186,
+     "Unknown share": 0.030959799059233694,
+     "Unknown share, all cells": 0.057999999999999996,
+     "accuracy when named": 0.9751354618208093,
+     "stated minus true, named cells": -0.024977998808026314,
+     "calibration error": 0.02797725414980549
+    },
+    "stable-gene model": {
+     "balanced accuracy": 0.9378674018111784,
+     "balanced accuracy, T cells as one": 0.9358767648099718,
+     "accuracy, all scored cells": 0.9647727534220004,
+     "Unknown share": 0.025620576561953812,
+     "Unknown share, all cells": 0.05306666666666667,
+     "accuracy when named": 0.9760155191038257,
+     "stated minus true, named cells": -0.026226064190268517,
+     "calibration error": 0.028896834790388997
+    }
+   }
+  },
+  "Sepsis, patients": {
+   "people": 32,
+   "cells": 80000,
+   "named by protein": 0.38395,
+   "types": {
+    "CD4+ T cell": 10276,
+    "CD14+ monocyte": 5401,
+    "CD8+ T cell": 4949,
+    "B cell": 4676,
+    "Natural killer cell": 4240,
+    "CD16+ monocyte": 1174
+   },
+   "models": {
+    "v0.5.2": {
+     "balanced accuracy": 0.8275726961465554,
+     "balanced accuracy, T cells as one": 0.8706980469474518,
+     "accuracy, all scored cells": 0.8478831116351825,
+     "Unknown share": 0.13520721839203964,
+     "Unknown share, all cells": 0.180325,
+     "accuracy when named": 0.8904281285997487,
+     "stated minus true, named cells": 0.09903013434668877,
+     "calibration error": 0.11207922716327268
+    },
+    "CellTypist": {
+     "balanced accuracy": 0.8543283187949693,
+     "balanced accuracy, T cells as one": 0.8738244786651949,
+     "accuracy, all scored cells": 0.8672743667236265,
+     "Unknown share": 0.0887418706876209,
+     "Unknown share, all cells": 0.10525,
+     "accuracy when named": 0.8830277824459654,
+     "stated minus true, named cells": 0.0578992874025248,
+     "calibration error": 0.12015906001155602
+    },
+    "CellTypist, voting": {
+     "balanced accuracy": 0.8452243888123935,
+     "balanced accuracy, T cells as one": 0.8731762000245692,
+     "accuracy, all scored cells": 0.8638917666353481
+    },
+    "SingleR": {
+     "balanced accuracy": 0.852770340515054,
+     "balanced accuracy, T cells as one": 0.8742382891719943,
+     "accuracy, all scored cells": 0.8757540319812896
+    },
+    "all-gene model": {
+     "balanced accuracy": 0.8885644193884012,
+     "balanced accuracy, T cells as one": 0.888027941073041,
+     "accuracy, all scored cells": 0.9140987307561708,
+     "Unknown share": 0.05353270043850934,
+     "Unknown share, all cells": 0.0919125,
+     "accuracy when named": 0.9351222935470265,
+     "stated minus true, named cells": -0.003658135188743472,
+     "calibration error": 0.036780037104686636
+    },
+    "stable-gene model": {
+     "balanced accuracy": 0.8910145353548388,
+     "balanced accuracy, T cells as one": 0.8884542286227937,
+     "accuracy, all scored cells": 0.9170464528302377,
+     "Unknown share": 0.04592655821947799,
+     "Unknown share, all cells": 0.0777875,
+     "accuracy when named": 0.9344220162862743,
+     "stated minus true, named cells": -0.0025964316446334124,
+     "calibration error": 0.04052637197623209
+    }
+   }
+  },
+  "Trisomy 8, healthy": {
+   "people": 3,
+   "cells": 7500,
+   "named by protein": 0.23173333333333335,
+   "types": {
+    "CD4+ T cell": 656,
+    "B cell": 330,
+    "Natural killer cell": 248,
+    "CD8+ T cell": 203,
+    "Dendritic cell": 154,
+    "CD14+ monocyte": 110,
+    "CD16+ monocyte": 37
+   },
+   "models": {
+    "v0.5.2": {
+     "balanced accuracy": 0.5027690023581934,
+     "balanced accuracy, T cells as one": 0.5629249265877633,
+     "accuracy, all scored cells": 0.6297101962940538,
+     "Unknown share": 0.13055582625619047,
+     "Unknown share, all cells": 0.1778666666666667,
+     "accuracy when named": 0.6752982126175979,
+     "stated minus true, named cells": 0.3147544570711697,
+     "calibration error": 0.33090898267753066
+    },
+    "CellTypist": {
+     "balanced accuracy": 0.6162358230947464,
+     "balanced accuracy, T cells as one": 0.5623326548959836,
+     "accuracy, all scored cells": 0.7011839879189453,
+     "Unknown share": 0.10696858873770364,
+     "Unknown share, all cells": 0.1424,
+     "accuracy when named": 0.7254296664862444,
+     "stated minus true, named cells": 0.21337487331585872,
+     "calibration error": 0.2239766013363749
+    },
+    "CellTypist, voting": {
+     "balanced accuracy": 0.5980950536488399,
+     "balanced accuracy, T cells as one": 0.5713659744044911,
+     "accuracy, all scored cells": 0.6868604408962096
+    },
+    "SingleR": {
+     "balanced accuracy": 0.6058640854739218,
+     "balanced accuracy, T cells as one": 0.5653944262261995,
+     "accuracy, all scored cells": 0.6664257116247541
+    },
+    "all-gene model": {
+     "balanced accuracy": 0.6282869930447834,
+     "balanced accuracy, T cells as one": 0.5688253843919023,
+     "accuracy, all scored cells": 0.7084233517867228,
+     "Unknown share": 0.0677558443112933,
+     "Unknown share, all cells": 0.1328,
+     "accuracy when named": 0.7365232807013081,
+     "stated minus true, named cells": 0.155764639377594,
+     "calibration error": 0.15885026088421375
+    },
+    "stable-gene model": {
+     "balanced accuracy": 0.6351962689632003,
+     "balanced accuracy, T cells as one": 0.5774973047155947,
+     "accuracy, all scored cells": 0.7104271135602594,
+     "Unknown share": 0.06905859111693138,
+     "Unknown share, all cells": 0.128,
+     "accuracy when named": 0.7289447839956168,
+     "stated minus true, named cells": 0.1625741422176361,
+     "calibration error": 0.1594194931684431
+    }
+   }
+  },
+  "Trisomy 8, patients": {
+   "people": 6,
+   "cells": 15000,
+   "named by protein": 0.23813333333333334,
+   "types": {
+    "CD4+ T cell": 1105,
+    "B cell": 683,
+    "Natural killer cell": 618,
+    "CD8+ T cell": 424,
+    "CD14+ monocyte": 340,
+    "Dendritic cell": 316,
+    "CD16+ monocyte": 86
+   },
+   "models": {
+    "v0.5.2": {
+     "balanced accuracy": 0.5569281017968476,
+     "balanced accuracy, T cells as one": 0.5799425812058636,
+     "accuracy, all scored cells": 0.621243976391445,
+     "Unknown share": 0.16177433057374338,
+     "Unknown share, all cells": 0.1942,
+     "accuracy when named": 0.6668201635096253,
+     "stated minus true, named cells": 0.32350757797171487,
+     "calibration error": 0.33143026540216564
+    },
+    "CellTypist": {
+     "balanced accuracy": 0.6157063371333212,
+     "balanced accuracy, T cells as one": 0.5856553037037556,
+     "accuracy, all scored cells": 0.6700380455568137,
+     "Unknown share": 0.11615218050879472,
+     "Unknown share, all cells": 0.1246,
+     "accuracy when named": 0.6811761790789302,
+     "stated minus true, named cells": 0.2548765487090527,
+     "calibration error": 0.26697994519496604
+    },
+    "CellTypist, voting": {
+     "balanced accuracy": 0.6206603620861292,
+     "balanced accuracy, T cells as one": 0.591866779412083,
+     "accuracy, all scored cells": 0.6731281260210845
+    },
+    "SingleR": {
+     "balanced accuracy": 0.598909636777247,
+     "balanced accuracy, T cells as one": 0.5769985458072523,
+     "accuracy, all scored cells": 0.6395917271992828
+    },
+    "all-gene model": {
+     "balanced accuracy": 0.6302940328555019,
+     "balanced accuracy, T cells as one": 0.5895934754401365,
+     "accuracy, all scored cells": 0.6844108579031983,
+     "Unknown share": 0.08727639587171387,
+     "Unknown share, all cells": 0.12673333333333334,
+     "accuracy when named": 0.7035779704238722,
+     "stated minus true, named cells": 0.19314654171466827,
+     "calibration error": 0.18692657452315845
+    },
+    "stable-gene model": {
+     "balanced accuracy": 0.6294593535946335,
+     "balanced accuracy, T cells as one": 0.5888170701086571,
+     "accuracy, all scored cells": 0.6822990788955923,
+     "Unknown share": 0.08187902365714265,
+     "Unknown share, all cells": 0.1084,
+     "accuracy when named": 0.7015342706997639,
+     "stated minus true, named cells": 0.19662047922611237,
+     "calibration error": 0.19297072574291194
+    }
+   }
+  }
+ },
+ "by disease": [
+  {
+   "cohort": "Infections",
+   "disease": "BK",
+   "level_2": "v0.5.2",
+   "mean": 0.8302,
+   "size": 3
+  },
+  {
+   "cohort": "Infections",
+   "disease": "BK",
+   "level_2": "CellTypist",
+   "mean": 0.9044,
+   "size": 3
+  },
+  {
+   "cohort": "Infections",
+   "disease": "BK",
+   "level_2": "CellTypist, voting",
+   "mean": 0.9075,
+   "size": 3
+  },
+  {
+   "cohort": "Infections",
+   "disease": "BK",
+   "level_2": "SingleR",
+   "mean": 0.8621,
+   "size": 3
+  },
+  {
+   "cohort": "Infections",
+   "disease": "BK",
+   "level_2": "all-gene model",
+   "mean": 0.9483,
+   "size": 3
+  },
+  {
+   "cohort": "Infections",
+   "disease": "BK",
+   "level_2": "stable-gene model",
+   "mean": 0.9396,
+   "size": 3
+  },
+  {
+   "cohort": "Infections",
+   "disease": "CMV",
+   "level_2": "v0.5.2",
+   "mean": 0.8145,
+   "size": 5
+  },
+  {
+   "cohort": "Infections",
+   "disease": "CMV",
+   "level_2": "CellTypist",
+   "mean": 0.8623,
+   "size": 5
+  },
+  {
+   "cohort": "Infections",
+   "disease": "CMV",
+   "level_2": "CellTypist, voting",
+   "mean": 0.8482,
+   "size": 5
+  },
+  {
+   "cohort": "Infections",
+   "disease": "CMV",
+   "level_2": "SingleR",
+   "mean": 0.7815,
+   "size": 5
+  },
+  {
+   "cohort": "Infections",
+   "disease": "CMV",
+   "level_2": "all-gene model",
+   "mean": 0.9128,
+   "size": 5
+  },
+  {
+   "cohort": "Infections",
+   "disease": "CMV",
+   "level_2": "stable-gene model",
+   "mean": 0.9193,
+   "size": 5
+  },
+  {
+   "cohort": "Infections",
+   "disease": "Denv",
+   "level_2": "v0.5.2",
+   "mean": 0.7732,
+   "size": 5
+  },
+  {
+   "cohort": "Infections",
+   "disease": "Denv",
+   "level_2": "CellTypist",
+   "mean": 0.8478,
+   "size": 5
+  },
+  {
+   "cohort": "Infections",
+   "disease": "Denv",
+   "level_2": "CellTypist, voting",
+   "mean": 0.8346,
+   "size": 5
+  },
+  {
+   "cohort": "Infections",
+   "disease": "Denv",
+   "level_2": "SingleR",
+   "mean": 0.8139,
+   "size": 5
+  },
+  {
+   "cohort": "Infections",
+   "disease": "Denv",
+   "level_2": "all-gene model",
+   "mean": 0.891,
+   "size": 5
+  },
+  {
+   "cohort": "Infections",
+   "disease": "Denv",
+   "level_2": "stable-gene model",
+   "mean": 0.8887,
+   "size": 5
+  },
+  {
+   "cohort": "Infections",
+   "disease": "Lyme",
+   "level_2": "v0.5.2",
+   "mean": 0.8361,
+   "size": 5
+  },
+  {
+   "cohort": "Infections",
+   "disease": "Lyme",
+   "level_2": "CellTypist",
+   "mean": 0.8833,
+   "size": 5
+  },
+  {
+   "cohort": "Infections",
+   "disease": "Lyme",
+   "level_2": "CellTypist, voting",
+   "mean": 0.8877,
+   "size": 5
+  },
+  {
+   "cohort": "Infections",
+   "disease": "Lyme",
+   "level_2": "SingleR",
+   "mean": 0.82,
+   "size": 5
+  },
+  {
+   "cohort": "Infections",
+   "disease": "Lyme",
+   "level_2": "all-gene model",
+   "mean": 0.919,
+   "size": 5
+  },
+  {
+   "cohort": "Infections",
+   "disease": "Lyme",
+   "level_2": "stable-gene model",
+   "mean": 0.9294,
+   "size": 5
+  },
+  {
+   "cohort": "Infections",
+   "disease": "Malaria",
+   "level_2": "v0.5.2",
+   "mean": 0.86,
+   "size": 4
+  },
+  {
+   "cohort": "Infections",
+   "disease": "Malaria",
+   "level_2": "CellTypist",
+   "mean": 0.9083,
+   "size": 4
+  },
+  {
+   "cohort": "Infections",
+   "disease": "Malaria",
+   "level_2": "CellTypist, voting",
+   "mean": 0.8999,
+   "size": 4
+  },
+  {
+   "cohort": "Infections",
+   "disease": "Malaria",
+   "level_2": "SingleR",
+   "mean": 0.8442,
+   "size": 4
+  },
+  {
+   "cohort": "Infections",
+   "disease": "Malaria",
+   "level_2": "all-gene model",
+   "mean": 0.9272,
+   "size": 4
+  },
+  {
+   "cohort": "Infections",
+   "disease": "Malaria",
+   "level_2": "stable-gene model",
+   "mean": 0.9271,
+   "size": 4
+  },
+  {
+   "cohort": "Infections",
+   "disease": "TB",
+   "level_2": "v0.5.2",
+   "mean": 0.8077,
+   "size": 4
+  },
+  {
+   "cohort": "Infections",
+   "disease": "TB",
+   "level_2": "CellTypist",
+   "mean": 0.8448,
+   "size": 4
+  },
+  {
+   "cohort": "Infections",
+   "disease": "TB",
+   "level_2": "CellTypist, voting",
+   "mean": 0.8442,
+   "size": 4
+  },
+  {
+   "cohort": "Infections",
+   "disease": "TB",
+   "level_2": "SingleR",
+   "mean": 0.7714,
+   "size": 4
+  },
+  {
+   "cohort": "Infections",
+   "disease": "TB",
+   "level_2": "all-gene model",
+   "mean": 0.9016,
+   "size": 4
+  },
+  {
+   "cohort": "Infections",
+   "disease": "TB",
+   "level_2": "stable-gene model",
+   "mean": 0.8931,
+   "size": 4
+  },
+  {
+   "cohort": "Infections",
+   "disease": "WNV",
+   "level_2": "v0.5.2",
+   "mean": 0.816,
+   "size": 5
+  },
+  {
+   "cohort": "Infections",
+   "disease": "WNV",
+   "level_2": "CellTypist",
+   "mean": 0.8481,
+   "size": 5
+  },
+  {
+   "cohort": "Infections",
+   "disease": "WNV",
+   "level_2": "CellTypist, voting",
+   "mean": 0.8095,
+   "size": 5
+  },
+  {
+   "cohort": "Infections",
+   "disease": "WNV",
+   "level_2": "SingleR",
+   "mean": 0.778,
+   "size": 5
+  },
+  {
+   "cohort": "Infections",
+   "disease": "WNV",
+   "level_2": "all-gene model",
+   "mean": 0.9178,
+   "size": 5
+  },
+  {
+   "cohort": "Infections",
+   "disease": "WNV",
+   "level_2": "stable-gene model",
+   "mean": 0.9113,
+   "size": 5
+  },
+  {
+   "cohort": "Infections",
+   "disease": "healthy",
+   "level_2": "v0.5.2",
+   "mean": 0.8599,
+   "size": 6
+  },
+  {
+   "cohort": "Infections",
+   "disease": "healthy",
+   "level_2": "CellTypist",
+   "mean": 0.9248,
+   "size": 6
+  },
+  {
+   "cohort": "Infections",
+   "disease": "healthy",
+   "level_2": "CellTypist, voting",
+   "mean": 0.9127,
+   "size": 6
+  },
+  {
+   "cohort": "Infections",
+   "disease": "healthy",
+   "level_2": "SingleR",
+   "mean": 0.8681,
+   "size": 6
+  },
+  {
+   "cohort": "Infections",
+   "disease": "healthy",
+   "level_2": "all-gene model",
+   "mean": 0.9443,
+   "size": 6
+  },
+  {
+   "cohort": "Infections",
+   "disease": "healthy",
+   "level_2": "stable-gene model",
+   "mean": 0.9449,
+   "size": 6
+  },
+  {
+   "cohort": "Sepsis",
+   "disease": "ICU control",
+   "level_2": "v0.5.2",
+   "mean": 0.8591,
+   "size": 5
+  },
+  {
+   "cohort": "Sepsis",
+   "disease": "ICU control",
+   "level_2": "CellTypist",
+   "mean": 0.904,
+   "size": 5
+  },
+  {
+   "cohort": "Sepsis",
+   "disease": "ICU control",
+   "level_2": "CellTypist, voting",
+   "mean": 0.882,
+   "size": 5
+  },
+  {
+   "cohort": "Sepsis",
+   "disease": "ICU control",
+   "level_2": "SingleR",
+   "mean": 0.8932,
+   "size": 5
+  },
+  {
+   "cohort": "Sepsis",
+   "disease": "ICU control",
+   "level_2": "all-gene model",
+   "mean": 0.9249,
+   "size": 5
+  },
+  {
+   "cohort": "Sepsis",
+   "disease": "ICU control",
+   "level_2": "stable-gene model",
+   "mean": 0.9318,
+   "size": 5
+  },
+  {
+   "cohort": "Sepsis",
+   "disease": "healthy",
+   "level_2": "v0.5.2",
+   "mean": 0.887,
+   "size": 3
+  },
+  {
+   "cohort": "Sepsis",
+   "disease": "healthy",
+   "level_2": "CellTypist",
+   "mean": 0.8801,
+   "size": 3
+  },
+  {
+   "cohort": "Sepsis",
+   "disease": "healthy",
+   "level_2": "CellTypist, voting",
+   "mean": 0.9046,
+   "size": 3
+  },
+  {
+   "cohort": "Sepsis",
+   "disease": "healthy",
+   "level_2": "SingleR",
+   "mean": 0.8735,
+   "size": 3
+  },
+  {
+   "cohort": "Sepsis",
+   "disease": "healthy",
+   "level_2": "all-gene model",
+   "mean": 0.9417,
+   "size": 3
+  },
+  {
+   "cohort": "Sepsis",
+   "disease": "healthy",
+   "level_2": "stable-gene model",
+   "mean": 0.9379,
+   "size": 3
+  },
+  {
+   "cohort": "Sepsis",
+   "disease": "sepsis",
+   "level_2": "v0.5.2",
+   "mean": 0.8276,
+   "size": 32
+  },
+  {
+   "cohort": "Sepsis",
+   "disease": "sepsis",
+   "level_2": "CellTypist",
+   "mean": 0.8543,
+   "size": 32
+  },
+  {
+   "cohort": "Sepsis",
+   "disease": "sepsis",
+   "level_2": "CellTypist, voting",
+   "mean": 0.8452,
+   "size": 32
+  },
+  {
+   "cohort": "Sepsis",
+   "disease": "sepsis",
+   "level_2": "SingleR",
+   "mean": 0.8528,
+   "size": 32
+  },
+  {
+   "cohort": "Sepsis",
+   "disease": "sepsis",
+   "level_2": "all-gene model",
+   "mean": 0.8886,
+   "size": 32
+  },
+  {
+   "cohort": "Sepsis",
+   "disease": "sepsis",
+   "level_2": "stable-gene model",
+   "mean": 0.891,
+   "size": 32
+  },
+  {
+   "cohort": "Trisomy 8",
+   "disease": "healthy",
+   "level_2": "v0.5.2",
+   "mean": 0.5028,
+   "size": 3
+  },
+  {
+   "cohort": "Trisomy 8",
+   "disease": "healthy",
+   "level_2": "CellTypist",
+   "mean": 0.6162,
+   "size": 3
+  },
+  {
+   "cohort": "Trisomy 8",
+   "disease": "healthy",
+   "level_2": "CellTypist, voting",
+   "mean": 0.5981,
+   "size": 3
+  },
+  {
+   "cohort": "Trisomy 8",
+   "disease": "healthy",
+   "level_2": "SingleR",
+   "mean": 0.6059,
+   "size": 3
+  },
+  {
+   "cohort": "Trisomy 8",
+   "disease": "healthy",
+   "level_2": "all-gene model",
+   "mean": 0.6283,
+   "size": 3
+  },
+  {
+   "cohort": "Trisomy 8",
+   "disease": "healthy",
+   "level_2": "stable-gene model",
+   "mean": 0.6352,
+   "size": 3
+  },
+  {
+   "cohort": "Trisomy 8",
+   "disease": "trisomy 8",
+   "level_2": "v0.5.2",
+   "mean": 0.5569,
+   "size": 6
+  },
+  {
+   "cohort": "Trisomy 8",
+   "disease": "trisomy 8",
+   "level_2": "CellTypist",
+   "mean": 0.6157,
+   "size": 6
+  },
+  {
+   "cohort": "Trisomy 8",
+   "disease": "trisomy 8",
+   "level_2": "CellTypist, voting",
+   "mean": 0.6207,
+   "size": 6
+  },
+  {
+   "cohort": "Trisomy 8",
+   "disease": "trisomy 8",
+   "level_2": "SingleR",
+   "mean": 0.5989,
+   "size": 6
+  },
+  {
+   "cohort": "Trisomy 8",
+   "disease": "trisomy 8",
+   "level_2": "all-gene model",
+   "mean": 0.6303,
+   "size": 6
+  },
+  {
+   "cohort": "Trisomy 8",
+   "disease": "trisomy 8",
+   "level_2": "stable-gene model",
+   "mean": 0.6295,
+   "size": 6
+  }
+ ],
+ "errors": {
+  "Infections, healthy": {
+   "v0.5.2": {
+    "B cell": {
+     "B cell": 0.9755,
+     "CD14+ monocyte": 0.0059,
+     "CD16+ monocyte": 0.0088,
+     "CD4+ T cell": 0.0075,
+     "CD8+ T cell": 0.0,
+     "Dendritic cell": 0.0022,
+     "Natural killer cell": 0.0,
+     "Other": 0.0
+    },
+    "CD14+ monocyte": {
+     "B cell": 0.0,
+     "CD14+ monocyte": 0.9527,
+     "CD16+ monocyte": 0.0167,
+     "CD4+ T cell": 0.0149,
+     "CD8+ T cell": 0.0,
+     "Dendritic cell": 0.013,
+     "Natural killer cell": 0.0,
+     "Other": 0.0026
+    },
+    "CD16+ monocyte": {
+     "B cell": 0.0,
+     "CD14+ monocyte": 0.0512,
+     "CD16+ monocyte": 0.9282,
+     "CD4+ T cell": 0.0133,
+     "CD8+ T cell": 0.0045,
+     "Dendritic cell": 0.0027,
+     "Natural killer cell": 0.0,
+     "Other": 0.0
+    },
+    "CD4+ T cell": {
+     "B cell": 0.0002,
+     "CD14+ monocyte": 0.0009,
+     "CD16+ monocyte": 0.0021,
+     "CD4+ T cell": 0.9622,
+     "CD8+ T cell": 0.0234,
+     "Dendritic cell": 0.0027,
+     "Natural killer cell": 0.0078,
+     "Other": 0.0007
+    },
+    "CD8+ T cell": {
+     "B cell": 0.0003,
+     "CD14+ monocyte": 0.0,
+     "CD16+ monocyte": 0.0012,
+     "CD4+ T cell": 0.3886,
+     "CD8+ T cell": 0.6071,
+     "Dendritic cell": 0.0,
+     "Natural killer cell": 0.0025,
+     "Other": 0.0003
+    },
+    "Dendritic cell": {
+     "B cell": 0.0,
+     "CD14+ monocyte": 0.0,
+     "CD16+ monocyte": 0.0,
+     "CD4+ T cell": 0.0357,
+     "CD8+ T cell": 0.0,
+     "Dendritic cell": 0.9286,
+     "Natural killer cell": 0.0357,
+     "Other": 0.0
+    },
+    "Natural killer cell": {
+     "B cell": 0.0169,
+     "CD14+ monocyte": 0.0587,
+     "CD16+ monocyte": 0.0338,
+     "CD4+ T cell": 0.0278,
+     "CD8+ T cell": 0.0473,
+     "Dendritic cell": 0.0069,
+     "Natural killer cell": 0.8065,
+     "Other": 0.0021
+    }
+   },
+   "CellTypist": {
+    "B cell": {
+     "B cell": 0.9675,
+     "CD14+ monocyte": 0.009,
+     "CD16+ monocyte": 0.0088,
+     "CD4+ T cell": 0.0022,
+     "CD8+ T cell": 0.0008,
+     "Dendritic cell": 0.0014,
+     "Natural killer cell": 0.0103,
+     "Other": 0.0,
+     "Other T cell": 0.0
+    },
+    "CD14+ monocyte": {
+     "B cell": 0.0009,
+     "CD14+ monocyte": 0.9611,
+     "CD16+ monocyte": 0.0248,
+     "CD4+ T cell": 0.0048,
+     "CD8+ T cell": 0.0008,
+     "Dendritic cell": 0.0025,
+     "Natural killer cell": 0.0005,
+     "Other": 0.0046,
+     "Other T cell": 0.0
+    },
+    "CD16+ monocyte": {
+     "B cell": 0.0016,
+     "CD14+ monocyte": 0.0435,
+     "CD16+ monocyte": 0.9347,
+     "CD4+ T cell": 0.0045,
+     "CD8+ T cell": 0.0027,
+     "Dendritic cell": 0.0027,
+     "Natural killer cell": 0.0073,
+     "Other": 0.0027,
+     "Other T cell": 0.0
+    },
+    "CD4+ T cell": {
+     "B cell": 0.0026,
+     "CD14+ monocyte": 0.0039,
+     "CD16+ monocyte": 0.0021,
+     "CD4+ T cell": 0.9488,
+     "CD8+ T cell": 0.028,
+     "Dendritic cell": 0.0016,
+     "Natural killer cell": 0.0124,
+     "Other": 0.0007,
+     "Other T cell": 0.0
+    },
+    "CD8+ T cell": {
+     "B cell": 0.0013,
+     "CD14+ monocyte": 0.0,
+     "CD16+ monocyte": 0.0015,
+     "CD4+ T cell": 0.0739,
+     "CD8+ T cell": 0.9046,
+     "Dendritic cell": 0.0,
+     "Natural killer cell": 0.0166,
+     "Other": 0.0007,
+     "Other T cell": 0.0016
+    },
+    "Dendritic cell": {
+     "B cell": 0.0,
+     "CD14+ monocyte": 0.0,
+     "CD16+ monocyte": 0.0,
+     "CD4+ T cell": 0.0,
+     "CD8+ T cell": 0.0,
+     "Dendritic cell": 0.9643,
+     "Natural killer cell": 0.0,
+     "Other": 0.0357,
+     "Other T cell": 0.0
+    },
+    "Natural killer cell": {
+     "B cell": 0.018,
+     "CD14+ monocyte": 0.0612,
+     "CD16+ monocyte": 0.0359,
+     "CD4+ T cell": 0.0064,
+     "CD8+ T cell": 0.0122,
+     "Dendritic cell": 0.0023,
+     "Natural killer cell": 0.8604,
+     "Other": 0.0021,
+     "Other T cell": 0.0015
+    }
+   },
+   "CellTypist, voting": {
+    "B cell": {
+     "B cell": 0.98,
+     "CD14+ monocyte": 0.0085,
+     "CD16+ monocyte": 0.0088,
+     "CD4+ T cell": 0.0,
+     "CD8+ T cell": 0.0005,
+     "Dendritic cell": 0.0022,
+     "Natural killer cell": 0.0,
+     "Other": 0.0
+    },
+    "CD14+ monocyte": {
+     "B cell": 0.0,
+     "CD14+ monocyte": 0.9602,
+     "CD16+ monocyte": 0.0232,
+     "CD4+ T cell": 0.0031,
+     "CD8+ T cell": 0.0,
+     "Dendritic cell": 0.0088,
+     "Natural killer cell": 0.0,
+     "Other": 0.0048
+    },
+    "CD16+ monocyte": {
+     "B cell": 0.0,
+     "CD14+ monocyte": 0.0634,
+     "CD16+ monocyte": 0.922,
+     "CD4+ T cell": 0.0045,
+     "CD8+ T cell": 0.0,
+     "Dendritic cell": 0.0027,
+     "Natural killer cell": 0.0045,
+     "Other": 0.0027
+    },
+    "CD4+ T cell": {
+     "B cell": 0.0,
+     "CD14+ monocyte": 0.0044,
+     "CD16+ monocyte": 0.0021,
+     "CD4+ T cell": 0.9421,
+     "CD8+ T cell": 0.0365,
+     "Dendritic cell": 0.0022,
+     "Natural killer cell": 0.0108,
+     "Other": 0.0019
+    },
+    "CD8+ T cell": {
+     "B cell": 0.0,
+     "CD14+ monocyte": 0.0012,
+     "CD16+ monocyte": 0.0012,
+     "CD4+ T cell": 0.1049,
+     "CD8+ T cell": 0.8709,
+     "Dendritic cell": 0.0,
+     "Natural killer cell": 0.0204,
+     "Other": 0.0014
+    },
+    "Dendritic cell": {
+     "B cell": 0.0,
+     "CD14+ monocyte": 0.0,
+     "CD16+ monocyte": 0.0,
+     "CD4+ T cell": 0.0,
+     "CD8+ T cell": 0.0,
+     "Dendritic cell": 1.0,
+     "Natural killer cell": 0.0,
+     "Other": 0.0
+    },
+    "Natural killer cell": {
+     "B cell": 0.0169,
+     "CD14+ monocyte": 0.0663,
+     "CD16+ monocyte": 0.0338,
+     "CD4+ T cell": 0.0023,
+     "CD8+ T cell": 0.0468,
+     "Dendritic cell": 0.0035,
+     "Natural killer cell": 0.8284,
+     "Other": 0.0021
+    }
+   },
+   "SingleR": {
+    "B cell": {
+     "B cell": 0.9717,
+     "CD14+ monocyte": 0.0005,
+     "CD16+ monocyte": 0.0088,
+     "CD4+ T cell": 0.0,
+     "CD8+ T cell": 0.0,
+     "Dendritic cell": 0.0081,
+     "Natural killer cell": 0.0108,
+     "Other": 0.0,
+     "Other T cell": 0.0
+    },
+    "CD14+ monocyte": {
+     "B cell": 0.0,
+     "CD14+ monocyte": 0.9097,
+     "CD16+ monocyte": 0.0657,
+     "CD4+ T cell": 0.0,
+     "CD8+ T cell": 0.0,
+     "Dendritic cell": 0.0247,
+     "Natural killer cell": 0.0,
+     "Other": 0.0,
+     "Other T cell": 0.0
+    },
+    "CD16+ monocyte": {
+     "B cell": 0.0,
+     "CD14+ monocyte": 0.0319,
+     "CD16+ monocyte": 0.9609,
+     "CD4+ T cell": 0.0,
+     "CD8+ T cell": 0.0,
+     "Dendritic cell": 0.0027,
+     "Natural killer cell": 0.0045,
+     "Other": 0.0,
+     "Other T cell": 0.0
+    },
+    "CD4+ T cell": {
+     "B cell": 0.0018,
+     "CD14+ monocyte": 0.0002,
+     "CD16+ monocyte": 0.0035,
+     "CD4+ T cell": 0.8934,
+     "CD8+ T cell": 0.0556,
+     "Dendritic cell": 0.0036,
+     "Natural killer cell": 0.0077,
+     "Other": 0.0004,
+     "Other T cell": 0.0337
+    },
+    "CD8+ T cell": {
+     "B cell": 0.0007,
+     "CD14+ monocyte": 0.0,
+     "CD16+ monocyte": 0.0041,
+     "CD4+ T cell": 0.0393,
+     "CD8+ T cell": 0.6433,
+     "Dendritic cell": 0.0004,
+     "Natural killer cell": 0.0934,
+     "Other": 0.0,
+     "Other T cell": 0.2189
+    },
+    "Dendritic cell": {
+     "B cell": 0.0,
+     "CD14+ monocyte": 0.0,
+     "CD16+ monocyte": 0.0,
+     "CD4+ T cell": 0.0,
+     "CD8+ T cell": 0.0,
+     "Dendritic cell": 1.0,
+     "Natural killer cell": 0.0,
+     "Other": 0.0,
+     "Other T cell": 0.0
+    },
+    "Natural killer cell": {
+     "B cell": 0.0169,
+     "CD14+ monocyte": 0.0545,
+     "CD16+ monocyte": 0.0401,
+     "CD4+ T cell": 0.0021,
+     "CD8+ T cell": 0.0,
+     "Dendritic cell": 0.009,
+     "Natural killer cell": 0.8708,
+     "Other": 0.0021,
+     "Other T cell": 0.0046
+    }
+   },
+   "all-gene model": {
+    "B cell": {
+     "B cell": 0.9831,
+     "CD14+ monocyte": 0.0059,
+     "CD16+ monocyte": 0.0083,
+     "CD4+ T cell": 0.0,
+     "CD8+ T cell": 0.0,
+     "Dendritic cell": 0.0022,
+     "Natural killer cell": 0.0005
+    },
+    "CD14+ monocyte": {
+     "B cell": 0.0,
+     "CD14+ monocyte": 0.9689,
+     "CD16+ monocyte": 0.0185,
+     "CD4+ T cell": 0.0026,
+     "CD8+ T cell": 0.0003,
+     "Dendritic cell": 0.0098,
+     "Natural killer cell": 0.0
+    },
+    "CD16+ monocyte": {
+     "B cell": 0.0,
+     "CD14+ monocyte": 0.0633,
+     "CD16+ monocyte": 0.9248,
+     "CD4+ T cell": 0.0045,
+     "CD8+ T cell": 0.0,
+     "Dendritic cell": 0.0027,
+     "Natural killer cell": 0.0045
+    },
+    "CD4+ T cell": {
+     "B cell": 0.0,
+     "CD14+ monocyte": 0.0012,
+     "CD16+ monocyte": 0.0021,
+     "CD4+ T cell": 0.9678,
+     "CD8+ T cell": 0.0166,
+     "Dendritic cell": 0.0032,
+     "Natural killer cell": 0.0091
+    },
+    "CD8+ T cell": {
+     "B cell": 0.0003,
+     "CD14+ monocyte": 0.0,
+     "CD16+ monocyte": 0.0012,
+     "CD4+ T cell": 0.0317,
+     "CD8+ T cell": 0.9595,
+     "Dendritic cell": 0.001,
+     "Natural killer cell": 0.0063
+    },
+    "Dendritic cell": {
+     "B cell": 0.0,
+     "CD14+ monocyte": 0.0,
+     "CD16+ monocyte": 0.0,
+     "CD4+ T cell": 0.0,
+     "CD8+ T cell": 0.0,
+     "Dendritic cell": 1.0,
+     "Natural killer cell": 0.0
+    },
+    "Natural killer cell": {
+     "B cell": 0.0169,
+     "CD14+ monocyte": 0.0631,
+     "CD16+ monocyte": 0.0338,
+     "CD4+ T cell": 0.0023,
+     "CD8+ T cell": 0.0044,
+     "Dendritic cell": 0.0088,
+     "Natural killer cell": 0.8708
+    }
+   },
+   "stable-gene model": {
+    "B cell": {
+     "B cell": 0.9825,
+     "CD14+ monocyte": 0.0059,
+     "CD16+ monocyte": 0.0069,
+     "CD4+ T cell": 0.0,
+     "CD8+ T cell": 0.0,
+     "Dendritic cell": 0.0042,
+     "Natural killer cell": 0.0005
+    },
+    "CD14+ monocyte": {
+     "B cell": 0.0,
+     "CD14+ monocyte": 0.9723,
+     "CD16+ monocyte": 0.0127,
+     "CD4+ T cell": 0.0,
+     "CD8+ T cell": 0.0,
+     "Dendritic cell": 0.015,
+     "Natural killer cell": 0.0
+    },
+    "CD16+ monocyte": {
+     "B cell": 0.0,
+     "CD14+ monocyte": 0.0677,
+     "CD16+ monocyte": 0.9171,
+     "CD4+ T cell": 0.0,
+     "CD8+ T cell": 0.0,
+     "Dendritic cell": 0.0106,
+     "Natural killer cell": 0.0045
+    },
+    "CD4+ T cell": {
+     "B cell": 0.0,
+     "CD14+ monocyte": 0.0014,
+     "CD16+ monocyte": 0.0021,
+     "CD4+ T cell": 0.9779,
+     "CD8+ T cell": 0.0085,
+     "Dendritic cell": 0.0033,
+     "Natural killer cell": 0.0068
+    },
+    "CD8+ T cell": {
+     "B cell": 0.0,
+     "CD14+ monocyte": 0.0,
+     "CD16+ monocyte": 0.0012,
+     "CD4+ T cell": 0.034,
+     "CD8+ T cell": 0.9531,
+     "Dendritic cell": 0.0029,
+     "Natural killer cell": 0.0089
+    },
+    "Dendritic cell": {
+     "B cell": 0.0,
+     "CD14+ monocyte": 0.0,
+     "CD16+ monocyte": 0.0,
+     "CD4+ T cell": 0.0,
+     "CD8+ T cell": 0.0,
+     "Dendritic cell": 1.0,
+     "Natural killer cell": 0.0
+    },
+    "Natural killer cell": {
+     "B cell": 0.0169,
+     "CD14+ monocyte": 0.0663,
+     "CD16+ monocyte": 0.0338,
+     "CD4+ T cell": 0.0012,
+     "CD8+ T cell": 0.0032,
+     "Dendritic cell": 0.0068,
+     "Natural killer cell": 0.8719
+    }
+   }
+  },
+  "Infections, patients": {
+   "v0.5.2": {
+    "B cell": {
+     "B cell": 0.976,
+     "CD14+ monocyte": 0.0,
+     "CD16+ monocyte": 0.003,
+     "CD4+ T cell": 0.0181,
+     "CD8+ T cell": 0.0008,
+     "Dendritic cell": 0.0002,
+     "Natural killer cell": 0.0014,
+     "Other": 0.0005
+    },
+    "CD14+ monocyte": {
+     "B cell": 0.0001,
+     "CD14+ monocyte": 0.8692,
+     "CD16+ monocyte": 0.0635,
+     "CD4+ T cell": 0.0418,
+     "CD8+ T cell": 0.0001,
+     "Dendritic cell": 0.0188,
+     "Natural killer cell": 0.0002,
+     "Other": 0.0063
+    },
+    "CD16+ monocyte": {
+     "B cell": 0.0,
+     "CD14+ monocyte": 0.1081,
+     "CD16+ monocyte": 0.8464,
+     "CD4+ T cell": 0.0396,
+     "CD8+ T cell": 0.001,
+     "Dendritic cell": 0.0,
+     "Natural killer cell": 0.0023,
+     "Other": 0.0026
+    },
+    "CD4+ T cell": {
+     "B cell": 0.0018,
+     "CD14+ monocyte": 0.0006,
+     "CD16+ monocyte": 0.0035,
+     "CD4+ T cell": 0.9222,
+     "CD8+ T cell": 0.0655,
+     "Dendritic cell": 0.0014,
+     "Natural killer cell": 0.0044,
+     "Other": 0.0005
+    },
+    "CD8+ T cell": {
+     "B cell": 0.0007,
+     "CD14+ monocyte": 0.0003,
+     "CD16+ monocyte": 0.0005,
+     "CD4+ T cell": 0.3658,
+     "CD8+ T cell": 0.6266,
+     "Dendritic cell": 0.0003,
+     "Natural killer cell": 0.0046,
+     "Other": 0.001
+    },
+    "Dendritic cell": {
+     "B cell": 0.0616,
+     "CD14+ monocyte": 0.0,
+     "CD16+ monocyte": 0.0,
+     "CD4+ T cell": 0.0059,
+     "CD8+ T cell": 0.0,
+     "Dendritic cell": 0.9325,
+     "Natural killer cell": 0.0,
+     "Other": 0.0
+    },
+    "Natural killer cell": {
+     "B cell": 0.0282,
+     "CD14+ monocyte": 0.0415,
+     "CD16+ monocyte": 0.0222,
+     "CD4+ T cell": 0.0618,
+     "CD8+ T cell": 0.0966,
+     "Dendritic cell": 0.0153,
+     "Natural killer cell": 0.7316,
+     "Other": 0.003
+    }
+   },
+   "CellTypist": {
+    "B cell": {
+     "B cell": 0.9784,
+     "CD14+ monocyte": 0.002,
+     "CD16+ monocyte": 0.0027,
+     "CD4+ T cell": 0.0047,
+     "CD8+ T cell": 0.0014,
+     "Dendritic cell": 0.0004,
+     "Natural killer cell": 0.0075,
+     "Other": 0.0019,
+     "Other T cell": 0.0009
+    },
+    "CD14+ monocyte": {
+     "B cell": 0.0013,
+     "CD14+ monocyte": 0.8748,
+     "CD16+ monocyte": 0.0944,
+     "CD4+ T cell": 0.0118,
+     "CD8+ T cell": 0.0015,
+     "Dendritic cell": 0.0065,
+     "Natural killer cell": 0.0012,
+     "Other": 0.008,
+     "Other T cell": 0.0005
+    },
+    "CD16+ monocyte": {
+     "B cell": 0.0,
+     "CD14+ monocyte": 0.0987,
+     "CD16+ monocyte": 0.8778,
+     "CD4+ T cell": 0.008,
+     "CD8+ T cell": 0.0002,
+     "Dendritic cell": 0.0004,
+     "Natural killer cell": 0.0072,
+     "Other": 0.0071,
+     "Other T cell": 0.0006
+    },
+    "CD4+ T cell": {
+     "B cell": 0.0045,
+     "CD14+ monocyte": 0.0026,
+     "CD16+ monocyte": 0.0021,
+     "CD4+ T cell": 0.911,
+     "CD8+ T cell": 0.0629,
+     "Dendritic cell": 0.0008,
+     "Natural killer cell": 0.012,
+     "Other": 0.001,
+     "Other T cell": 0.0032
+    },
+    "CD8+ T cell": {
+     "B cell": 0.0082,
+     "CD14+ monocyte": 0.0006,
+     "CD16+ monocyte": 0.0005,
+     "CD4+ T cell": 0.1186,
+     "CD8+ T cell": 0.8016,
+     "Dendritic cell": 0.0004,
+     "Natural killer cell": 0.0553,
+     "Other": 0.0018,
+     "Other T cell": 0.013
+    },
+    "Dendritic cell": {
+     "B cell": 0.013,
+     "CD14+ monocyte": 0.1231,
+     "CD16+ monocyte": 0.0,
+     "CD4+ T cell": 0.0,
+     "CD8+ T cell": 0.0,
+     "Dendritic cell": 0.8466,
+     "Natural killer cell": 0.0,
+     "Other": 0.0172,
+     "Other T cell": 0.0
+    },
+    "Natural killer cell": {
+     "B cell": 0.0323,
+     "CD14+ monocyte": 0.0523,
+     "CD16+ monocyte": 0.0209,
+     "CD4+ T cell": 0.0176,
+     "CD8+ T cell": 0.0306,
+     "Dendritic cell": 0.0098,
+     "Natural killer cell": 0.8249,
+     "Other": 0.0076,
+     "Other T cell": 0.0039
+    }
+   },
+   "CellTypist, voting": {
+    "B cell": {
+     "B cell": 0.9805,
+     "CD14+ monocyte": 0.0036,
+     "CD16+ monocyte": 0.0023,
+     "CD4+ T cell": 0.0066,
+     "CD8+ T cell": 0.0016,
+     "Dendritic cell": 0.0005,
+     "Natural killer cell": 0.0021,
+     "Other": 0.0027
+    },
+    "CD14+ monocyte": {
+     "B cell": 0.0001,
+     "CD14+ monocyte": 0.9022,
+     "CD16+ monocyte": 0.0799,
+     "CD4+ T cell": 0.0029,
+     "CD8+ T cell": 0.0002,
+     "Dendritic cell": 0.0096,
+     "Natural killer cell": 0.0002,
+     "Other": 0.005
+    },
+    "CD16+ monocyte": {
+     "B cell": 0.0,
+     "CD14+ monocyte": 0.1524,
+     "CD16+ monocyte": 0.8367,
+     "CD4+ T cell": 0.0041,
+     "CD8+ T cell": 0.0014,
+     "Dendritic cell": 0.0,
+     "Natural killer cell": 0.0032,
+     "Other": 0.0022
+    },
+    "CD4+ T cell": {
+     "B cell": 0.0018,
+     "CD14+ monocyte": 0.0028,
+     "CD16+ monocyte": 0.0025,
+     "CD4+ T cell": 0.9045,
+     "CD8+ T cell": 0.0714,
+     "Dendritic cell": 0.0011,
+     "Natural killer cell": 0.0131,
+     "Other": 0.0028
+    },
+    "CD8+ T cell": {
+     "B cell": 0.0007,
+     "CD14+ monocyte": 0.0022,
+     "CD16+ monocyte": 0.0006,
+     "CD4+ T cell": 0.1361,
+     "CD8+ T cell": 0.8051,
+     "Dendritic cell": 0.0003,
+     "Natural killer cell": 0.0543,
+     "Other": 0.0007
+    },
+    "Dendritic cell": {
+     "B cell": 0.0029,
+     "CD14+ monocyte": 0.0643,
+     "CD16+ monocyte": 0.0,
+     "CD4+ T cell": 0.0,
+     "CD8+ T cell": 0.0,
+     "Dendritic cell": 0.9328,
+     "Natural killer cell": 0.0,
+     "Other": 0.0
+    },
+    "Natural killer cell": {
+     "B cell": 0.0284,
+     "CD14+ monocyte": 0.06,
+     "CD16+ monocyte": 0.0196,
+     "CD4+ T cell": 0.0196,
+     "CD8+ T cell": 0.0974,
+     "Dendritic cell": 0.0108,
+     "Natural killer cell": 0.7603,
+     "Other": 0.004
+    }
+   },
+   "SingleR": {
+    "B cell": {
+     "B cell": 0.9892,
+     "CD14+ monocyte": 0.0004,
+     "CD16+ monocyte": 0.0034,
+     "CD4+ T cell": 0.0,
+     "CD8+ T cell": 0.0002,
+     "Dendritic cell": 0.0024,
+     "Natural killer cell": 0.0044,
+     "Other": 0.0,
+     "Other T cell": 0.0
+    },
+    "CD14+ monocyte": {
+     "B cell": 0.0002,
+     "CD14+ monocyte": 0.8191,
+     "CD16+ monocyte": 0.15,
+     "CD4+ T cell": 0.0,
+     "CD8+ T cell": 0.0,
+     "Dendritic cell": 0.0295,
+     "Natural killer cell": 0.0002,
+     "Other": 0.001,
+     "Other T cell": 0.0
+    },
+    "CD16+ monocyte": {
+     "B cell": 0.0,
+     "CD14+ monocyte": 0.0719,
+     "CD16+ monocyte": 0.9236,
+     "CD4+ T cell": 0.0,
+     "CD8+ T cell": 0.0,
+     "Dendritic cell": 0.0002,
+     "Natural killer cell": 0.0033,
+     "Other": 0.001,
+     "Other T cell": 0.0
+    },
+    "CD4+ T cell": {
+     "B cell": 0.0023,
+     "CD14+ monocyte": 0.0001,
+     "CD16+ monocyte": 0.0065,
+     "CD4+ T cell": 0.8673,
+     "CD8+ T cell": 0.051,
+     "Dendritic cell": 0.0019,
+     "Natural killer cell": 0.0129,
+     "Other": 0.0006,
+     "Other T cell": 0.0574
+    },
+    "CD8+ T cell": {
+     "B cell": 0.0008,
+     "CD14+ monocyte": 0.0003,
+     "CD16+ monocyte": 0.0036,
+     "CD4+ T cell": 0.063,
+     "CD8+ T cell": 0.5182,
+     "Dendritic cell": 0.0012,
+     "Natural killer cell": 0.0974,
+     "Other": 0.0005,
+     "Other T cell": 0.3152
+    },
+    "Dendritic cell": {
+     "B cell": 0.0029,
+     "CD14+ monocyte": 0.0,
+     "CD16+ monocyte": 0.0,
+     "CD4+ T cell": 0.0,
+     "CD8+ T cell": 0.0,
+     "Dendritic cell": 0.9971,
+     "Natural killer cell": 0.0,
+     "Other": 0.0,
+     "Other T cell": 0.0
+    },
+    "Natural killer cell": {
+     "B cell": 0.0289,
+     "CD14+ monocyte": 0.0417,
+     "CD16+ monocyte": 0.0317,
+     "CD4+ T cell": 0.0036,
+     "CD8+ T cell": 0.004,
+     "Dendritic cell": 0.0178,
+     "Natural killer cell": 0.8499,
+     "Other": 0.0027,
+     "Other T cell": 0.0195
+    }
+   },
+   "all-gene model": {
+    "B cell": {
+     "B cell": 0.9867,
+     "CD14+ monocyte": 0.0005,
+     "CD16+ monocyte": 0.0027,
+     "CD4+ T cell": 0.0023,
+     "CD8+ T cell": 0.0002,
+     "Dendritic cell": 0.0044,
+     "Natural killer cell": 0.003
+    },
+    "CD14+ monocyte": {
+     "B cell": 0.0009,
+     "CD14+ monocyte": 0.9155,
+     "CD16+ monocyte": 0.0541,
+     "CD4+ T cell": 0.0061,
+     "CD8+ T cell": 0.0021,
+     "Dendritic cell": 0.0207,
+     "Natural killer cell": 0.0007
+    },
+    "CD16+ monocyte": {
+     "B cell": 0.0009,
+     "CD14+ monocyte": 0.127,
+     "CD16+ monocyte": 0.8538,
+     "CD4+ T cell": 0.0062,
+     "CD8+ T cell": 0.0002,
+     "Dendritic cell": 0.0052,
+     "Natural killer cell": 0.0067
+    },
+    "CD4+ T cell": {
+     "B cell": 0.0018,
+     "CD14+ monocyte": 0.0014,
+     "CD16+ monocyte": 0.0025,
+     "CD4+ T cell": 0.957,
+     "CD8+ T cell": 0.0312,
+     "Dendritic cell": 0.0019,
+     "Natural killer cell": 0.0042
+    },
+    "CD8+ T cell": {
+     "B cell": 0.001,
+     "CD14+ monocyte": 0.0001,
+     "CD16+ monocyte": 0.0006,
+     "CD4+ T cell": 0.0601,
+     "CD8+ T cell": 0.9216,
+     "Dendritic cell": 0.0019,
+     "Natural killer cell": 0.0147
+    },
+    "Dendritic cell": {
+     "B cell": 0.0029,
+     "CD14+ monocyte": 0.0,
+     "CD16+ monocyte": 0.0,
+     "CD4+ T cell": 0.0,
+     "CD8+ T cell": 0.0,
+     "Dendritic cell": 0.9971,
+     "Natural killer cell": 0.0
+    },
+    "Natural killer cell": {
+     "B cell": 0.0303,
+     "CD14+ monocyte": 0.0496,
+     "CD16+ monocyte": 0.0205,
+     "CD4+ T cell": 0.0134,
+     "CD8+ T cell": 0.0244,
+     "Dendritic cell": 0.0213,
+     "Natural killer cell": 0.8404
+    }
+   },
+   "stable-gene model": {
+    "B cell": {
+     "B cell": 0.9804,
+     "CD14+ monocyte": 0.0005,
+     "CD16+ monocyte": 0.0025,
+     "CD4+ T cell": 0.0011,
+     "CD8+ T cell": 0.0,
+     "Dendritic cell": 0.0125,
+     "Natural killer cell": 0.0029
+    },
+    "CD14+ monocyte": {
+     "B cell": 0.0004,
+     "CD14+ monocyte": 0.9081,
+     "CD16+ monocyte": 0.0536,
+     "CD4+ T cell": 0.0015,
+     "CD8+ T cell": 0.0002,
+     "Dendritic cell": 0.0354,
+     "Natural killer cell": 0.0007
+    },
+    "CD16+ monocyte": {
+     "B cell": 0.0009,
+     "CD14+ monocyte": 0.1194,
+     "CD16+ monocyte": 0.8616,
+     "CD4+ T cell": 0.0004,
+     "CD8+ T cell": 0.0,
+     "Dendritic cell": 0.0131,
+     "Natural killer cell": 0.0045
+    },
+    "CD4+ T cell": {
+     "B cell": 0.0019,
+     "CD14+ monocyte": 0.0015,
+     "CD16+ monocyte": 0.0025,
+     "CD4+ T cell": 0.9586,
+     "CD8+ T cell": 0.0274,
+     "Dendritic cell": 0.0031,
+     "Natural killer cell": 0.005
+    },
+    "CD8+ T cell": {
+     "B cell": 0.0011,
+     "CD14+ monocyte": 0.0002,
+     "CD16+ monocyte": 0.0005,
+     "CD4+ T cell": 0.0572,
+     "CD8+ T cell": 0.9165,
+     "Dendritic cell": 0.0056,
+     "Natural killer cell": 0.0189
+    },
+    "Dendritic cell": {
+     "B cell": 0.0029,
+     "CD14+ monocyte": 0.0,
+     "CD16+ monocyte": 0.0,
+     "CD4+ T cell": 0.0,
+     "CD8+ T cell": 0.0,
+     "Dendritic cell": 0.9971,
+     "Natural killer cell": 0.0
+    },
+    "Natural killer cell": {
+     "B cell": 0.0297,
+     "CD14+ monocyte": 0.0503,
+     "CD16+ monocyte": 0.0201,
+     "CD4+ T cell": 0.006,
+     "CD8+ T cell": 0.0189,
+     "Dendritic cell": 0.0281,
+     "Natural killer cell": 0.847
+    }
+   }
+  },
+  "Sepsis, ICU controls": {
+   "v0.5.2": {
+    "B cell": {
+     "B cell": 0.9827,
+     "CD14+ monocyte": 0.0092,
+     "CD16+ monocyte": 0.0038,
+     "CD4+ T cell": 0.0028,
+     "CD8+ T cell": 0.0,
+     "Dendritic cell": 0.0,
+     "Natural killer cell": 0.0,
+     "Other": 0.0015
+    },
+    "CD14+ monocyte": {
+     "B cell": 0.0005,
+     "CD14+ monocyte": 0.9293,
+     "CD16+ monocyte": 0.0466,
+     "CD4+ T cell": 0.0197,
+     "CD8+ T cell": 0.0,
+     "Dendritic cell": 0.0023,
+     "Natural killer cell": 0.0,
+     "Other": 0.0017
+    },
+    "CD16+ monocyte": {
+     "B cell": 0.0,
+     "CD14+ monocyte": 0.0423,
+     "CD16+ monocyte": 0.952,
+     "CD4+ T cell": 0.0056,
+     "CD8+ T cell": 0.0,
+     "Dendritic cell": 0.0,
+     "Natural killer cell": 0.0,
+     "Other": 0.0
+    },
+    "CD4+ T cell": {
+     "B cell": 0.0009,
+     "CD14+ monocyte": 0.0077,
+     "CD16+ monocyte": 0.0036,
+     "CD4+ T cell": 0.8877,
+     "CD8+ T cell": 0.0964,
+     "Dendritic cell": 0.0013,
+     "Natural killer cell": 0.0021,
+     "Other": 0.0003
+    },
+    "CD8+ T cell": {
+     "B cell": 0.0051,
+     "CD14+ monocyte": 0.012,
+     "CD16+ monocyte": 0.0004,
+     "CD4+ T cell": 0.266,
+     "CD8+ T cell": 0.7128,
+     "Dendritic cell": 0.0,
+     "Natural killer cell": 0.0019,
+     "Other": 0.0019
+    },
+    "Natural killer cell": {
+     "B cell": 0.0,
+     "CD14+ monocyte": 0.0704,
+     "CD16+ monocyte": 0.0,
+     "CD4+ T cell": 0.0247,
+     "CD8+ T cell": 0.1576,
+     "Dendritic cell": 0.0177,
+     "Natural killer cell": 0.7295,
+     "Other": 0.0
+    }
+   },
+   "CellTypist": {
+    "B cell": {
+     "B cell": 0.9801,
+     "CD14+ monocyte": 0.0108,
+     "CD16+ monocyte": 0.003,
+     "CD4+ T cell": 0.0008,
+     "CD8+ T cell": 0.0,
+     "Dendritic cell": 0.0,
+     "Natural killer cell": 0.0054,
+     "Other": 0.0,
+     "Other T cell": 0.0
+    },
+    "CD14+ monocyte": {
+     "B cell": 0.001,
+     "CD14+ monocyte": 0.9467,
+     "CD16+ monocyte": 0.0424,
+     "CD4+ T cell": 0.0012,
+     "CD8+ T cell": 0.0,
+     "Dendritic cell": 0.0005,
+     "Natural killer cell": 0.0,
+     "Other": 0.0081,
+     "Other T cell": 0.0
+    },
+    "CD16+ monocyte": {
+     "B cell": 0.0,
+     "CD14+ monocyte": 0.1396,
+     "CD16+ monocyte": 0.8548,
+     "CD4+ T cell": 0.0056,
+     "CD8+ T cell": 0.0,
+     "Dendritic cell": 0.0,
+     "Natural killer cell": 0.0,
+     "Other": 0.0,
+     "Other T cell": 0.0
+    },
+    "CD4+ T cell": {
+     "B cell": 0.0021,
+     "CD14+ monocyte": 0.0113,
+     "CD16+ monocyte": 0.0039,
+     "CD4+ T cell": 0.8743,
+     "CD8+ T cell": 0.1019,
+     "Dendritic cell": 0.0006,
+     "Natural killer cell": 0.0053,
+     "Other": 0.0,
+     "Other T cell": 0.0006
+    },
+    "CD8+ T cell": {
+     "B cell": 0.0039,
+     "CD14+ monocyte": 0.0144,
+     "CD16+ monocyte": 0.0,
+     "CD4+ T cell": 0.0667,
+     "CD8+ T cell": 0.8966,
+     "Dendritic cell": 0.0,
+     "Natural killer cell": 0.011,
+     "Other": 0.0011,
+     "Other T cell": 0.0063
+    },
+    "Natural killer cell": {
+     "B cell": 0.0,
+     "CD14+ monocyte": 0.0828,
+     "CD16+ monocyte": 0.0,
+     "CD4+ T cell": 0.0049,
+     "CD8+ T cell": 0.0532,
+     "Dendritic cell": 0.0044,
+     "Natural killer cell": 0.8496,
+     "Other": 0.0,
+     "Other T cell": 0.0049
+    }
+   },
+   "CellTypist, voting": {
+    "B cell": {
+     "B cell": 0.9763,
+     "CD14+ monocyte": 0.0171,
+     "CD16+ monocyte": 0.003,
+     "CD4+ T cell": 0.0008,
+     "CD8+ T cell": 0.0,
+     "Dendritic cell": 0.0,
+     "Natural killer cell": 0.0011,
+     "Other": 0.0017
+    },
+    "CD14+ monocyte": {
+     "B cell": 0.0005,
+     "CD14+ monocyte": 0.9561,
+     "CD16+ monocyte": 0.0413,
+     "CD4+ T cell": 0.0,
+     "CD8+ T cell": 0.0,
+     "Dendritic cell": 0.0008,
+     "Natural killer cell": 0.0,
+     "Other": 0.0014
+    },
+    "CD16+ monocyte": {
+     "B cell": 0.0,
+     "CD14+ monocyte": 0.2208,
+     "CD16+ monocyte": 0.7792,
+     "CD4+ T cell": 0.0,
+     "CD8+ T cell": 0.0,
+     "Dendritic cell": 0.0,
+     "Natural killer cell": 0.0,
+     "Other": 0.0
+    },
+    "CD4+ T cell": {
+     "B cell": 0.0009,
+     "CD14+ monocyte": 0.0168,
+     "CD16+ monocyte": 0.0036,
+     "CD4+ T cell": 0.8794,
+     "CD8+ T cell": 0.0927,
+     "Dendritic cell": 0.0006,
+     "Natural killer cell": 0.005,
+     "Other": 0.0011
+    },
+    "CD8+ T cell": {
+     "B cell": 0.0039,
+     "CD14+ monocyte": 0.0187,
+     "CD16+ monocyte": 0.0,
+     "CD4+ T cell": 0.1461,
+     "CD8+ T cell": 0.8231,
+     "Dendritic cell": 0.0004,
+     "Natural killer cell": 0.0061,
+     "Other": 0.0016
+    },
+    "Natural killer cell": {
+     "B cell": 0.0,
+     "CD14+ monocyte": 0.0894,
+     "CD16+ monocyte": 0.0,
+     "CD4+ T cell": 0.0177,
+     "CD8+ T cell": 0.0542,
+     "Dendritic cell": 0.0044,
+     "Natural killer cell": 0.8318,
+     "Other": 0.0025
+    }
+   },
+   "SingleR": {
+    "B cell": {
+     "B cell": 0.9732,
+     "CD14+ monocyte": 0.0131,
+     "CD16+ monocyte": 0.005,
+     "CD4+ T cell": 0.0008,
+     "CD8+ T cell": 0.0,
+     "Dendritic cell": 0.0,
+     "Natural killer cell": 0.0079,
+     "Other": 0.0,
+     "Other T cell": 0.0
+    },
+    "CD14+ monocyte": {
+     "B cell": 0.0005,
+     "CD14+ monocyte": 0.9404,
+     "CD16+ monocyte": 0.057,
+     "CD4+ T cell": 0.0,
+     "CD8+ T cell": 0.0,
+     "Dendritic cell": 0.0022,
+     "Natural killer cell": 0.0,
+     "Other": 0.0,
+     "Other T cell": 0.0
+    },
+    "CD16+ monocyte": {
+     "B cell": 0.0,
+     "CD14+ monocyte": 0.1176,
+     "CD16+ monocyte": 0.8824,
+     "CD4+ T cell": 0.0,
+     "CD8+ T cell": 0.0,
+     "Dendritic cell": 0.0,
+     "Natural killer cell": 0.0,
+     "Other": 0.0,
+     "Other T cell": 0.0
+    },
+    "CD4+ T cell": {
+     "B cell": 0.0003,
+     "CD14+ monocyte": 0.0096,
+     "CD16+ monocyte": 0.008,
+     "CD4+ T cell": 0.9106,
+     "CD8+ T cell": 0.0472,
+     "Dendritic cell": 0.0006,
+     "Natural killer cell": 0.0034,
+     "Other": 0.0,
+     "Other T cell": 0.0202
+    },
+    "CD8+ T cell": {
+     "B cell": 0.0,
+     "CD14+ monocyte": 0.008,
+     "CD16+ monocyte": 0.008,
+     "CD4+ T cell": 0.045,
+     "CD8+ T cell": 0.768,
+     "Dendritic cell": 0.0,
+     "Natural killer cell": 0.0141,
+     "Other": 0.0,
+     "Other T cell": 0.1569
+    },
+    "Natural killer cell": {
+     "B cell": 0.0,
+     "CD14+ monocyte": 0.061,
+     "CD16+ monocyte": 0.0094,
+     "CD4+ T cell": 0.0,
+     "CD8+ T cell": 0.0172,
+     "Dendritic cell": 0.0152,
+     "Natural killer cell": 0.8771,
+     "Other": 0.0025,
+     "Other T cell": 0.0176
+    }
+   },
+   "all-gene model": {
+    "B cell": {
+     "B cell": 0.9719,
+     "CD14+ monocyte": 0.0076,
+     "CD16+ monocyte": 0.003,
+     "CD4+ T cell": 0.0008,
+     "CD8+ T cell": 0.0,
+     "Dendritic cell": 0.0134,
+     "Natural killer cell": 0.0034
+    },
+    "CD14+ monocyte": {
+     "B cell": 0.0005,
+     "CD14+ monocyte": 0.9624,
+     "CD16+ monocyte": 0.0282,
+     "CD4+ T cell": 0.0006,
+     "CD8+ T cell": 0.0,
+     "Dendritic cell": 0.0083,
+     "Natural killer cell": 0.0
+    },
+    "CD16+ monocyte": {
+     "B cell": 0.0,
+     "CD14+ monocyte": 0.1656,
+     "CD16+ monocyte": 0.8344,
+     "CD4+ T cell": 0.0,
+     "CD8+ T cell": 0.0,
+     "Dendritic cell": 0.0,
+     "Natural killer cell": 0.0
+    },
+    "CD4+ T cell": {
+     "B cell": 0.0003,
+     "CD14+ monocyte": 0.0085,
+     "CD16+ monocyte": 0.0032,
+     "CD4+ T cell": 0.9475,
+     "CD8+ T cell": 0.0357,
+     "Dendritic cell": 0.0021,
+     "Natural killer cell": 0.0027
+    },
+    "CD8+ T cell": {
+     "B cell": 0.0,
+     "CD14+ monocyte": 0.0122,
+     "CD16+ monocyte": 0.0,
+     "CD4+ T cell": 0.0553,
+     "CD8+ T cell": 0.9266,
+     "Dendritic cell": 0.0019,
+     "Natural killer cell": 0.0039
+    },
+    "Natural killer cell": {
+     "B cell": 0.0,
+     "CD14+ monocyte": 0.0553,
+     "CD16+ monocyte": 0.0082,
+     "CD4+ T cell": 0.0128,
+     "CD8+ T cell": 0.0204,
+     "Dendritic cell": 0.0385,
+     "Natural killer cell": 0.8648
+    }
+   },
+   "stable-gene model": {
+    "B cell": {
+     "B cell": 0.9714,
+     "CD14+ monocyte": 0.0111,
+     "CD16+ monocyte": 0.003,
+     "CD4+ T cell": 0.0008,
+     "CD8+ T cell": 0.0,
+     "Dendritic cell": 0.0111,
+     "Natural killer cell": 0.0026
+    },
+    "CD14+ monocyte": {
+     "B cell": 0.0005,
+     "CD14+ monocyte": 0.9539,
+     "CD16+ monocyte": 0.0372,
+     "CD4+ T cell": 0.0006,
+     "CD8+ T cell": 0.0,
+     "Dendritic cell": 0.0078,
+     "Natural killer cell": 0.0
+    },
+    "CD16+ monocyte": {
+     "B cell": 0.0,
+     "CD14+ monocyte": 0.1437,
+     "CD16+ monocyte": 0.8563,
+     "CD4+ T cell": 0.0,
+     "CD8+ T cell": 0.0,
+     "Dendritic cell": 0.0,
+     "Natural killer cell": 0.0
+    },
+    "CD4+ T cell": {
+     "B cell": 0.0003,
+     "CD14+ monocyte": 0.0088,
+     "CD16+ monocyte": 0.0036,
+     "CD4+ T cell": 0.9572,
+     "CD8+ T cell": 0.0262,
+     "Dendritic cell": 0.0021,
+     "Natural killer cell": 0.0019
+    },
+    "CD8+ T cell": {
+     "B cell": 0.0,
+     "CD14+ monocyte": 0.0134,
+     "CD16+ monocyte": 0.0004,
+     "CD4+ T cell": 0.0507,
+     "CD8+ T cell": 0.9312,
+     "Dendritic cell": 0.0004,
+     "Natural killer cell": 0.0039
+    },
+    "Natural killer cell": {
+     "B cell": 0.0,
+     "CD14+ monocyte": 0.0722,
+     "CD16+ monocyte": 0.0,
+     "CD4+ T cell": 0.0172,
+     "CD8+ T cell": 0.011,
+     "Dendritic cell": 0.0126,
+     "Natural killer cell": 0.8869
+    }
+   }
+  },
+  "Sepsis, healthy": {
+   "v0.5.2": {
+    "B cell": {
+     "B cell": 0.9813,
+     "CD14+ monocyte": 0.0091,
+     "CD16+ monocyte": 0.0015,
+     "CD4+ T cell": 0.0033,
+     "CD8+ T cell": 0.0017,
+     "Dendritic cell": 0.0015,
+     "Natural killer cell": 0.0,
+     "Other": 0.0015
+    },
+    "CD14+ monocyte": {
+     "B cell": 0.0,
+     "CD14+ monocyte": 0.9557,
+     "CD16+ monocyte": 0.0261,
+     "CD4+ T cell": 0.0136,
+     "CD8+ T cell": 0.0,
+     "Dendritic cell": 0.0047,
+     "Natural killer cell": 0.0,
+     "Other": 0.0
+    },
+    "CD16+ monocyte": {
+     "B cell": 0.0,
+     "CD14+ monocyte": 0.0,
+     "CD16+ monocyte": 0.7001,
+     "CD4+ T cell": 0.0,
+     "CD8+ T cell": 0.0,
+     "Dendritic cell": 0.0,
+     "Natural killer cell": 0.2999,
+     "Other": 0.0
+    },
+    "CD4+ T cell": {
+     "B cell": 0.0,
+     "CD14+ monocyte": 0.0053,
+     "CD16+ monocyte": 0.0032,
+     "CD4+ T cell": 0.8696,
+     "CD8+ T cell": 0.1109,
+     "Dendritic cell": 0.0016,
+     "Natural killer cell": 0.0091,
+     "Other": 0.0004
+    },
+    "CD8+ T cell": {
+     "B cell": 0.0,
+     "CD14+ monocyte": 0.001,
+     "CD16+ monocyte": 0.0014,
+     "CD4+ T cell": 0.1182,
+     "CD8+ T cell": 0.8672,
+     "Dendritic cell": 0.0017,
+     "Natural killer cell": 0.0105,
+     "Other": 0.0
+    },
+    "Natural killer cell": {
+     "B cell": 0.0,
+     "CD14+ monocyte": 0.0072,
+     "CD16+ monocyte": 0.0033,
+     "CD4+ T cell": 0.0045,
+     "CD8+ T cell": 0.0735,
+     "Dendritic cell": 0.0244,
+     "Natural killer cell": 0.8871,
+     "Other": 0.0
+    }
+   },
+   "CellTypist": {
+    "B cell": {
+     "B cell": 0.9831,
+     "CD14+ monocyte": 0.0091,
+     "CD16+ monocyte": 0.0015,
+     "CD4+ T cell": 0.0,
+     "CD8+ T cell": 0.003,
+     "Dendritic cell": 0.0,
+     "Natural killer cell": 0.0017,
+     "Other": 0.0015,
+     "Other T cell": 0.0
+    },
+    "CD14+ monocyte": {
+     "B cell": 0.0,
+     "CD14+ monocyte": 0.9267,
+     "CD16+ monocyte": 0.0621,
+     "CD4+ T cell": 0.0,
+     "CD8+ T cell": 0.0047,
+     "Dendritic cell": 0.0024,
+     "Natural killer cell": 0.0042,
+     "Other": 0.0,
+     "Other T cell": 0.0
+    },
+    "CD16+ monocyte": {
+     "B cell": 0.0,
+     "CD14+ monocyte": 0.0,
+     "CD16+ monocyte": 0.7001,
+     "CD4+ T cell": 0.0,
+     "CD8+ T cell": 0.0,
+     "Dendritic cell": 0.0,
+     "Natural killer cell": 0.2999,
+     "Other": 0.0,
+     "Other T cell": 0.0
+    },
+    "CD4+ T cell": {
+     "B cell": 0.0004,
+     "CD14+ monocyte": 0.0048,
+     "CD16+ monocyte": 0.0032,
+     "CD4+ T cell": 0.8748,
+     "CD8+ T cell": 0.1019,
+     "Dendritic cell": 0.0011,
+     "Natural killer cell": 0.0133,
+     "Other": 0.0004,
+     "Other T cell": 0.0
+    },
+    "CD8+ T cell": {
+     "B cell": 0.0,
+     "CD14+ monocyte": 0.0019,
+     "CD16+ monocyte": 0.0014,
+     "CD4+ T cell": 0.0338,
+     "CD8+ T cell": 0.9359,
+     "Dendritic cell": 0.0011,
+     "Natural killer cell": 0.0164,
+     "Other": 0.0,
+     "Other T cell": 0.0095
+    },
+    "Natural killer cell": {
+     "B cell": 0.002,
+     "CD14+ monocyte": 0.0072,
+     "CD16+ monocyte": 0.0033,
+     "CD4+ T cell": 0.0012,
+     "CD8+ T cell": 0.1518,
+     "Dendritic cell": 0.0244,
+     "Natural killer cell": 0.8062,
+     "Other": 0.0,
+     "Other T cell": 0.0038
+    }
+   },
+   "CellTypist, voting": {
+    "B cell": {
+     "B cell": 0.9824,
+     "CD14+ monocyte": 0.0076,
+     "CD16+ monocyte": 0.0015,
+     "CD4+ T cell": 0.0035,
+     "CD8+ T cell": 0.0,
+     "Dendritic cell": 0.0,
+     "Natural killer cell": 0.005,
+     "Other": 0.0
+    },
+    "CD14+ monocyte": {
+     "B cell": 0.0042,
+     "CD14+ monocyte": 0.9786,
+     "CD16+ monocyte": 0.0172,
+     "CD4+ T cell": 0.0,
+     "CD8+ T cell": 0.0,
+     "Dendritic cell": 0.0,
+     "Natural killer cell": 0.0,
+     "Other": 0.0
+    },
+    "CD16+ monocyte": {
+     "B cell": 0.0,
+     "CD14+ monocyte": 0.0217,
+     "CD16+ monocyte": 0.6784,
+     "CD4+ T cell": 0.0,
+     "CD8+ T cell": 0.0,
+     "Dendritic cell": 0.0,
+     "Natural killer cell": 0.2999,
+     "Other": 0.0
+    },
+    "CD4+ T cell": {
+     "B cell": 0.0,
+     "CD14+ monocyte": 0.0061,
+     "CD16+ monocyte": 0.0028,
+     "CD4+ T cell": 0.8747,
+     "CD8+ T cell": 0.1013,
+     "Dendritic cell": 0.0011,
+     "Natural killer cell": 0.0131,
+     "Other": 0.0009
+    },
+    "CD8+ T cell": {
+     "B cell": 0.0007,
+     "CD14+ monocyte": 0.0058,
+     "CD16+ monocyte": 0.0014,
+     "CD4+ T cell": 0.0596,
+     "CD8+ T cell": 0.9199,
+     "Dendritic cell": 0.0011,
+     "Natural killer cell": 0.0116,
+     "Other": 0.0
+    },
+    "Natural killer cell": {
+     "B cell": 0.0,
+     "CD14+ monocyte": 0.0132,
+     "CD16+ monocyte": 0.0033,
+     "CD4+ T cell": 0.0037,
+     "CD8+ T cell": 0.0462,
+     "Dendritic cell": 0.0224,
+     "Natural killer cell": 0.9113,
+     "Other": 0.0
+    }
+   },
+   "SingleR": {
+    "B cell": {
+     "B cell": 0.9783,
+     "CD14+ monocyte": 0.0046,
+     "CD16+ monocyte": 0.0076,
+     "CD4+ T cell": 0.0,
+     "CD8+ T cell": 0.0,
+     "Dendritic cell": 0.0015,
+     "Natural killer cell": 0.0065,
+     "Other": 0.0,
+     "Other T cell": 0.0015
+    },
+    "CD14+ monocyte": {
+     "B cell": 0.0,
+     "CD14+ monocyte": 0.9272,
+     "CD16+ monocyte": 0.0728,
+     "CD4+ T cell": 0.0,
+     "CD8+ T cell": 0.0,
+     "Dendritic cell": 0.0,
+     "Natural killer cell": 0.0,
+     "Other": 0.0,
+     "Other T cell": 0.0
+    },
+    "CD16+ monocyte": {
+     "B cell": 0.0,
+     "CD14+ monocyte": 0.0,
+     "CD16+ monocyte": 0.7001,
+     "CD4+ T cell": 0.0,
+     "CD8+ T cell": 0.0,
+     "Dendritic cell": 0.0,
+     "Natural killer cell": 0.2999,
+     "Other": 0.0,
+     "Other T cell": 0.0
+    },
+    "CD4+ T cell": {
+     "B cell": 0.0,
+     "CD14+ monocyte": 0.0039,
+     "CD16+ monocyte": 0.0051,
+     "CD4+ T cell": 0.9096,
+     "CD8+ T cell": 0.0432,
+     "Dendritic cell": 0.0017,
+     "Natural killer cell": 0.0062,
+     "Other": 0.0004,
+     "Other T cell": 0.0298
+    },
+    "CD8+ T cell": {
+     "B cell": 0.0,
+     "CD14+ monocyte": 0.0,
+     "CD16+ monocyte": 0.0068,
+     "CD4+ T cell": 0.0255,
+     "CD8+ T cell": 0.7805,
+     "Dendritic cell": 0.0,
+     "Natural killer cell": 0.0153,
+     "Other": 0.0,
+     "Other T cell": 0.1719
+    },
+    "Natural killer cell": {
+     "B cell": 0.0,
+     "CD14+ monocyte": 0.0033,
+     "CD16+ monocyte": 0.0092,
+     "CD4+ T cell": 0.0012,
+     "CD8+ T cell": 0.002,
+     "Dendritic cell": 0.0244,
+     "Natural killer cell": 0.8879,
+     "Other": 0.0,
+     "Other T cell": 0.072
+    }
+   },
+   "all-gene model": {
+    "B cell": {
+     "B cell": 0.9796,
+     "CD14+ monocyte": 0.0091,
+     "CD16+ monocyte": 0.003,
+     "CD4+ T cell": 0.0017,
+     "CD8+ T cell": 0.0,
+     "Dendritic cell": 0.0048,
+     "Natural killer cell": 0.0017
+    },
+    "CD14+ monocyte": {
+     "B cell": 0.0,
+     "CD14+ monocyte": 0.9875,
+     "CD16+ monocyte": 0.0125,
+     "CD4+ T cell": 0.0,
+     "CD8+ T cell": 0.0,
+     "Dendritic cell": 0.0,
+     "Natural killer cell": 0.0
+    },
+    "CD16+ monocyte": {
+     "B cell": 0.0,
+     "CD14+ monocyte": 0.0,
+     "CD16+ monocyte": 0.7219,
+     "CD4+ T cell": 0.0,
+     "CD8+ T cell": 0.0,
+     "Dendritic cell": 0.0,
+     "Natural killer cell": 0.2781
+    },
+    "CD4+ T cell": {
+     "B cell": 0.0,
+     "CD14+ monocyte": 0.0051,
+     "CD16+ monocyte": 0.0032,
+     "CD4+ T cell": 0.9616,
+     "CD8+ T cell": 0.0223,
+     "Dendritic cell": 0.0016,
+     "Natural killer cell": 0.0062
+    },
+    "CD8+ T cell": {
+     "B cell": 0.0,
+     "CD14+ monocyte": 0.0011,
+     "CD16+ monocyte": 0.0014,
+     "CD4+ T cell": 0.019,
+     "CD8+ T cell": 0.9653,
+     "Dendritic cell": 0.0024,
+     "Natural killer cell": 0.0108
+    },
+    "Natural killer cell": {
+     "B cell": 0.002,
+     "CD14+ monocyte": 0.0052,
+     "CD16+ monocyte": 0.0057,
+     "CD4+ T cell": 0.0,
+     "CD8+ T cell": 0.0108,
+     "Dendritic cell": 0.0264,
+     "Natural killer cell": 0.9498
+    }
+   },
+   "stable-gene model": {
+    "B cell": {
+     "B cell": 0.9813,
+     "CD14+ monocyte": 0.0076,
+     "CD16+ monocyte": 0.0045,
+     "CD4+ T cell": 0.0015,
+     "CD8+ T cell": 0.0,
+     "Dendritic cell": 0.005,
+     "Natural killer cell": 0.0
+    },
+    "CD14+ monocyte": {
+     "B cell": 0.0,
+     "CD14+ monocyte": 0.9703,
+     "CD16+ monocyte": 0.0297,
+     "CD4+ T cell": 0.0,
+     "CD8+ T cell": 0.0,
+     "Dendritic cell": 0.0,
+     "Natural killer cell": 0.0
+    },
+    "CD16+ monocyte": {
+     "B cell": 0.0,
+     "CD14+ monocyte": 0.0,
+     "CD16+ monocyte": 0.7001,
+     "CD4+ T cell": 0.0,
+     "CD8+ T cell": 0.0,
+     "Dendritic cell": 0.0,
+     "Natural killer cell": 0.2999
+    },
+    "CD4+ T cell": {
+     "B cell": 0.0,
+     "CD14+ monocyte": 0.0047,
+     "CD16+ monocyte": 0.0032,
+     "CD4+ T cell": 0.9671,
+     "CD8+ T cell": 0.0171,
+     "Dendritic cell": 0.002,
+     "Natural killer cell": 0.0059
+    },
+    "CD8+ T cell": {
+     "B cell": 0.0,
+     "CD14+ monocyte": 0.0023,
+     "CD16+ monocyte": 0.0014,
+     "CD4+ T cell": 0.0168,
+     "CD8+ T cell": 0.9659,
+     "Dendritic cell": 0.0017,
+     "Natural killer cell": 0.0118
+    },
+    "Natural killer cell": {
+     "B cell": 0.0,
+     "CD14+ monocyte": 0.0052,
+     "CD16+ monocyte": 0.0033,
+     "CD4+ T cell": 0.002,
+     "CD8+ T cell": 0.0127,
+     "Dendritic cell": 0.0264,
+     "Natural killer cell": 0.9504
+    }
+   }
+  },
+  "Sepsis, patients": {
+   "v0.5.2": {
+    "B cell": {
+     "B cell": 0.9524,
+     "CD14+ monocyte": 0.0205,
+     "CD16+ monocyte": 0.0097,
+     "CD4+ T cell": 0.0119,
+     "CD8+ T cell": 0.0019,
+     "Dendritic cell": 0.0007,
+     "Natural killer cell": 0.0011,
+     "Other": 0.0017
+    },
+    "CD14+ monocyte": {
+     "B cell": 0.002,
+     "CD14+ monocyte": 0.9218,
+     "CD16+ monocyte": 0.0614,
+     "CD4+ T cell": 0.0086,
+     "CD8+ T cell": 0.0008,
+     "Dendritic cell": 0.0008,
+     "Natural killer cell": 0.0014,
+     "Other": 0.0032
+    },
+    "CD16+ monocyte": {
+     "B cell": 0.0,
+     "CD14+ monocyte": 0.1173,
+     "CD16+ monocyte": 0.8539,
+     "CD4+ T cell": 0.0069,
+     "CD8+ T cell": 0.0014,
+     "Dendritic cell": 0.0027,
+     "Natural killer cell": 0.0136,
+     "Other": 0.0041
+    },
+    "CD4+ T cell": {
+     "B cell": 0.0022,
+     "CD14+ monocyte": 0.01,
+     "CD16+ monocyte": 0.0035,
+     "CD4+ T cell": 0.8473,
+     "CD8+ T cell": 0.1311,
+     "Dendritic cell": 0.0004,
+     "Natural killer cell": 0.004,
+     "Other": 0.0014
+    },
+    "CD8+ T cell": {
+     "B cell": 0.0012,
+     "CD14+ monocyte": 0.0072,
+     "CD16+ monocyte": 0.0018,
+     "CD4+ T cell": 0.1797,
+     "CD8+ T cell": 0.8029,
+     "Dendritic cell": 0.0002,
+     "Natural killer cell": 0.0037,
+     "Other": 0.0034
+    },
+    "Natural killer cell": {
+     "B cell": 0.0052,
+     "CD14+ monocyte": 0.1862,
+     "CD16+ monocyte": 0.0046,
+     "CD4+ T cell": 0.0117,
+     "CD8+ T cell": 0.1425,
+     "Dendritic cell": 0.0191,
+     "Natural killer cell": 0.6262,
+     "Other": 0.0046
+    }
+   },
+   "CellTypist": {
+    "B cell": {
+     "B cell": 0.9585,
+     "CD14+ monocyte": 0.0226,
+     "CD16+ monocyte": 0.0098,
+     "CD4+ T cell": 0.0009,
+     "CD8+ T cell": 0.0024,
+     "Dendritic cell": 0.0005,
+     "Natural killer cell": 0.005,
+     "Other": 0.0004,
+     "Other T cell": 0.0
+    },
+    "CD14+ monocyte": {
+     "B cell": 0.0038,
+     "CD14+ monocyte": 0.9262,
+     "CD16+ monocyte": 0.0652,
+     "CD4+ T cell": 0.001,
+     "CD8+ T cell": 0.0013,
+     "Dendritic cell": 0.0004,
+     "Natural killer cell": 0.0015,
+     "Other": 0.0004,
+     "Other T cell": 0.0003
+    },
+    "CD16+ monocyte": {
+     "B cell": 0.0019,
+     "CD14+ monocyte": 0.1327,
+     "CD16+ monocyte": 0.8468,
+     "CD4+ T cell": 0.0006,
+     "CD8+ T cell": 0.0013,
+     "Dendritic cell": 0.0011,
+     "Natural killer cell": 0.0156,
+     "Other": 0.0,
+     "Other T cell": 0.0
+    },
+    "CD4+ T cell": {
+     "B cell": 0.0026,
+     "CD14+ monocyte": 0.0109,
+     "CD16+ monocyte": 0.0039,
+     "CD4+ T cell": 0.8478,
+     "CD8+ T cell": 0.125,
+     "Dendritic cell": 0.0001,
+     "Natural killer cell": 0.0085,
+     "Other": 0.0005,
+     "Other T cell": 0.0006
+    },
+    "CD8+ T cell": {
+     "B cell": 0.0024,
+     "CD14+ monocyte": 0.0085,
+     "CD16+ monocyte": 0.0019,
+     "CD4+ T cell": 0.0461,
+     "CD8+ T cell": 0.919,
+     "Dendritic cell": 0.0002,
+     "Natural killer cell": 0.0112,
+     "Other": 0.0012,
+     "Other T cell": 0.0095
+    },
+    "Natural killer cell": {
+     "B cell": 0.0059,
+     "CD14+ monocyte": 0.1903,
+     "CD16+ monocyte": 0.0051,
+     "CD4+ T cell": 0.0053,
+     "CD8+ T cell": 0.1277,
+     "Dendritic cell": 0.0141,
+     "Natural killer cell": 0.6436,
+     "Other": 0.0032,
+     "Other T cell": 0.0049
+    }
+   },
+   "CellTypist, voting": {
+    "B cell": {
+     "B cell": 0.9584,
+     "CD14+ monocyte": 0.0293,
+     "CD16+ monocyte": 0.0047,
+     "CD4+ T cell": 0.0009,
+     "CD8+ T cell": 0.0011,
+     "Dendritic cell": 0.0005,
+     "Natural killer cell": 0.0033,
+     "Other": 0.0017
+    },
+    "CD14+ monocyte": {
+     "B cell": 0.0021,
+     "CD14+ monocyte": 0.9379,
+     "CD16+ monocyte": 0.053,
+     "CD4+ T cell": 0.0013,
+     "CD8+ T cell": 0.0041,
+     "Dendritic cell": 0.0001,
+     "Natural killer cell": 0.0011,
+     "Other": 0.0004
+    },
+    "CD16+ monocyte": {
+     "B cell": 0.0019,
+     "CD14+ monocyte": 0.2145,
+     "CD16+ monocyte": 0.7674,
+     "CD4+ T cell": 0.0,
+     "CD8+ T cell": 0.0006,
+     "Dendritic cell": 0.0011,
+     "Natural killer cell": 0.0139,
+     "Other": 0.0006
+    },
+    "CD4+ T cell": {
+     "B cell": 0.0023,
+     "CD14+ monocyte": 0.0159,
+     "CD16+ monocyte": 0.0031,
+     "CD4+ T cell": 0.8419,
+     "CD8+ T cell": 0.1284,
+     "Dendritic cell": 0.0001,
+     "Natural killer cell": 0.0079,
+     "Other": 0.0003
+    },
+    "CD8+ T cell": {
+     "B cell": 0.0022,
+     "CD14+ monocyte": 0.0155,
+     "CD16+ monocyte": 0.0018,
+     "CD4+ T cell": 0.0879,
+     "CD8+ T cell": 0.8801,
+     "Dendritic cell": 0.0001,
+     "Natural killer cell": 0.0125,
+     "Other": 0.0001
+    },
+    "Natural killer cell": {
+     "B cell": 0.0064,
+     "CD14+ monocyte": 0.2042,
+     "CD16+ monocyte": 0.0046,
+     "CD4+ T cell": 0.0114,
+     "CD8+ T cell": 0.0883,
+     "Dendritic cell": 0.0121,
+     "Natural killer cell": 0.6717,
+     "Other": 0.0013
+    }
+   },
+   "SingleR": {
+    "B cell": {
+     "B cell": 0.9529,
+     "CD14+ monocyte": 0.0228,
+     "CD16+ monocyte": 0.0102,
+     "CD4+ T cell": 0.0,
+     "CD8+ T cell": 0.0006,
+     "Dendritic cell": 0.002,
+     "Natural killer cell": 0.0104,
+     "Other": 0.0004,
+     "Other T cell": 0.0008
+    },
+    "CD14+ monocyte": {
+     "B cell": 0.0016,
+     "CD14+ monocyte": 0.9198,
+     "CD16+ monocyte": 0.073,
+     "CD4+ T cell": 0.0011,
+     "CD8+ T cell": 0.0002,
+     "Dendritic cell": 0.0019,
+     "Natural killer cell": 0.0021,
+     "Other": 0.0004,
+     "Other T cell": 0.0
+    },
+    "CD16+ monocyte": {
+     "B cell": 0.0,
+     "CD14+ monocyte": 0.1381,
+     "CD16+ monocyte": 0.8408,
+     "CD4+ T cell": 0.0,
+     "CD8+ T cell": 0.0,
+     "Dendritic cell": 0.0011,
+     "Natural killer cell": 0.015,
+     "Other": 0.0049,
+     "Other T cell": 0.0
+    },
+    "CD4+ T cell": {
+     "B cell": 0.0019,
+     "CD14+ monocyte": 0.0088,
+     "CD16+ monocyte": 0.0068,
+     "CD4+ T cell": 0.8982,
+     "CD8+ T cell": 0.0501,
+     "Dendritic cell": 0.0003,
+     "Natural killer cell": 0.0043,
+     "Other": 0.0004,
+     "Other T cell": 0.0293
+    },
+    "CD8+ T cell": {
+     "B cell": 0.0011,
+     "CD14+ monocyte": 0.0069,
+     "CD16+ monocyte": 0.0055,
+     "CD4+ T cell": 0.0452,
+     "CD8+ T cell": 0.8092,
+     "Dendritic cell": 0.0002,
+     "Natural killer cell": 0.0084,
+     "Other": 0.0001,
+     "Other T cell": 0.1234
+    },
+    "Natural killer cell": {
+     "B cell": 0.0049,
+     "CD14+ monocyte": 0.1787,
+     "CD16+ monocyte": 0.02,
+     "CD4+ T cell": 0.0036,
+     "CD8+ T cell": 0.0169,
+     "Dendritic cell": 0.0161,
+     "Natural killer cell": 0.7143,
+     "Other": 0.0031,
+     "Other T cell": 0.0425
+    }
+   },
+   "all-gene model": {
+    "B cell": {
+     "B cell": 0.9256,
+     "CD14+ monocyte": 0.0214,
+     "CD16+ monocyte": 0.0087,
+     "CD4+ T cell": 0.0011,
+     "CD8+ T cell": 0.0008,
+     "Dendritic cell": 0.0395,
+     "Natural killer cell": 0.003
+    },
+    "CD14+ monocyte": {
+     "B cell": 0.0016,
+     "CD14+ monocyte": 0.9406,
+     "CD16+ monocyte": 0.0448,
+     "CD4+ T cell": 0.0009,
+     "CD8+ T cell": 0.001,
+     "Dendritic cell": 0.0092,
+     "Natural killer cell": 0.0019
+    },
+    "CD16+ monocyte": {
+     "B cell": 0.0,
+     "CD14+ monocyte": 0.1753,
+     "CD16+ monocyte": 0.804,
+     "CD4+ T cell": 0.0,
+     "CD8+ T cell": 0.0,
+     "Dendritic cell": 0.0059,
+     "Natural killer cell": 0.0147
+    },
+    "CD4+ T cell": {
+     "B cell": 0.001,
+     "CD14+ monocyte": 0.009,
+     "CD16+ monocyte": 0.0038,
+     "CD4+ T cell": 0.9385,
+     "CD8+ T cell": 0.0408,
+     "Dendritic cell": 0.0016,
+     "Natural killer cell": 0.0053
+    },
+    "CD8+ T cell": {
+     "B cell": 0.0,
+     "CD14+ monocyte": 0.0082,
+     "CD16+ monocyte": 0.0018,
+     "CD4+ T cell": 0.0217,
+     "CD8+ T cell": 0.96,
+     "Dendritic cell": 0.0011,
+     "Natural killer cell": 0.0071
+    },
+    "Natural killer cell": {
+     "B cell": 0.0047,
+     "CD14+ monocyte": 0.1875,
+     "CD16+ monocyte": 0.0092,
+     "CD4+ T cell": 0.0046,
+     "CD8+ T cell": 0.0325,
+     "Dendritic cell": 0.0213,
+     "Natural killer cell": 0.7402
+    }
+   },
+   "stable-gene model": {
+    "B cell": {
+     "B cell": 0.9175,
+     "CD14+ monocyte": 0.0222,
+     "CD16+ monocyte": 0.0092,
+     "CD4+ T cell": 0.0008,
+     "CD8+ T cell": 0.0009,
+     "Dendritic cell": 0.0474,
+     "Natural killer cell": 0.002
+    },
+    "CD14+ monocyte": {
+     "B cell": 0.0006,
+     "CD14+ monocyte": 0.9352,
+     "CD16+ monocyte": 0.0535,
+     "CD4+ T cell": 0.0009,
+     "CD8+ T cell": 0.001,
+     "Dendritic cell": 0.0069,
+     "Natural killer cell": 0.0019
+    },
+    "CD16+ monocyte": {
+     "B cell": 0.0,
+     "CD14+ monocyte": 0.1515,
+     "CD16+ monocyte": 0.826,
+     "CD4+ T cell": 0.0,
+     "CD8+ T cell": 0.0,
+     "Dendritic cell": 0.0042,
+     "Natural killer cell": 0.0182
+    },
+    "CD4+ T cell": {
+     "B cell": 0.0005,
+     "CD14+ monocyte": 0.0089,
+     "CD16+ monocyte": 0.0045,
+     "CD4+ T cell": 0.9488,
+     "CD8+ T cell": 0.0314,
+     "Dendritic cell": 0.0022,
+     "Natural killer cell": 0.0037
+    },
+    "CD8+ T cell": {
+     "B cell": 0.0001,
+     "CD14+ monocyte": 0.0091,
+     "CD16+ monocyte": 0.002,
+     "CD4+ T cell": 0.0191,
+     "CD8+ T cell": 0.9622,
+     "Dendritic cell": 0.0012,
+     "Natural killer cell": 0.0063
+    },
+    "Natural killer cell": {
+     "B cell": 0.0046,
+     "CD14+ monocyte": 0.1877,
+     "CD16+ monocyte": 0.0089,
+     "CD4+ T cell": 0.0036,
+     "CD8+ T cell": 0.0277,
+     "Dendritic cell": 0.0241,
+     "Natural killer cell": 0.7434
+    }
+   }
+  },
+  "Trisomy 8, healthy": {
+   "v0.5.2": {
+    "B cell": {
+     "B cell": 0.5625,
+     "CD14+ monocyte": 0.0766,
+     "CD16+ monocyte": 0.0405,
+     "CD4+ T cell": 0.147,
+     "CD8+ T cell": 0.0742,
+     "Dendritic cell": 0.0418,
+     "Natural killer cell": 0.0574,
+     "Other": 0.0
+    },
+    "CD14+ monocyte": {
+     "B cell": 0.0,
+     "CD14+ monocyte": 0.9628,
+     "CD16+ monocyte": 0.0225,
+     "CD4+ T cell": 0.0147,
+     "CD8+ T cell": 0.0,
+     "Dendritic cell": 0.0,
+     "Natural killer cell": 0.0,
+     "Other": 0.0
+    },
+    "CD4+ T cell": {
+     "B cell": 0.003,
+     "CD14+ monocyte": 0.0,
+     "CD16+ monocyte": 0.0,
+     "CD4+ T cell": 0.9453,
+     "CD8+ T cell": 0.0409,
+     "Dendritic cell": 0.0068,
+     "Natural killer cell": 0.004,
+     "Other": 0.0
+    },
+    "CD8+ T cell": {
+     "B cell": 0.0083,
+     "CD14+ monocyte": 0.0,
+     "CD16+ monocyte": 0.0,
+     "CD4+ T cell": 0.7222,
+     "CD8+ T cell": 0.2613,
+     "Dendritic cell": 0.0038,
+     "Natural killer cell": 0.0044,
+     "Other": 0.0
+    },
+    "Dendritic cell": {
+     "B cell": 0.0555,
+     "CD14+ monocyte": 0.3216,
+     "CD16+ monocyte": 0.0606,
+     "CD4+ T cell": 0.2609,
+     "CD8+ T cell": 0.1076,
+     "Dendritic cell": 0.1475,
+     "Natural killer cell": 0.0142,
+     "Other": 0.0322
+    },
+    "Natural killer cell": {
+     "B cell": 0.0606,
+     "CD14+ monocyte": 0.2037,
+     "CD16+ monocyte": 0.0518,
+     "CD4+ T cell": 0.1339,
+     "CD8+ T cell": 0.2238,
+     "Dendritic cell": 0.0081,
+     "Natural killer cell": 0.3181,
+     "Other": 0.0
+    }
+   },
+   "CellTypist": {
+    "B cell": {
+     "B cell": 0.5603,
+     "CD14+ monocyte": 0.0939,
+     "CD16+ monocyte": 0.0347,
+     "CD4+ T cell": 0.0915,
+     "CD8+ T cell": 0.1122,
+     "Dendritic cell": 0.0359,
+     "Natural killer cell": 0.063,
+     "Other": 0.0056,
+     "Other T cell": 0.0028
+    },
+    "CD14+ monocyte": {
+     "B cell": 0.0,
+     "CD14+ monocyte": 0.9481,
+     "CD16+ monocyte": 0.0147,
+     "CD4+ T cell": 0.0,
+     "CD8+ T cell": 0.0147,
+     "Dendritic cell": 0.0078,
+     "Natural killer cell": 0.0,
+     "Other": 0.0147,
+     "Other T cell": 0.0
+    },
+    "CD4+ T cell": {
+     "B cell": 0.007,
+     "CD14+ monocyte": 0.0,
+     "CD16+ monocyte": 0.0,
+     "CD4+ T cell": 0.9482,
+     "CD8+ T cell": 0.0271,
+     "Dendritic cell": 0.0068,
+     "Natural killer cell": 0.0109,
+     "Other": 0.0,
+     "Other T cell": 0.0
+    },
+    "CD8+ T cell": {
+     "B cell": 0.0,
+     "CD14+ monocyte": 0.0,
+     "CD16+ monocyte": 0.0,
+     "CD4+ T cell": 0.0839,
+     "CD8+ T cell": 0.8906,
+     "Dendritic cell": 0.0038,
+     "Natural killer cell": 0.0133,
+     "Other": 0.0,
+     "Other T cell": 0.0083
+    },
+    "Dendritic cell": {
+     "B cell": 0.0552,
+     "CD14+ monocyte": 0.3216,
+     "CD16+ monocyte": 0.0731,
+     "CD4+ T cell": 0.1684,
+     "CD8+ T cell": 0.1862,
+     "Dendritic cell": 0.1424,
+     "Natural killer cell": 0.0281,
+     "Other": 0.0251,
+     "Other T cell": 0.0
+    },
+    "Natural killer cell": {
+     "B cell": 0.0606,
+     "CD14+ monocyte": 0.1954,
+     "CD16+ monocyte": 0.0559,
+     "CD4+ T cell": 0.069,
+     "CD8+ T cell": 0.2556,
+     "Dendritic cell": 0.0081,
+     "Natural killer cell": 0.3394,
+     "Other": 0.0043,
+     "Other T cell": 0.0118
+    }
+   },
+   "CellTypist, voting": {
+    "B cell": {
+     "B cell": 0.5603,
+     "CD14+ monocyte": 0.0939,
+     "CD16+ monocyte": 0.0318,
+     "CD4+ T cell": 0.085,
+     "CD8+ T cell": 0.1243,
+     "Dendritic cell": 0.0417,
+     "Natural killer cell": 0.063,
+     "Other": 0.0
+    },
+    "CD14+ monocyte": {
+     "B cell": 0.0,
+     "CD14+ monocyte": 0.9853,
+     "CD16+ monocyte": 0.0,
+     "CD4+ T cell": 0.0147,
+     "CD8+ T cell": 0.0,
+     "Dendritic cell": 0.0,
+     "Natural killer cell": 0.0,
+     "Other": 0.0
+    },
+    "CD4+ T cell": {
+     "B cell": 0.003,
+     "CD14+ monocyte": 0.003,
+     "CD16+ monocyte": 0.0,
+     "CD4+ T cell": 0.9413,
+     "CD8+ T cell": 0.0359,
+     "Dendritic cell": 0.0068,
+     "Natural killer cell": 0.0071,
+     "Other": 0.003
+    },
+    "CD8+ T cell": {
+     "B cell": 0.0083,
+     "CD14+ monocyte": 0.0128,
+     "CD16+ monocyte": 0.0,
+     "CD4+ T cell": 0.2157,
+     "CD8+ T cell": 0.7474,
+     "Dendritic cell": 0.0038,
+     "Natural killer cell": 0.012,
+     "Other": 0.0
+    },
+    "Dendritic cell": {
+     "B cell": 0.0426,
+     "CD14+ monocyte": 0.33,
+     "CD16+ monocyte": 0.0592,
+     "CD4+ T cell": 0.2237,
+     "CD8+ T cell": 0.1513,
+     "Dendritic cell": 0.1675,
+     "Natural killer cell": 0.0142,
+     "Other": 0.0115
+    },
+    "Natural killer cell": {
+     "B cell": 0.0606,
+     "CD14+ monocyte": 0.208,
+     "CD16+ monocyte": 0.0518,
+     "CD4+ T cell": 0.0925,
+     "CD8+ T cell": 0.2407,
+     "Dendritic cell": 0.0081,
+     "Natural killer cell": 0.3384,
+     "Other": 0.0
+    }
+   },
+   "SingleR": {
+    "B cell": {
+     "B cell": 0.5662,
+     "CD14+ monocyte": 0.0759,
+     "CD16+ monocyte": 0.0468,
+     "CD4+ T cell": 0.0698,
+     "CD8+ T cell": 0.1085,
+     "Dendritic cell": 0.0417,
+     "Natural killer cell": 0.0563,
+     "Other": 0.0,
+     "Other T cell": 0.0348
+    },
+    "CD14+ monocyte": {
+     "B cell": 0.0,
+     "CD14+ monocyte": 0.9706,
+     "CD16+ monocyte": 0.0147,
+     "CD4+ T cell": 0.0,
+     "CD8+ T cell": 0.0147,
+     "Dendritic cell": 0.0,
+     "Natural killer cell": 0.0,
+     "Other": 0.0,
+     "Other T cell": 0.0
+    },
+    "CD4+ T cell": {
+     "B cell": 0.001,
+     "CD14+ monocyte": 0.0,
+     "CD16+ monocyte": 0.0019,
+     "CD4+ T cell": 0.8391,
+     "CD8+ T cell": 0.1162,
+     "Dendritic cell": 0.0078,
+     "Natural killer cell": 0.0,
+     "Other": 0.0,
+     "Other T cell": 0.0339
+    },
+    "CD8+ T cell": {
+     "B cell": 0.0083,
+     "CD14+ monocyte": 0.0,
+     "CD16+ monocyte": 0.0044,
+     "CD4+ T cell": 0.0332,
+     "CD8+ T cell": 0.893,
+     "Dendritic cell": 0.0038,
+     "Natural killer cell": 0.0044,
+     "Other": 0.0,
+     "Other T cell": 0.0527
+    },
+    "Dendritic cell": {
+     "B cell": 0.0426,
+     "CD14+ monocyte": 0.2896,
+     "CD16+ monocyte": 0.0859,
+     "CD4+ T cell": 0.1414,
+     "CD8+ T cell": 0.2014,
+     "Dendritic cell": 0.1743,
+     "Natural killer cell": 0.021,
+     "Other": 0.0251,
+     "Other T cell": 0.0186
+    },
+    "Natural killer cell": {
+     "B cell": 0.0606,
+     "CD14+ monocyte": 0.1837,
+     "CD16+ monocyte": 0.0761,
+     "CD4+ T cell": 0.0365,
+     "CD8+ T cell": 0.2333,
+     "Dendritic cell": 0.0118,
+     "Natural killer cell": 0.3344,
+     "Other": 0.0,
+     "Other T cell": 0.0636
+    }
+   },
+   "all-gene model": {
+    "B cell": {
+     "B cell": 0.5479,
+     "CD14+ monocyte": 0.0765,
+     "CD16+ monocyte": 0.0347,
+     "CD4+ T cell": 0.0886,
+     "CD8+ T cell": 0.1211,
+     "Dendritic cell": 0.0714,
+     "Natural killer cell": 0.0598
+    },
+    "CD14+ monocyte": {
+     "B cell": 0.0,
+     "CD14+ monocyte": 0.9256,
+     "CD16+ monocyte": 0.0225,
+     "CD4+ T cell": 0.0,
+     "CD8+ T cell": 0.0147,
+     "Dendritic cell": 0.0372,
+     "Natural killer cell": 0.0
+    },
+    "CD4+ T cell": {
+     "B cell": 0.001,
+     "CD14+ monocyte": 0.0,
+     "CD16+ monocyte": 0.0,
+     "CD4+ T cell": 0.9561,
+     "CD8+ T cell": 0.0269,
+     "Dendritic cell": 0.0068,
+     "Natural killer cell": 0.0092
+    },
+    "CD8+ T cell": {
+     "B cell": 0.0083,
+     "CD14+ monocyte": 0.0,
+     "CD16+ monocyte": 0.0,
+     "CD4+ T cell": 0.0579,
+     "CD8+ T cell": 0.9255,
+     "Dendritic cell": 0.0038,
+     "Natural killer cell": 0.0044
+    },
+    "Dendritic cell": {
+     "B cell": 0.0426,
+     "CD14+ monocyte": 0.2965,
+     "CD16+ monocyte": 0.0731,
+     "CD4+ T cell": 0.1755,
+     "CD8+ T cell": 0.1859,
+     "Dendritic cell": 0.1997,
+     "Natural killer cell": 0.0267
+    },
+    "Natural killer cell": {
+     "B cell": 0.0568,
+     "CD14+ monocyte": 0.1964,
+     "CD16+ monocyte": 0.0518,
+     "CD4+ T cell": 0.0772,
+     "CD8+ T cell": 0.256,
+     "Dendritic cell": 0.0273,
+     "Natural killer cell": 0.3346
+    }
+   },
+   "stable-gene model": {
+    "B cell": {
+     "B cell": 0.5444,
+     "CD14+ monocyte": 0.0794,
+     "CD16+ monocyte": 0.0347,
+     "CD4+ T cell": 0.085,
+     "CD8+ T cell": 0.1311,
+     "Dendritic cell": 0.069,
+     "Natural killer cell": 0.0564
+    },
+    "CD14+ monocyte": {
+     "B cell": 0.0,
+     "CD14+ monocyte": 0.9697,
+     "CD16+ monocyte": 0.0,
+     "CD4+ T cell": 0.0,
+     "CD8+ T cell": 0.0147,
+     "Dendritic cell": 0.0156,
+     "Natural killer cell": 0.0
+    },
+    "CD4+ T cell": {
+     "B cell": 0.001,
+     "CD14+ monocyte": 0.0,
+     "CD16+ monocyte": 0.0,
+     "CD4+ T cell": 0.948,
+     "CD8+ T cell": 0.036,
+     "Dendritic cell": 0.0078,
+     "Natural killer cell": 0.0071
+    },
+    "CD8+ T cell": {
+     "B cell": 0.0,
+     "CD14+ monocyte": 0.0,
+     "CD16+ monocyte": 0.0,
+     "CD4+ T cell": 0.0579,
+     "CD8+ T cell": 0.9338,
+     "Dendritic cell": 0.0038,
+     "Natural killer cell": 0.0044
+    },
+    "Dendritic cell": {
+     "B cell": 0.0426,
+     "CD14+ monocyte": 0.2986,
+     "CD16+ monocyte": 0.0731,
+     "CD4+ T cell": 0.1813,
+     "CD8+ T cell": 0.1801,
+     "Dendritic cell": 0.1976,
+     "Natural killer cell": 0.0267
+    },
+    "Natural killer cell": {
+     "B cell": 0.0606,
+     "CD14+ monocyte": 0.2118,
+     "CD16+ monocyte": 0.048,
+     "CD4+ T cell": 0.0686,
+     "CD8+ T cell": 0.2484,
+     "Dendritic cell": 0.0121,
+     "Natural killer cell": 0.3505
+    }
+   }
+  },
+  "Trisomy 8, patients": {
+   "v0.5.2": {
+    "B cell": {
+     "B cell": 0.6551,
+     "CD14+ monocyte": 0.1656,
+     "CD16+ monocyte": 0.023,
+     "CD4+ T cell": 0.0944,
+     "CD8+ T cell": 0.0188,
+     "Dendritic cell": 0.0218,
+     "Natural killer cell": 0.0213
+    },
+    "CD14+ monocyte": {
+     "B cell": 0.0,
+     "CD14+ monocyte": 0.9144,
+     "CD16+ monocyte": 0.0311,
+     "CD4+ T cell": 0.027,
+     "CD8+ T cell": 0.0037,
+     "Dendritic cell": 0.0197,
+     "Natural killer cell": 0.004
+    },
+    "CD16+ monocyte": {
+     "B cell": 0.0,
+     "CD14+ monocyte": 0.5435,
+     "CD16+ monocyte": 0.3261,
+     "CD4+ T cell": 0.0435,
+     "CD8+ T cell": 0.0217,
+     "Dendritic cell": 0.0652,
+     "Natural killer cell": 0.0
+    },
+    "CD4+ T cell": {
+     "B cell": 0.0057,
+     "CD14+ monocyte": 0.012,
+     "CD16+ monocyte": 0.0035,
+     "CD4+ T cell": 0.9376,
+     "CD8+ T cell": 0.0367,
+     "Dendritic cell": 0.0024,
+     "Natural killer cell": 0.0022
+    },
+    "CD8+ T cell": {
+     "B cell": 0.0084,
+     "CD14+ monocyte": 0.0,
+     "CD16+ monocyte": 0.0,
+     "CD4+ T cell": 0.4817,
+     "CD8+ T cell": 0.5018,
+     "Dendritic cell": 0.0,
+     "Natural killer cell": 0.0082
+    },
+    "Dendritic cell": {
+     "B cell": 0.1369,
+     "CD14+ monocyte": 0.4899,
+     "CD16+ monocyte": 0.0637,
+     "CD4+ T cell": 0.1282,
+     "CD8+ T cell": 0.0613,
+     "Dendritic cell": 0.1093,
+     "Natural killer cell": 0.0106
+    },
+    "Natural killer cell": {
+     "B cell": 0.1189,
+     "CD14+ monocyte": 0.3283,
+     "CD16+ monocyte": 0.0372,
+     "CD4+ T cell": 0.1091,
+     "CD8+ T cell": 0.168,
+     "Dendritic cell": 0.0341,
+     "Natural killer cell": 0.2045
+    }
+   },
+   "CellTypist": {
+    "B cell": {
+     "B cell": 0.642,
+     "CD14+ monocyte": 0.1683,
+     "CD16+ monocyte": 0.0308,
+     "CD4+ T cell": 0.0631,
+     "CD8+ T cell": 0.0409,
+     "Dendritic cell": 0.0229,
+     "Natural killer cell": 0.0255,
+     "Other": 0.0064,
+     "Other T cell": 0.0
+    },
+    "CD14+ monocyte": {
+     "B cell": 0.0,
+     "CD14+ monocyte": 0.9387,
+     "CD16+ monocyte": 0.0257,
+     "CD4+ T cell": 0.0127,
+     "CD8+ T cell": 0.0101,
+     "Dendritic cell": 0.004,
+     "Natural killer cell": 0.004,
+     "Other": 0.0049,
+     "Other T cell": 0.0
+    },
+    "CD16+ monocyte": {
+     "B cell": 0.0,
+     "CD14+ monocyte": 0.587,
+     "CD16+ monocyte": 0.3043,
+     "CD4+ T cell": 0.0217,
+     "CD8+ T cell": 0.0435,
+     "Dendritic cell": 0.0435,
+     "Natural killer cell": 0.0,
+     "Other": 0.0,
+     "Other T cell": 0.0
+    },
+    "CD4+ T cell": {
+     "B cell": 0.0043,
+     "CD14+ monocyte": 0.0129,
+     "CD16+ monocyte": 0.0045,
+     "CD4+ T cell": 0.9441,
+     "CD8+ T cell": 0.0264,
+     "Dendritic cell": 0.0029,
+     "Natural killer cell": 0.0048,
+     "Other": 0.0,
+     "Other T cell": 0.0
+    },
+    "CD8+ T cell": {
+     "B cell": 0.0107,
+     "CD14+ monocyte": 0.0,
+     "CD16+ monocyte": 0.0,
+     "CD4+ T cell": 0.0586,
+     "CD8+ T cell": 0.8504,
+     "Dendritic cell": 0.0,
+     "Natural killer cell": 0.0755,
+     "Other": 0.0013,
+     "Other T cell": 0.0036
+    },
+    "Dendritic cell": {
+     "B cell": 0.1242,
+     "CD14+ monocyte": 0.4899,
+     "CD16+ monocyte": 0.0704,
+     "CD4+ T cell": 0.0856,
+     "CD8+ T cell": 0.095,
+     "Dendritic cell": 0.1145,
+     "Natural killer cell": 0.0161,
+     "Other": 0.0022,
+     "Other T cell": 0.0022
+    },
+    "Natural killer cell": {
+     "B cell": 0.121,
+     "CD14+ monocyte": 0.3189,
+     "CD16+ monocyte": 0.0556,
+     "CD4+ T cell": 0.0675,
+     "CD8+ T cell": 0.1621,
+     "Dendritic cell": 0.0267,
+     "Natural killer cell": 0.2467,
+     "Other": 0.0,
+     "Other T cell": 0.0015
+    }
+   },
+   "CellTypist, voting": {
+    "B cell": {
+     "B cell": 0.6425,
+     "CD14+ monocyte": 0.1825,
+     "CD16+ monocyte": 0.0217,
+     "CD4+ T cell": 0.062,
+     "CD8+ T cell": 0.0428,
+     "Dendritic cell": 0.0243,
+     "Natural killer cell": 0.0227,
+     "Other": 0.0015
+    },
+    "CD14+ monocyte": {
+     "B cell": 0.0,
+     "CD14+ monocyte": 0.9568,
+     "CD16+ monocyte": 0.0149,
+     "CD4+ T cell": 0.0102,
+     "CD8+ T cell": 0.0101,
+     "Dendritic cell": 0.004,
+     "Natural killer cell": 0.004,
+     "Other": 0.0
+    },
+    "CD16+ monocyte": {
+     "B cell": 0.0,
+     "CD14+ monocyte": 0.587,
+     "CD16+ monocyte": 0.3043,
+     "CD4+ T cell": 0.0217,
+     "CD8+ T cell": 0.0435,
+     "Dendritic cell": 0.0435,
+     "Natural killer cell": 0.0,
+     "Other": 0.0
+    },
+    "CD4+ T cell": {
+     "B cell": 0.0046,
+     "CD14+ monocyte": 0.0146,
+     "CD16+ monocyte": 0.0035,
+     "CD4+ T cell": 0.9354,
+     "CD8+ T cell": 0.0334,
+     "Dendritic cell": 0.0029,
+     "Natural killer cell": 0.0049,
+     "Other": 0.0007
+    },
+    "CD8+ T cell": {
+     "B cell": 0.0071,
+     "CD14+ monocyte": 0.0023,
+     "CD16+ monocyte": 0.0,
+     "CD4+ T cell": 0.0821,
+     "CD8+ T cell": 0.8752,
+     "Dendritic cell": 0.0,
+     "Natural killer cell": 0.0332,
+     "Other": 0.0
+    },
+    "Dendritic cell": {
+     "B cell": 0.1242,
+     "CD14+ monocyte": 0.5146,
+     "CD16+ monocyte": 0.0466,
+     "CD4+ T cell": 0.0856,
+     "CD8+ T cell": 0.0974,
+     "Dendritic cell": 0.1211,
+     "Natural killer cell": 0.0106,
+     "Other": 0.0
+    },
+    "Natural killer cell": {
+     "B cell": 0.1134,
+     "CD14+ monocyte": 0.3322,
+     "CD16+ monocyte": 0.0338,
+     "CD4+ T cell": 0.0838,
+     "CD8+ T cell": 0.1646,
+     "Dendritic cell": 0.0278,
+     "Natural killer cell": 0.2445,
+     "Other": 0.0
+    }
+   },
+   "SingleR": {
+    "B cell": {
+     "B cell": 0.6468,
+     "CD14+ monocyte": 0.1539,
+     "CD16+ monocyte": 0.036,
+     "CD4+ T cell": 0.0607,
+     "CD8+ T cell": 0.0393,
+     "Dendritic cell": 0.0329,
+     "Natural killer cell": 0.0213,
+     "Other": 0.0015,
+     "Other T cell": 0.0076
+    },
+    "CD14+ monocyte": {
+     "B cell": 0.004,
+     "CD14+ monocyte": 0.8746,
+     "CD16+ monocyte": 0.0916,
+     "CD4+ T cell": 0.0088,
+     "CD8+ T cell": 0.0062,
+     "Dendritic cell": 0.0069,
+     "Natural killer cell": 0.004,
+     "Other": 0.0,
+     "Other T cell": 0.004
+    },
+    "CD16+ monocyte": {
+     "B cell": 0.0,
+     "CD14+ monocyte": 0.5217,
+     "CD16+ monocyte": 0.3478,
+     "CD4+ T cell": 0.0,
+     "CD8+ T cell": 0.0652,
+     "Dendritic cell": 0.0652,
+     "Natural killer cell": 0.0,
+     "Other": 0.0,
+     "Other T cell": 0.0
+    },
+    "CD4+ T cell": {
+     "B cell": 0.0053,
+     "CD14+ monocyte": 0.0074,
+     "CD16+ monocyte": 0.0114,
+     "CD4+ T cell": 0.8331,
+     "CD8+ T cell": 0.1193,
+     "Dendritic cell": 0.005,
+     "Natural killer cell": 0.0007,
+     "Other": 0.0,
+     "Other T cell": 0.0179
+    },
+    "CD8+ T cell": {
+     "B cell": 0.0071,
+     "CD14+ monocyte": 0.0,
+     "CD16+ monocyte": 0.0046,
+     "CD4+ T cell": 0.0147,
+     "CD8+ T cell": 0.9072,
+     "Dendritic cell": 0.0,
+     "Natural killer cell": 0.0094,
+     "Other": 0.0,
+     "Other T cell": 0.057
+    },
+    "Dendritic cell": {
+     "B cell": 0.1242,
+     "CD14+ monocyte": 0.4289,
+     "CD16+ monocyte": 0.1138,
+     "CD4+ T cell": 0.0814,
+     "CD8+ T cell": 0.0798,
+     "Dendritic cell": 0.1438,
+     "Natural killer cell": 0.0074,
+     "Other": 0.0,
+     "Other T cell": 0.0207
+    },
+    "Natural killer cell": {
+     "B cell": 0.1123,
+     "CD14+ monocyte": 0.2736,
+     "CD16+ monocyte": 0.0751,
+     "CD4+ T cell": 0.0543,
+     "CD8+ T cell": 0.1546,
+     "Dendritic cell": 0.0501,
+     "Natural killer cell": 0.2377,
+     "Other": 0.0,
+     "Other T cell": 0.0424
+    }
+   },
+   "all-gene model": {
+    "B cell": {
+     "B cell": 0.6336,
+     "CD14+ monocyte": 0.1611,
+     "CD16+ monocyte": 0.0217,
+     "CD4+ T cell": 0.0701,
+     "CD8+ T cell": 0.0389,
+     "Dendritic cell": 0.0519,
+     "Natural killer cell": 0.0227
+    },
+    "CD14+ monocyte": {
+     "B cell": 0.004,
+     "CD14+ monocyte": 0.9187,
+     "CD16+ monocyte": 0.0137,
+     "CD4+ T cell": 0.0206,
+     "CD8+ T cell": 0.0062,
+     "Dendritic cell": 0.033,
+     "Natural killer cell": 0.004
+    },
+    "CD16+ monocyte": {
+     "B cell": 0.0,
+     "CD14+ monocyte": 0.5652,
+     "CD16+ monocyte": 0.3043,
+     "CD4+ T cell": 0.0217,
+     "CD8+ T cell": 0.0435,
+     "Dendritic cell": 0.0652,
+     "Natural killer cell": 0.0
+    },
+    "CD4+ T cell": {
+     "B cell": 0.0032,
+     "CD14+ monocyte": 0.0092,
+     "CD16+ monocyte": 0.0035,
+     "CD4+ T cell": 0.9563,
+     "CD8+ T cell": 0.0183,
+     "Dendritic cell": 0.005,
+     "Natural killer cell": 0.0047
+    },
+    "CD8+ T cell": {
+     "B cell": 0.0036,
+     "CD14+ monocyte": 0.0,
+     "CD16+ monocyte": 0.0,
+     "CD4+ T cell": 0.0341,
+     "CD8+ T cell": 0.9379,
+     "Dendritic cell": 0.0023,
+     "Natural killer cell": 0.0222
+    },
+    "Dendritic cell": {
+     "B cell": 0.121,
+     "CD14+ monocyte": 0.4821,
+     "CD16+ monocyte": 0.0595,
+     "CD4+ T cell": 0.0909,
+     "CD8+ T cell": 0.0887,
+     "Dendritic cell": 0.1417,
+     "Natural killer cell": 0.0161
+    },
+    "Natural killer cell": {
+     "B cell": 0.1156,
+     "CD14+ monocyte": 0.302,
+     "CD16+ monocyte": 0.0377,
+     "CD4+ T cell": 0.0735,
+     "CD8+ T cell": 0.1549,
+     "Dendritic cell": 0.0586,
+     "Natural killer cell": 0.2576
+    }
+   },
+   "stable-gene model": {
+    "B cell": {
+     "B cell": 0.6337,
+     "CD14+ monocyte": 0.1675,
+     "CD16+ monocyte": 0.0217,
+     "CD4+ T cell": 0.0667,
+     "CD8+ T cell": 0.0409,
+     "Dendritic cell": 0.0482,
+     "Natural killer cell": 0.0212
+    },
+    "CD14+ monocyte": {
+     "B cell": 0.004,
+     "CD14+ monocyte": 0.9242,
+     "CD16+ monocyte": 0.02,
+     "CD4+ T cell": 0.0142,
+     "CD8+ T cell": 0.0062,
+     "Dendritic cell": 0.0276,
+     "Natural killer cell": 0.004
+    },
+    "CD16+ monocyte": {
+     "B cell": 0.0,
+     "CD14+ monocyte": 0.5652,
+     "CD16+ monocyte": 0.3043,
+     "CD4+ T cell": 0.0217,
+     "CD8+ T cell": 0.0435,
+     "Dendritic cell": 0.0652,
+     "Natural killer cell": 0.0
+    },
+    "CD4+ T cell": {
+     "B cell": 0.0025,
+     "CD14+ monocyte": 0.0086,
+     "CD16+ monocyte": 0.0035,
+     "CD4+ T cell": 0.954,
+     "CD8+ T cell": 0.0218,
+     "Dendritic cell": 0.0056,
+     "Natural killer cell": 0.0041
+    },
+    "CD8+ T cell": {
+     "B cell": 0.0036,
+     "CD14+ monocyte": 0.0,
+     "CD16+ monocyte": 0.0,
+     "CD4+ T cell": 0.0263,
+     "CD8+ T cell": 0.9354,
+     "Dendritic cell": 0.0059,
+     "Natural killer cell": 0.0289
+    },
+    "Dendritic cell": {
+     "B cell": 0.121,
+     "CD14+ monocyte": 0.4865,
+     "CD16+ monocyte": 0.0596,
+     "CD4+ T cell": 0.0909,
+     "CD8+ T cell": 0.0921,
+     "Dendritic cell": 0.1372,
+     "Natural killer cell": 0.0127
+    },
+    "Natural killer cell": {
+     "B cell": 0.1161,
+     "CD14+ monocyte": 0.3105,
+     "CD16+ monocyte": 0.0363,
+     "CD4+ T cell": 0.0756,
+     "CD8+ T cell": 0.1566,
+     "Dendritic cell": 0.0509,
+     "Natural killer cell": 0.2539
+    }
+   }
+  }
+ },
+ "7 types": {
+  "stable-gene model minus": {
+   "v0.5.2": {
+    "difference": 0.07982449147386328,
+    "ci": [
+     0.07215695658172516,
+     0.08780394876009569
+    ],
+    "by cohort": {
+     "Sepsis": 0.06344183920828331,
+     "Infections": 0.09620714373944324
+    }
+   },
+   "CellTypist": {
+    "difference": 0.04108612933968562,
+    "ci": [
+     0.03485493085136516,
+     0.04748904334592545
+    ],
+    "by cohort": {
+     "Sepsis": 0.03668621655986938,
+     "Infections": 0.04548604211950186
+    }
+   },
+   "CellTypist, voting": {
+    "difference": 0.051029752829288,
+    "ci": [
+     0.04372499918732826,
+     0.05897029737631664
+    ],
+    "by cohort": {
+     "Sepsis": 0.045790146542445245,
+     "Infections": 0.056269359116130756
+    }
+   },
+   "SingleR": {
+    "difference": 0.07278728499258383,
+    "ci": [
+     0.06484467217579191,
+     0.08126808410669359
+    ],
+    "by cohort": {
+     "Sepsis": 0.03824419483978472,
+     "Infections": 0.10733037514538292
+    }
+   },
+   "all-gene model": {
+    "difference": 0.0008990992203884475,
+    "ci": [
+     -0.0015574036163571014,
+     0.003459377330676238
+    ],
+    "by cohort": {
+     "Sepsis": 0.002450115966437523,
+     "Infections": -0.000651917525660628
+    }
+   }
+  },
+  "wins": {
+   "v0.5.2": true,
+   "CellTypist": true,
+   "CellTypist, voting": true,
+   "SingleR": true,
+   "all-gene model": false
+  },
+  "beats every existing classifier": true,
+  "stable genes help": false,
+  "all-gene model minus": {
+   "v0.5.2": {
+    "difference": 0.07892539225347484,
+    "ci": [
+     0.07100918282370963,
+     0.08690677923364784
+    ],
+    "by cohort": {
+     "Sepsis": 0.06099172324184579,
+     "Infections": 0.09685906126510387
+    }
+   },
+   "CellTypist": {
+    "difference": 0.040187030119297175,
+    "ci": [
+     0.03389098311107286,
+     0.04660859853195042
+    ],
+    "by cohort": {
+     "Sepsis": 0.034236100593431865,
+     "Infections": 0.046137959645162485
+    }
+   },
+   "CellTypist, voting": {
+    "difference": 0.05013065360889955,
+    "ci": [
+     0.042745370007907284,
+     0.05814884361501731
+    ],
+    "by cohort": {
+     "Sepsis": 0.043340030576007715,
+     "Infections": 0.05692127664179139
+    }
+   },
+   "SingleR": {
+    "difference": 0.07188818577219538,
+    "ci": [
+     0.06364382085739048,
+     0.08059866161560358
+    ],
+    "by cohort": {
+     "Sepsis": 0.03579407887334721,
+     "Infections": 0.10798229267104356
+    }
+   }
+  },
+  "effect of disease": {
+   "v0.5.2": {
+    "patients minus healthy": -0.05062601878611711,
+    "ci": [
+     -0.0845302755889602,
+     -0.015378468346276618
+    ],
+    "by cohort": {
+     "Sepsis": -0.059386110764388045,
+     "Infections": -0.04186592680784618
+    }
+   },
+   "CellTypist": {
+    "patients minus healthy": -0.04087227496879153,
+    "ci": [
+     -0.06855725294451448,
+     -0.013509682376567274
+    ],
+    "by cohort": {
+     "Sepsis": -0.02579714548275891,
+     "Infections": -0.05594740445482416
+    }
+   },
+   "CellTypist, voting": {
+    "patients minus healthy": -0.057015860001467744,
+    "ci": [
+     -0.08645935734907187,
+     -0.025514682666917733
+    ],
+    "by cohort": {
+     "Sepsis": -0.05934766508012035,
+     "Infections": -0.05468405492281514
+    }
+   },
+   "SingleR": {
+    "patients minus healthy": -0.040937535696754346,
+    "ci": [
+     -0.06943571039809476,
+     -0.01130585454355502
+    ],
+    "by cohort": {
+     "Sepsis": -0.020701747783581914,
+     "Infections": -0.06117332360992678
+    }
+   },
+   "all-gene model": {
+    "patients minus healthy": -0.041249553026545815,
+    "ci": [
+     -0.0681108795228909,
+     -0.012107740667872145
+    ],
+    "by cohort": {
+     "Sepsis": -0.05314106169359201,
+     "Infections": -0.029358044359499624
+    }
+   },
+   "stable-gene model": {
+    "patients minus healthy": -0.03871363910411402,
+    "ci": [
+     -0.06623519042866265,
+     -0.00903385022391049
+    ],
+    "by cohort": {
+     "Sepsis": -0.04685286645633968,
+     "Infections": -0.030574411751888353
+    }
+   }
+  }
+ },
+ "T cells as one": {
+  "stable-gene model minus": {
+   "v0.5.2": {
+    "difference": 0.027440572991278,
+    "ci": [
+     0.021043282990820932,
+     0.034269386333598016
+    ],
+    "by cohort": {
+     "Sepsis": 0.017756181675341792,
+     "Infections": 0.03712496430721421
+    }
+   },
+   "CellTypist": {
+    "difference": 0.019363962583511796,
+    "ci": [
+     0.012152323886043979,
+     0.027347091995353654
+    ],
+    "by cohort": {
+     "Sepsis": 0.014629749957598807,
+     "Infections": 0.024098175209424786
+    }
+   },
+   "CellTypist, voting": {
+    "difference": 0.02381244157360114,
+    "ci": [
+     0.015863687040205167,
+     0.03228635702503326
+    ],
+    "by cohort": {
+     "Sepsis": 0.015278028598224547,
+     "Infections": 0.03234685454897773
+    }
+   },
+   "SingleR": {
+    "difference": 0.03870953426874839,
+    "ci": [
+     0.0305068991158926,
+     0.04805956775045279
+    ],
+    "by cohort": {
+     "Sepsis": 0.014215939450799396,
+     "Infections": 0.06320312908669738
+    }
+   },
+   "all-gene model": {
+    "difference": -0.0008293926086181092,
+    "ci": [
+     -0.0031761653023421495,
+     0.001566489554684042
+    ],
+    "by cohort": {
+     "Sepsis": 0.0004262875497525196,
+     "Infections": -0.002085072766988738
+    }
+   }
+  },
+  "wins": {
+   "v0.5.2": true,
+   "CellTypist": true,
+   "CellTypist, voting": true,
+   "SingleR": true,
+   "all-gene model": false
+  },
+  "beats every existing classifier": true,
+  "stable genes help": false,
+  "all-gene model minus": {
+   "v0.5.2": {
+    "difference": 0.02826996559989612,
+    "ci": [
+     0.022118923260279966,
+     0.034952037839084016
+    ],
+    "by cohort": {
+     "Sepsis": 0.017329894125589274,
+     "Infections": 0.039210037074202966
+    }
+   },
+   "CellTypist": {
+    "difference": 0.020193355192129905,
+    "ci": [
+     0.013197269365473269,
+     0.02826062818950377
+    ],
+    "by cohort": {
+     "Sepsis": 0.014203462407846288,
+     "Infections": 0.026183247976413523
+    }
+   },
+   "CellTypist, voting": {
+    "difference": 0.024641834182219248,
+    "ci": [
+     0.01707234465202323,
+     0.03349278001062788
+    ],
+    "by cohort": {
+     "Sepsis": 0.014851741048472028,
+     "Infections": 0.03443192731596647
+    }
+   },
+   "SingleR": {
+    "difference": 0.0395389268773665,
+    "ci": [
+     0.030967630891315826,
+     0.04893630759823007
+    ],
+    "by cohort": {
+     "Sepsis": 0.013789651901046876,
+     "Infections": 0.06528820185368613
+    }
+   }
+  },
+  "effect of disease": {
+   "v0.5.2": {
+    "patients minus healthy": -0.04451328409305244,
+    "ci": [
+     -0.07541581878493618,
+     -0.009658007930733825
+    ],
+    "by cohort": {
+     "Sepsis": -0.046379694860453013,
+     "Infections": -0.04264687332565187
+    }
+   },
+   "CellTypist": {
+    "patients minus healthy": -0.027665703286067822,
+    "ci": [
+     -0.06193979458066664,
+     0.007733704498845107
+    ],
+    "by cohort": {
+     "Sepsis": -0.015730909898749923,
+     "Infections": -0.03960049667338572
+    }
+   },
+   "CellTypist, voting": {
+    "patients minus healthy": -0.047256465642041445,
+    "ci": [
+     -0.08225552197311051,
+     -0.008003600694298863
+    ],
+    "by cohort": {
+     "Sepsis": -0.051099482761503556,
+     "Infections": -0.043413448522579334
+    }
+   },
+   "SingleR": {
+    "patients minus healthy": -0.030834486494744295,
+    "ci": [
+     -0.06409112035848072,
+     0.004630904653480367
+    ],
+    "by cohort": {
+     "Sepsis": -0.017721551325132756,
+     "Infections": -0.043947421664355835
+    }
+   },
+   "all-gene model": {
+    "patients minus healthy": -0.03840018662481637,
+    "ci": [
+     -0.072175964942983,
+     -0.001998474857085205
+    ],
+    "by cohort": {
+     "Sepsis": -0.05391897171347404,
+     "Infections": -0.022881401536158696
+    }
+   },
+   "stable-gene model": {
+    "patients minus healthy": -0.03600437175992094,
+    "ci": [
+     -0.07005830789281449,
+     0.0013387256191906966
+    ],
+    "by cohort": {
+     "Sepsis": -0.04742253618717818,
+     "Infections": -0.0245862073326637
+    }
+   }
+  }
+ }
+}

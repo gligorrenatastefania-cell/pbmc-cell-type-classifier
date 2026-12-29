@@ -47,6 +47,7 @@ automatically, then asks the questions that matter before anyone should trust it
 | Labels made with proteins (Hao 2021, 8 new donors, 49,147 cells) | **89.4%** (CellTypist **92.8%**); the model's "cytotoxic T cell" turns out to mean *T cells that kill*, so naive CD8+ T cells are called CD4+ |
 | A simple correction for each sample | Looked excellent on those lupus patients (**62%** to **88%**), but **did not hold up on 73 new patients** from five other studies: it helped clearly in one and made no clear difference in four. Not used by default |
 | Accuracy on those 73 new patients (default model) | **80–86%** in four studies, **72%** in the fifth (CellTypist: 80–93% and 73%) |
+| Patients with diseases never seen in training, judged by surface proteins (63 people with sepsis or acute infections) | This model **82%**, CellTypist **86%**, a new research model **90%**. Every one of them loses 4 to 6 points compared with healthy people ([results](protocols/disease_robust_identity_results.md)) |
 
 Every number in this README is produced by the notebooks and stored in
 [`results/metrics.json`](results/metrics.json),
@@ -248,6 +249,20 @@ the COVID-19 patients of Wilk 2020.
 The numbers are in [`results/robustness.json`](results/robustness.json), from
 [`scripts/check_robustness.py`](scripts/check_robustness.py).
 
+## Research branch: naming cells correctly in people who are ill
+
+The question, the rules and the test patients were [fixed in advance](protocols/disease_robust_identity.md). True names came from
+proteins on the cell surface, never from a prediction. Two new models were trained on 254 people (healthy, multiple sclerosis,
+psoriatic disease, COVID-19), then tested once on patients with sepsis and seven acute infections.
+
+* The new model did better than this project's classifier, CellTypist and SingleR in both test cohorts.
+* Choosing *stable* genes, the original idea, made practically no difference.
+* No model was robust to disease: all of them did worse in patients.
+* It names only seven cell types, so it is a research result, not a replacement for the installed model.
+
+[Full results, limits and related work](protocols/disease_robust_identity_results.md). An earlier question on the same branch, whether
+12 monocyte genes mark autoimmune disease in general, was [answered with no](protocols/monocyte_signature_autoimmune_results.md).
+
 ## What I learned (and the limits)
 
 - **Testing on the same kind of data flatters a model.** 97% inside one sample became 77%
@@ -321,6 +336,17 @@ python -m venv .venv-ext && .venv-ext/bin/pip install -r requirements-external.t
 .venv-ext/bin/python scripts/fetch_external.py
 make external
 ```
+
+The disease-robust test needs about 20 GB of downloads, 30 GB of disk and 16 GB of memory:
+
+```bash
+pip install -r requirements-robust.txt
+make robust-data      # public files, protein names
+make robust           # training, all classifiers, scores
+```
+
+It uses two files that `make all` downloads (PBMC 10k and the CellTypist model). It is not part of the automatic check because of its size;
+the check does run its unit tests, including one that recomputes the published differences from the table of people.
 
 On every change pushed to GitHub, an automatic check (GitHub Actions) runs the tests, then
 re-runs Parts 1 to 5 from the public data and fails if any result moves by more than

@@ -7,7 +7,7 @@ NB4 = notebooks/04_better_labels_and_patients
 
 NB5 = notebooks/05_external_patients
 
-.PHONY: all install notebook external robustness test clean app
+.PHONY: all install notebook external robustness robust-data robust test clean app
 
 all: notebook test
 
@@ -29,6 +29,24 @@ external:
 
 robustness:
 	$(PYTHON) scripts/check_robustness.py
+
+# Disease-robust test (protocols/disease_robust_identity.md). First: pip install -r requirements-robust.txt
+# About 20 GB of downloads, 30 GB of disk, 16 GB of memory, roughly half an hour on 4 CPUs after the downloads.
+RAW ?= data/robust/raw
+DEV ?= data/robust/development
+FINAL ?= data/robust/final
+export OPENBLAS_NUM_THREADS ?= 1
+export OMP_NUM_THREADS ?= 1
+
+robust-data:
+	bash scripts/robust/fetch.sh $(RAW)
+	mkdir -p $(DEV) $(FINAL)
+	for n in hao3 ms pso1 pso5 covid; do $(PYTHON) scripts/robust/load_development.py $$n $(RAW) $(DEV) || exit 1; done
+	for c in sepsis infection trisomy8; do $(PYTHON) scripts/robust/load_final.py $$c $(RAW) $(FINAL) || exit 1; done
+
+robust:
+	$(PYTHON) scripts/robust/train.py $(DEV)
+	bash scripts/robust/compare.sh $(RAW) $(DEV) $(FINAL)
 
 app:
 	$(PYTHON) -m streamlit run app/streamlit_app.py

@@ -39,7 +39,7 @@ def posterior(x):
     """Probability that each value belongs to the upper of two Gaussians, their distance and the upper share."""
     x = x.reshape(-1, 1)
     # several starting points, because the positive cells can be 2% or 80% of a library; best likelihood wins
-    fits = [GaussianMixture(2, covariance_type="tied", means_init=np.percentile(x, q).reshape(-1, 1)).fit(x)
+    fits = [GaussianMixture(2, covariance_type="tied", means_init=np.percentile(x, q).reshape(-1, 1), random_state=0).fit(x)
             for q in ([5, 60], [25, 99.5], [50, 99.5], [10, 90])]
     g = max(fits, key=lambda f: f.lower_bound_)
     lo, hi = np.argsort(g.means_.ravel())
