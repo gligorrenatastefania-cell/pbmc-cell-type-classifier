@@ -34,19 +34,19 @@ automatically, then asks the questions that matter before anyone should trust it
 | Question | Answer |
 |---|---|
 | Accuracy on cells like the training ones | **97-98%** (cross-validation) |
-| Accuracy on 30,811 cells from another study, 7 technologies | **76%** with the first model, **83%** with the improved one; from 95% (10x Chromium) down to 65% (Seq-Well) |
-| "I don't know" for a cell type never seen in training | The improved model sets aside **90%** of those cells; on the cells it keeps, accuracy is **91%** |
+| Accuracy on 30,811 cells from another study, 7 technologies | **77%** with the first model, **80%** with the improved one; from 95% (10x Chromium) down to 55% (Seq-Well) |
+| "I don't know" for a cell type never seen in training | The improved model sets aside **86%** of those cells; on the cells it keeps, accuracy is **87%** |
 | Sensible reasons? | Yes: the genes it relies on most include the textbook markers of each cell type |
 | Reproducible? | One command rebuilds everything from public data; an automatic check reruns it on every change |
-| Versus CellTypist (on these 8 broad types) | First model 76% vs CellTypist 69-72%; but CellTypist recognises rare types this model cannot |
-| Ideas that did **not** help | Training on many technologies (same average); a distance-based "I don't know" (worse) |
-| Blood from lupus patients (Kang 2018) | Clearly harder: about **67–71%** for this model and **51–52%** for CellTypist; interferon stimulation is not the main cause |
-| Deep learning (scANVI) | About the same on the 7 technologies (**84.3%** vs **83.0%**), better on the lupus patients (**74.3%** vs **69.0%**), much slower |
+| Versus CellTypist (on these 8 broad types) | First model 77% vs CellTypist 69-71%; but CellTypist recognises rare types this model cannot |
+| Ideas that did **not** help | A distance-based "I don't know" (worse); self-training on the new sample (no change); a separate cut-off per cell type (worse) |
+| Blood from lupus patients (Kang 2018) | Clearly harder: about **59–65%** for this model and **51–52%** for CellTypist; interferon stimulation is not the main cause |
+| Deep learning (scANVI) | Better on the 7 technologies (**84%** vs **80%**) and on the lupus patients (**74%** vs **62%**), but much slower and harder to explain |
 | Finer cell types (12) | **95.0%** inside the training sample; separating naive from memory CD4+ T cells on another study's labels is hard for both tools |
-| One big sample or several smaller ones? | Four smaller samples pooled to the same size do at least as well (**83.0–84.2%** vs **82.9%**) |
+| One big sample or several smaller ones? | Four smaller samples pooled to the same size do about as well (**78–80%** vs **80%**) |
 | Labels made with proteins (Hao 2021, 8 new donors, 49,147 cells) | **90%** (CellTypist **93%**); the model's "cytotoxic T cell" turns out to mean *T cells that kill*, so naive CD8+ T cells are called CD4+ |
-| A simple correction for each sample | Looked excellent on those lupus patients (**69%** to **88%**), but **did not hold up on 73 new patients** from five other studies: it helped in one, hurt in one and made no clear difference in three. Not used by default |
-| Accuracy on those 73 new patients (default model) | **85–87%** in four studies, **68%** in the fifth (CellTypist: 80–93% and 73%) |
+| A simple correction for each sample | Looked excellent on those lupus patients (**62%** to **88%**), but **did not hold up on 73 new patients** from five other studies: it helped clearly in one and made no clear difference in four. Not used by default |
+| Accuracy on those 73 new patients (default model) | **80–86%** in four studies, **72%** in the fifth (CellTypist: 80–93% and 73%) |
 
 Every number in this README is produced by the notebooks and stored in
 [`results/metrics.json`](results/metrics.json),
@@ -118,13 +118,14 @@ All data is public and is downloaded automatically; none is stored in this repos
 **Part 2** ([notebook](notebooks/02_improvements.ipynb)) tries three improvements and
 keeps only what works:
 
-- **More training data** (PBMC 10k): test accuracy rises from 76% to 83%, on every
-  technology, most on the hardest one (Seq-Well: 48% to 65%). **Kept.**
+- **More training data** (PBMC 10k): test accuracy rises from 77% to 80%, mostly
+  on Seq-Well, Drop-seq and inDrops (4 to 6 points each). **Kept.**
 - **Training on many technologies** (each technology left out in turn): helps the weakest
-  technologies (Seq-Well 65% to 75%) but hurts others (10x v2: 95% to 87%); the average is
-  unchanged at about 83%. **Not kept.**
+  technologies (Seq-Well 55% to 75%) but hurts others (10x v2: 95% to 87%). The average is
+  2 points higher (83% vs 81%), but this model learned from the same study it is tested on.
+  **Not kept**, so that the test stays independent.
 - **"I don't know" based on distance** from the training cells: worse than the model's own
-  confidence (AUC 0.74 vs 0.87), because cells from another technology look "far" even
+  confidence (AUC 0.73 vs 0.86), because cells from another technology look "far" even
   when their type is familiar. **Not kept.**
 
 The improved model is saved as plain numbers in
@@ -132,41 +133,42 @@ The improved model is saved as plain numbers in
 
 **Part 3** ([notebook](notebooks/03_harder_tests.ipynb)) runs four harder tests:
 
-- **Patients.** On blood from lupus patients accuracy drops to about 67–71% (CellTypist:
-  51–52%). Untreated and interferon-stimulated cells score about the same, so the problem is
+- **Patients.** On blood from lupus patients accuracy drops to about 59–65% (CellTypist:
+  51–52%). Interferon-stimulated cells do not score lower than untreated ones, so the problem is
   the samples, not the stimulation. Classical monocytes are often called CD16+ monocytes, and
   low-information cells fall back to "CD4+ T cell".
-- **Deep learning.** scANVI, trained on the same cells and genes, matches the simple model on
-  the 7 technologies (84.3% vs 83.0%) and does better on the patients (74.3% vs 69.0%),
-  at the cost of a neural network and much longer training. Its recommended query step
-  (scArches) made it worse here (74.6%).
+- **Deep learning.** scANVI, trained on the same cells and genes, does better than the simple
+  model on the 7 technologies (84% vs 80%) and on the patients (74% vs 62%), at the cost of
+  a neural network and much longer training. The simple model is kept because every decision
+  can be read gene by gene. Its recommended query step
+  (scArches) made it worse here (74.6% on the 7 technologies).
 - **Finer types.** 12 types, including naive and memory T and B cells and regulatory T cells:
   95.0% in cross-validation. On another study's labels, telling naive from memory CD4+ T
-  cells is hard for both tools (67.3% for this model, 58.5% for CellTypist), and they err
+  cells is hard for both tools (67.5% for this model, 58.5% for CellTypist), and they err
   in opposite directions. MAIT cells could not be labelled reliably and were dropped.
-- **Samples.** Four smaller samples pooled and cut to the size of PBMC 10k reach 83.0–84.2%
-  (three random cuts) against 82.9% for PBMC 10k alone; single samples range from 75.8%
-  to 83.5%.
+- **Samples.** Four smaller samples pooled and cut to the size of PBMC 10k reach 78.4–80.2%
+  (three random cuts) against 79.7% for PBMC 10k alone; single samples range from 73.9%
+  to 79.7%.
 
 **Part 4** ([notebook](notebooks/04_better_labels_and_patients.ipynb)) works on what
 Part 3 left open:
 
 - **Labels made with proteins.** On Hao et al.'s 8 donors, labelled with RNA and 228
   surface proteins, the model is right on 90% of cells (CellTypist 93%). The errors are
-  instructive: the model's "cytotoxic T cell" class was defined by killing genes, so 90% of
-  naive CD8+ T cells (which do not kill yet) are called CD4+, and a third of effector-memory
+  instructive: the model's "cytotoxic T cell" class was defined by killing genes, so 94% of
+  naive CD8+ T cells (which do not kill yet) are called CD4+, and a quarter of effector-memory
   CD4+ T cells (which do) are called cytotoxic. The model learned exactly the rule it was
   given; **the labels were the limit**.
 - **Training on protein-based labels** (4 Hao donors) raises accuracy on held-out Hao
-  donors (92% to 96%) and on the lupus patients (69% to 87%), but **lowers** it on the
-  7 technologies (83% to 80%), whose labels were made from RNA. Accuracy depends on whose
+  donors (91% to 96%) and on the lupus patients (62% to 87%), but not on the
+  7 technologies (80% vs 79%), whose labels were made from RNA. Accuracy depends on whose
   definition of a cell type is used as the answer key. On fine subtypes, the Hao-trained
   model gets 89% of 7 T and B subtypes right on held-out donors, against 75% for the Part 3
   model and 78% for CellTypist.
 - **A correction for each sample.** For every gene, its average over the cells of the same
   sample is subtracted, in training and in new data, so the model reads how a cell differs
-  from the rest of its sample. On lupus patients accuracy rises from **69% to 88%**; on the
-  two healthy test sets it does not change (82.8% vs 83.0%; 89.8% vs 89.8%). It still helps
+  from the rest of its sample. On lupus patients accuracy rises from **62% to 88%**; on the
+  7 technologies from 80% to 83%; on Hao's healthy donors it does not change (89.4% vs 89.7%). It still helps
   when 80% of the monocytes or of the T cells are removed, and works on samples of 200
   cells. It assumes a normal mix of blood cells, so it is not meant for sorted cells.
   **Saved as an optional model (`part4`), not the default: see Part 5.**
@@ -175,54 +177,76 @@ Part 3 left open:
 - **Why classical monocytes looked like CD16+ ones on the patients:** their typical genes
   (LYZ, S100A9, S100A12) were weaker, handling-stress genes (FOS, DUSP1) that were strong in
   the training sample were nearly absent, and interferon genes and FCGR3A (the gene for CD16)
-  were stronger. All are whole-sample shifts; with the correction these cells go from 42% to
-  92% correct.
+  were stronger. All are whole-sample shifts; with the correction these cells go from 34% to
+  91% correct.
 
 **Part 5** ([notebook](notebooks/05_external_patients.ipynb)) checks the correction on
 patients it has never seen. The idea had been chosen while looking at one lupus dataset, so
-the rules of this test were [written down first](protocols/external_patients.md), both models were
-left untouched, and all results are reported:
+the rules of this test were [written down first](protocols/external_patients.md) and all results
+are reported:
 
 | Patients (number) | Without correction | With correction | CellTypist | Verdict |
 |---|---|---|---|---|
-| Lupus, Perez 2022 (20) | 87.1% | 89.4% | 88.6% | helps |
-| Rheumatoid arthritis (18) | 68.1% | 69.5% | 72.8% | unclear |
-| COVID-19 and influenza, Lee 2020 (13) | 86.6% | 85.6% | 86.3% | unclear |
-| Juvenile dermatomyositis (15) | 84.9% | 83.2% | 93.3% | unclear |
-| COVID-19, Wilk 2020 (7) | 86.6% | 81.7% | 79.9% | **hurts** |
+| Lupus, Perez 2022 (20) | 85.7% | 89.3% | 88.6% | helps |
+| Rheumatoid arthritis (18) | 71.7% | 71.2% | 72.8% | unclear |
+| COVID-19 and influenza, Lee 2020 (13) | 85.0% | 85.1% | 86.3% | unclear |
+| Juvenile dermatomyositis (15) | 84.6% | 83.4% | 93.3% | unclear |
+| COVID-19, Wilk 2020 (7) | 80.0% | 81.5% | 79.9% | unclear |
 
-- **The big gain did not hold.** Only the second lupus study improves clearly, and by 2 points
-  instead of 19. The default model is therefore the plain one.
+- **The big gain did not hold.** Only the second lupus study improves clearly, and by 4 points
+  instead of 26. The default model is therefore the plain one.
 - **One reason, shown by experiment:** if one cell type fills the sample, the sample's
   average *is* that type, and subtracting it erases the signal. When samples were made 80% B
-  cells, accuracy on the same cells fell from 96% to 43%.
+  cells, accuracy on the same cells fell from 96% to 47%.
 - **Rheumatoid arthritis is hard for both tools**; the cause was not investigated.
+- **These numbers replace those of v0.5.0** (see [Correction](#correction-in-v051) below). The same
+  rules and cells were used, with both models trained to the end.
 
 ![New patients](results/figures/16_external_patients.png)
 
+## Correction in v0.5.1
+
+Up to v0.5.0 the training of the models stopped a little too early: the numerical search for
+the best weights gave up before reaching its final answer, at a point that depended on the
+computer's processor. The automatic check on GitHub exposed it, when the same code gave
+slightly different numbers on different machines.
+
+The search now runs to the end (double precision, tolerance 1e-6) and gives the same answer
+on the processor types tested. All parts were re-run. The uncomfortable part: stopping early
+had **helped** the main model by accident, so its honest scores are lower (7 technologies:
+83% before, 80% now; first lupus patients: 69% before, 62% now), and scANVI now beats it on
+both. The setting was not re-tuned to
+win the points back, because that would mean tuning on the test data. The per-sample
+correction (Part 4) barely moved. In Part 5 one verdict changed: "hurts" became "unclear" for
+the COVID-19 patients of Wilk 2020.
+
 ## What I learned (and the limits)
 
-- **Testing on the same kind of data flatters a model.** 97% inside one sample became 76%
+- **Testing on the same kind of data flatters a model.** 97% inside one sample became 77%
   on other technologies. Only an outside test shows how a model will really be used.
-- **Data quality beat model complexity.** A larger, deeper training sample did more than
-  any modelling trick.
+- **More training data helped, but only a little** (77% to 80%). For the same training cells,
+  a neural network gained more.
 - **The main errors are at fuzzy biological borders,** mostly helper vs cytotoxic T cells,
   where even expert labels disagree.
 - **"I don't know" has a price.** It also sets aside about a quarter of the familiar cells.
-  These are harder cells (the model would have got about 60% of them right, against 91% for
+  These are harder cells (the model would have got about 59% of them right, against 87% for
   the cells it keeps), but many of them were classifiable.
 - **Beating CellTypist here is not a general claim.** The test uses exactly the 8 broad
   types this model was built for, while CellTypist predicts ~100 detailed types that had
   to be grouped. CellTypist is the better choice when rare or detailed types matter.
 - **Healthy is not sick.** On lupus patients both tools lose a lot of accuracy. A model must
   be checked on the kind of samples it will be used on.
-- **Deep learning is not automatically better.** scANVI helped on the patients but not on
-  healthy blood, for far more computing time.
+- **Accuracy is not everything.** scANVI scored higher on other technologies and on patients,
+  but takes far longer to train and cannot say which genes decided. With the per-sample
+  correction the simple model overtook it on that lupus set (88%), a gain that mostly did not
+  repeat on new patients.
 - **"Accuracy" depends on the answer key.** The same model scores differently against
   RNA-based and protein-based labels, because the labs define some cell types differently.
-- **One good result is not proof.** The per-sample correction gained 19 points on one set
+- **One good result is not proof.** The per-sample correction gained 26 points on one set
   of patients and passed several checks there, yet failed to hold on five new sets. Only
   the test with rules fixed in advance showed it.
+- **Check that training has finished.** A result can depend on where the computer happened to
+  stop. Re-running everything on other machines is what revealed it.
 - **Still a research model.** The tests cover eight studies of healthy people and patients, but only blood,
   and only a few diseases. It is not a medical tool.
 
@@ -267,10 +291,9 @@ make external
 
 On every change pushed to GitHub, an automatic check (GitHub Actions) runs the tests, then
 re-runs Parts 1 to 4 from the public data and fails if any result moves by more than
-2%. Three exceptions are allowed 5%, because they depend on the computer's processor:
-CellTypist's majority-voting scores (moved by up to 2.5 points on GitHub's machines),
-scANVI (neural-network training), and Part 4's per-type accuracy on the lupus patients
-(natural killer cells came out at 81.9% on some machines and 84.3% on others).
+2%. Two exceptions are allowed 5%, because they still depend on the computer's processor:
+CellTypist's majority-voting scores (moved by up to 2.5 points on GitHub's machines) and
+scANVI (neural-network training).
 
 ```
 ├── notebooks/            Parts 1 to 5 (executed, with all outputs)

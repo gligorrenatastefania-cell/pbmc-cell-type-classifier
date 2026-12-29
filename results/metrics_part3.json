@@ -2,118 +2,118 @@
   "A_patients": {
     "control": {
       "cells": 6174.0,
-      "accuracy (this model)": 0.6672,
+      "accuracy (this model)": 0.5871,
       "accuracy (CellTypist)": 0.5215,
-      "set aside as Unknown": 0.523,
-      "accuracy on cells kept": 0.889,
-      "unseen pDCs called Unknown": 0.8431
+      "set aside as Unknown": 0.5254,
+      "accuracy on cells kept": 0.8096,
+      "unseen pDCs called Unknown": 0.8235
     },
     "stimulated": {
       "cells": 7005.0,
-      "accuracy (this model)": 0.7101,
+      "accuracy (this model)": 0.646,
       "accuracy (CellTypist)": 0.5113,
-      "set aside as Unknown": 0.4512,
-      "accuracy on cells kept": 0.8741,
-      "unseen pDCs called Unknown": 0.963
+      "set aside as Unknown": 0.4618,
+      "accuracy on cells kept": 0.8459,
+      "unseen pDCs called Unknown": 0.9136
     }
   },
   "A_patients_per_type": {
     "B cell": {
-      "control": 0.728,
-      "stimulated": 0.5956
+      "control": 0.5794,
+      "stimulated": 0.2907
     },
     "CD14+ monocyte": {
-      "control": 0.3476,
-      "stimulated": 0.4956
+      "control": 0.2235,
+      "stimulated": 0.4653
     },
     "CD16+ monocyte": {
-      "control": 0.9744,
+      "control": 0.9073,
       "stimulated": 0.9888
     },
     "CD4+ T cell": {
-      "control": 0.9989,
-      "stimulated": 0.9996
+      "control": 0.9995,
+      "stimulated": 1.0
     },
     "Cytotoxic T cell": {
-      "control": 0.392,
-      "stimulated": 0.4848
+      "control": 0.3466,
+      "stimulated": 0.3831
     },
     "Dendritic cell": {
-      "control": 0.6705,
-      "stimulated": 0.1402
+      "control": 0.6783,
+      "stimulated": 0.1776
     },
     "Megakaryocyte": {
-      "control": 0.3913,
-      "stimulated": 0.2727
+      "control": 0.3391,
+      "stimulated": 0.2066
     },
     "Natural killer cell": {
-      "control": 0.7819,
-      "stimulated": 0.6324
+      "control": 0.5201,
+      "stimulated": 0.3146
     }
   },
   "B_deep_learning": {
     "10x Chromium (v2)": {
-      "logistic regression": 0.9526,
+      "logistic regression": 0.9502,
       "scANVI": 0.9439,
       "scANVI + query step": 0.8935
     },
     "10x Chromium (v2) A": {
-      "logistic regression": 0.8817,
+      "logistic regression": 0.8579,
       "scANVI": 0.882,
       "scANVI + query step": 0.8148
     },
     "10x Chromium (v2) B": {
-      "logistic regression": 0.829,
+      "logistic regression": 0.8115,
       "scANVI": 0.81,
       "scANVI + query step": 0.7283
     },
     "10x Chromium (v3)": {
-      "logistic regression": 0.8656,
+      "logistic regression": 0.8579,
       "scANVI": 0.8399,
       "scANVI + query step": 0.7849
     },
     "CEL-Seq2": {
-      "logistic regression": 0.7624,
+      "logistic regression": 0.7985,
       "scANVI": 0.7072,
       "scANVI + query step": 0.6179
     },
     "Drop-seq": {
-      "logistic regression": 0.858,
+      "logistic regression": 0.831,
       "scANVI": 0.8734,
       "scANVI + query step": 0.743
     },
     "Seq-Well": {
-      "logistic regression": 0.6458,
+      "logistic regression": 0.5547,
       "scANVI": 0.7774,
       "scANVI + query step": 0.6452
     },
     "Smart-seq2": {
-      "logistic regression": 0.8422,
+      "logistic regression": 0.8479,
       "scANVI": 0.7966,
       "scANVI + query step": 0.8194
     },
     "inDrops": {
-      "logistic regression": 0.8042,
+      "logistic regression": 0.7527,
       "scANVI": 0.8092,
       "scANVI + query step": 0.6888
     },
     "all technologies": {
-      "logistic regression": 0.8296,
+      "logistic regression": 0.7974,
       "scANVI": 0.8425,
       "scANVI + query step": 0.7455
     },
     "lupus patients": {
-      "logistic regression": 0.69,
+      "logistic regression": 0.6184,
       "scANVI": 0.7433,
       "scANVI + query step": null
     }
   },
   "C_fine_types": {
-    "cv_accuracy": 0.9498617862930131,
+    "cv_accuracy": 0.9504337050805453,
     "per_type": {
       "B memory": {
         "cells": 597,
-        "cross-validated accuracy": 0.9481
+        "cross-validated accuracy": 0.9464
       },
       "B naive": {
         "cells": 923,
@@ -121,7 +121,7 @@
       },
       "CD14+ monocyte": {
         "cells": 3217,
-        "cross-validated accuracy": 0.9904
+        "cross-validated accuracy": 0.9907
       },
       "CD16+ monocyte": {
         "cells": 356,
@@ -129,11 +129,11 @@
       },
       "CD4 memory T": {
         "cells": 1614,
-        "cross-validated accuracy": 0.8916
+        "cross-validated accuracy": 0.8934
       },
       "CD4 naive T": {
         "cells": 1535,
-        "cross-validated accuracy": 0.9368
+        "cross-validated accuracy": 0.9381
       },
       "CD8 effector/memory T": {
         "cells": 972,
@@ -153,7 +153,7 @@
       },
       "Natural killer cell": {
         "cells": 564,
-        "cross-validated accuracy": 0.9947
+        "cross-validated accuracy": 0.9965
       },
       "Regulatory T": {
         "cells": 128,
@@ -162,15 +162,15 @@
     },
     "cd4_naive_memory_lupus": {
       "accuracy": {
-        "this model": 0.673,
+        "this model": 0.6749,
         "CellTypist": 0.5849
       },
       "naive cells called naive": {
-        "this model": 0.9908,
+        "this model": 0.9888,
         "CellTypist": 0.5575
       },
       "memory cells called memory": {
-        "this model": 0.2213,
+        "this model": 0.2287,
         "CellTypist": 0.6237
       }
     }
@@ -178,43 +178,43 @@
   "D_samples": {
     "PBMC 3k (v1) alone": {
       "cells": 2638,
-      "accuracy": 0.7599
+      "accuracy": 0.7677
     },
     "PBMC 6k (v1) alone": {
       "cells": 5281,
-      "accuracy": 0.7576
+      "accuracy": 0.766
     },
     "PBMC 8k (v2) alone": {
       "cells": 8269,
-      "accuracy": 0.8354
+      "accuracy": 0.7714
     },
     "PBMC 5k (v3) alone": {
       "cells": 4366,
-      "accuracy": 0.8042
+      "accuracy": 0.7393
     },
     "PBMC 10k (v3) alone": {
       "cells": 10491,
-      "accuracy": 0.8288
+      "accuracy": 0.7967
     },
     "4 smaller samples, cut to PBMC 10k size (random cut 1)": {
       "cells": 10491,
-      "accuracy": 0.8418
+      "accuracy": 0.8021
     },
     "4 smaller samples, cut to PBMC 10k size (random cut 2)": {
       "cells": 10491,
-      "accuracy": 0.8297
+      "accuracy": 0.7836
     },
     "4 smaller samples, cut to PBMC 10k size (random cut 3)": {
       "cells": 10491,
-      "accuracy": 0.837
+      "accuracy": 0.7977
     },
     "4 smaller samples, all cells": {
       "cells": 20554,
-      "accuracy": 0.8257
+      "accuracy": 0.7755
     },
     "all 5 samples": {
       "cells": 31045,
-      "accuracy": 0.8291
+      "accuracy": 0.7883
     }
   }
 }

@@ -8,7 +8,7 @@
 #   blood cells using their RNA **and** 228 proteins on the cell surface, measured with
 #   antibodies (CITE-seq). Those labels are a much stronger reference. What do they say
 #   about the model, and does training on them help?
-# * **B. Patients.** On lupus patients accuracy fell to about 69%. Can a simple correction
+# * **B. Patients.** On lupus patients accuracy fell to about 62%. Can a simple correction
 #   bring it back, and can the "I don't know" rule be made smarter?
 # * **C. Why classical monocytes were called CD16+ monocytes** on the patients, gene by gene.
 #
@@ -339,8 +339,8 @@ metrics["B_correction_checks"] = check_table.round(4).to_dict("index")
 check_table.round(3)
 
 # %% [markdown]
-# **What this shows.** The correction lifts accuracy on the lupus patients from about 69%
-# to about 88%, and changes almost nothing on the two healthy test sets. It still helps
+# **What this shows.** The correction lifts accuracy on the lupus patients from about 62%
+# to about 88%. It adds 3 points on the 7 technologies and changes nothing on Hao's donors. It still helps
 # when the mix of cells is changed a lot, and it works on samples of a few hundred cells.
 # Its limit: it assumes a sample is a normal mix of blood cells, so it should not be used on
 # sorted cells (for example, a tube of only T cells).
@@ -370,7 +370,7 @@ pd.Series(metrics["B_self_training_lupus"]).round(3)
 
 # %%
 cv = StratifiedKFold(5, shuffle=True, random_state=0)
-cv_proba = cross_val_predict(mdl.make_classifier(0.1), X10k_dense, y10k, cv=cv, method="predict_proba")
+cv_proba = cross_val_predict(mdl.make_classifier(0.1), X10k_dense, y10k, cv=cv, n_jobs=-1, method="predict_proba")
 classes = np.array(sorted(set(y10k)))
 cv_pred, cv_max = classes[cv_proba.argmax(1)], cv_proba.max(1)
 cv_ok = cv_pred == y10k
@@ -405,7 +405,7 @@ cut_table.round(3)
 # the same way (95% of correct cross-validated cells kept).
 
 # %%
-cv_proba_c = cross_val_predict(mdl.make_classifier(0.1), X10k_centered, y10k, cv=cv, method="predict_proba")
+cv_proba_c = cross_val_predict(mdl.make_classifier(0.1), X10k_centered, y10k, cv=cv, n_jobs=-1, method="predict_proba")
 cv_ok_c = classes[cv_proba_c.argmax(1)] == y10k
 cut_c = ev.pick_threshold(cv_proba_c.max(1)[cv_ok_c], keep=0.95)
 part4 = Predictor(genes=genes, classes=list(centered_model.classes_),
@@ -433,9 +433,9 @@ pd.DataFrame({k: {m: v for m, v in d.items() if m != "per technology"} for k, d 
 
 # %% [markdown]
 # Compared with the Part 2 model (table in B), the corrected model sets aside more cells as
-# "Unknown" on the 7 technologies (about 33% instead of 27%) and about the same share on
+# "Unknown" on the 7 technologies (about 33% instead of 26%) and about the same share on
 # the patients (about half), but the cells it keeps are right more often: about 93% instead
-# of 91% on the 7 technologies, and about 97% instead of 88% on the patients. The cut-off
+# of 87% on the 7 technologies, and about 97% instead of 83% on the patients. The cut-off
 # can be changed in `src/pbmc_celltype/model_files/part4.json`.
 
 # %% [markdown]
@@ -480,7 +480,7 @@ gene_table.round(2)
 # and FCGR3A, the gene for CD16 itself, are *stronger* than in healthy classical monocytes,
 # even in the untreated cells. All three are shifts of the whole sample, which is exactly
 # what the per-sample correction removes: with it, classical monocytes on the patients go
-# from about 42% to about 92% correct.
+# from about 34% to about 91% correct.
 
 # %%
 def _clean(o):

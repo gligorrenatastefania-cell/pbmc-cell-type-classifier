@@ -2,13 +2,19 @@
 # # Part 5: does the per-sample correction hold up on new patients?
 #
 # In Part 4 a simple per-sample correction lifted accuracy on one set of lupus patients
-# from 69% to 88%. But the idea was chosen while looking at that very dataset, and one
+# from 62% to 88%. But the idea was chosen while looking at that very dataset, and one
 # dataset can mislead. This notebook repeats the test on **73 patients and 43 healthy donors
 # from five other studies**, never used in this project.
 #
 # The rules (datasets, cell-type matching, one correction per donor, how success is judged)
 # were written down **before any result was seen**: see `protocols/external_patients.md`.
-# Both saved models are used exactly as they were. All five datasets are reported.
+# All five datasets are reported.
+#
+# **Correction made after the first run.** In v0.5.0 this test used the models of v0.4.1
+# exactly as they were, as the rules asked. Later it turned out that their training had
+# stopped before reaching its final solution (see the README), so both models were trained
+# again, to the end, and the same test was repeated with the same rules and the same cells.
+# The first run's verdicts were: helps (lupus), hurts (COVID-19, Wilk), unclear (the other three).
 #
 # Data: CELLxGENE Census, downloaded with `scripts/fetch_external.py`.
 
@@ -143,7 +149,7 @@ plt.show()
 #
 # This part was decided **after** seeing the results, so it is a clue, not a pre-planned
 # test. The people who lose most often have a sample dominated by one cell type. Is that the
-# reason? Across all people the link is absent (rank correlation below), so a direct
+# reason? Across all people the link is weak (rank correlation below), so a direct
 # experiment is made: in each lupus-study sample, other cells are removed at random until
 # 80% of the sample is one chosen type. The **same remaining cells** are then
 # scored with the average taken from the full sample and from the lopsided one.
@@ -183,13 +189,13 @@ per_type.round(2)
 
 # %% [markdown]
 # **What this shows.** The big gain of Part 4 does **not** hold for patients in general.
-# The correction gives a small, consistent gain on a second lupus study, no clear change
-# in three datasets, and a clear loss in one COVID-19 study.
+# The correction gives a small, consistent gain on a second lupus study and no clear change
+# in the other four datasets.
 #
 # The experiment shows one real danger: when most cells in a sample are B cells or NK
 # cells, the sample's average *is* that cell type, and subtracting it erases the very
 # signal the model needs. With 80% B cells, accuracy on the same cells falls from 96% to
-# 43%. This explains the worst cases, but not every loss. The check made in Part 4 missed
+# 47%. This explains the worst cases, but not every loss. The check made in Part 4 missed
 # it, because there cells were only *removed*, never made dominant.
 #
 # So the correction is **no longer the default**. The app and the command line use the

@@ -1,117 +1,117 @@
 dataset,disease,donor_id,cells,plain,corrected,celltypist,largest_type,gain,group
-covid_flu_lee,COVID-19,nCoV 1,1826,0.8543,0.9211,0.9233,0.3625,0.0668,patients
-covid_flu_lee,COVID-19,nCoV 11,1935,0.9044,0.9028,0.9018,0.4093,-0.0016,patients
-covid_flu_lee,COVID-19,nCoV 2,1918,0.9035,0.8905,0.9046,0.2951,-0.013,patients
-covid_flu_lee,COVID-19,nCoV 3_4,1083,0.9114,0.879,0.9252,0.4672,-0.0323,patients
-covid_flu_lee,COVID-19,nCoV 5,1914,0.9054,0.9007,0.8626,0.2544,-0.0047,patients
-covid_flu_lee,COVID-19,nCoV 6,1860,0.9075,0.8785,0.8925,0.2312,-0.029,patients
-covid_flu_lee,COVID-19,nCoV 7_8,1696,0.8768,0.9216,0.8656,0.3732,0.0448,patients
-covid_flu_lee,COVID-19,nCoV 9_10,1923,0.9069,0.8996,0.8986,0.4217,-0.0073,patients
-covid_flu_lee,influenza,Flu 1,1865,0.8863,0.8499,0.8895,0.5753,-0.0365,patients
-covid_flu_lee,influenza,Flu 2,1310,0.8893,0.8786,0.9374,0.4344,-0.0107,patients
-covid_flu_lee,influenza,Flu 3,1953,0.9339,0.8812,0.9242,0.6252,-0.0527,patients
-covid_flu_lee,influenza,Flu 4,1019,0.8057,0.8096,0.8057,0.3572,0.0039,patients
-covid_flu_lee,influenza,Flu 5,421,0.5772,0.5083,0.4869,0.4228,-0.0689,patients
-covid_flu_lee,normal,Normal 1,1948,0.8475,0.8326,0.8583,0.3393,-0.0149,healthy
-covid_flu_lee,normal,Normal 2,1954,0.8746,0.8659,0.8828,0.2656,-0.0087,healthy
-covid_flu_lee,normal,Normal 3,1859,0.879,0.8876,0.8505,0.3061,0.0086,healthy
-covid_flu_lee,normal,Normal 4,1910,0.8911,0.8435,0.8168,0.344,-0.0476,healthy
-covid_wilk,COVID-19,C1,1710,0.8193,0.8047,0.7825,0.4918,-0.0146,patients
-covid_wilk,COVID-19,C2,1267,0.8982,0.8587,0.8177,0.3307,-0.0395,patients
-covid_wilk,COVID-19,C3,1376,0.8924,0.8939,0.8176,0.3081,0.0015,patients
-covid_wilk,COVID-19,C4,1433,0.8214,0.6546,0.7299,0.395,-0.1668,patients
-covid_wilk,COVID-19,C5,1790,0.7933,0.7771,0.7352,0.3665,-0.0162,patients
-covid_wilk,COVID-19,C6,639,0.903,0.8811,0.8764,0.4335,-0.0219,patients
-covid_wilk,COVID-19,C7,1700,0.9335,0.8465,0.8347,0.73,-0.0871,patients
-covid_wilk,normal,H1,1631,0.8584,0.7879,0.7554,0.3973,-0.0705,healthy
-covid_wilk,normal,H2,1675,0.8734,0.8376,0.8639,0.3779,-0.0358,healthy
-covid_wilk,normal,H3,1398,0.8634,0.8433,0.7969,0.3298,-0.02,healthy
-covid_wilk,normal,H4,1759,0.896,0.4247,0.7612,0.6606,-0.4713,healthy
-covid_wilk,normal,H5,1270,0.9071,0.8827,0.8055,0.2953,-0.0244,healthy
-covid_wilk,normal,H6,1545,0.7443,0.7223,0.6718,0.3767,-0.022,healthy
-jdm,juvenile dermatomyositis,JDM1,1859,0.8004,0.808,0.9387,0.4024,0.0075,patients
-jdm,juvenile dermatomyositis,JDM10,1290,0.9566,0.6279,0.9829,0.8093,-0.3287,patients
-jdm,juvenile dermatomyositis,JDM11,1917,0.8326,0.8352,0.9322,0.5989,0.0026,patients
-jdm,juvenile dermatomyositis,JDM12,1855,0.8447,0.8491,0.9288,0.2782,0.0043,patients
-jdm,juvenile dermatomyositis,JDM13,1913,0.713,0.7245,0.9075,0.3006,0.0115,patients
-jdm,juvenile dermatomyositis,JDM14,1846,0.7822,0.7876,0.922,0.4577,0.0054,patients
-jdm,juvenile dermatomyositis,JDM15,1951,0.8447,0.8539,0.9288,0.4941,0.0092,patients
-jdm,juvenile dermatomyositis,JDM2,1956,0.9013,0.9029,0.9381,0.4376,0.0015,patients
-jdm,juvenile dermatomyositis,JDM3,1706,0.8429,0.8546,0.888,0.3306,0.0117,patients
-jdm,juvenile dermatomyositis,JDM4,1922,0.8783,0.8845,0.9402,0.4521,0.0062,patients
-jdm,juvenile dermatomyositis,JDM5,1959,0.8321,0.8407,0.9352,0.4461,0.0087,patients
-jdm,juvenile dermatomyositis,JDM6,1946,0.8489,0.872,0.9234,0.4995,0.0231,patients
-jdm,juvenile dermatomyositis,JDM7,1923,0.8232,0.8336,0.9548,0.3879,0.0104,patients
-jdm,juvenile dermatomyositis,JDM8,1952,0.9057,0.9011,0.9508,0.4011,-0.0046,patients
-jdm,juvenile dermatomyositis,JDM9,1580,0.931,0.8981,0.9291,0.5487,-0.0329,patients
-jdm,normal,HC16,1851,0.8633,0.872,0.9163,0.3603,0.0086,healthy
-jdm,normal,HC17,1884,0.896,0.897,0.9538,0.3524,0.0011,healthy
-jdm,normal,HC18,1934,0.7818,0.7958,0.9312,0.4504,0.014,healthy
-jdm,normal,HC19,1853,0.8554,0.8575,0.9509,0.4744,0.0022,healthy
-jdm,normal,HC20,1877,0.895,0.8956,0.9627,0.4582,0.0005,healthy
-lupus,normal,HC-002,1985,0.8302,0.8645,0.8947,0.3778,0.0343,healthy
-lupus,normal,HC-008,1888,0.8268,0.8882,0.8422,0.4137,0.0614,healthy
-lupus,normal,HC-501,1980,0.8535,0.8773,0.8076,0.2838,0.0237,healthy
-lupus,normal,HC-533,1981,0.8233,0.8592,0.8375,0.2736,0.0358,healthy
-lupus,normal,HC-556,1919,0.765,0.8035,0.8431,0.4075,0.0386,healthy
-lupus,normal,HC-563,1978,0.8433,0.9161,0.7851,0.408,0.0728,healthy
-lupus,normal,IGTB1372,1976,0.8507,0.8654,0.8968,0.374,0.0147,healthy
-lupus,normal,IGTB1793,1971,0.79,0.8092,0.8985,0.3983,0.0193,healthy
-lupus,normal,IGTB1814,1981,0.8854,0.892,0.945,0.3347,0.0066,healthy
-lupus,normal,IGTB645,1969,0.8588,0.8842,0.9081,0.4596,0.0254,healthy
-lupus,systemic lupus erythematosus,1015,1979,0.8893,0.9252,0.9085,0.3178,0.0359,patients
-lupus,systemic lupus erythematosus,1039,1945,0.8658,0.8828,0.873,0.4051,0.017,patients
-lupus,systemic lupus erythematosus,1056,1975,0.8861,0.9013,0.9225,0.2689,0.0152,patients
-lupus,systemic lupus erythematosus,1195,1973,0.8439,0.8839,0.8287,0.4156,0.04,patients
-lupus,systemic lupus erythematosus,1248,1970,0.8574,0.8817,0.9051,0.2386,0.0244,patients
-lupus,systemic lupus erythematosus,1262,1987,0.8329,0.85,0.919,0.3915,0.0171,patients
-lupus,systemic lupus erythematosus,1472,1946,0.9101,0.9275,0.9219,0.3284,0.0175,patients
-lupus,systemic lupus erythematosus,1493,1961,0.8047,0.8496,0.8557,0.3529,0.0449,patients
-lupus,systemic lupus erythematosus,1558,1983,0.945,0.9546,0.9304,0.4135,0.0096,patients
-lupus,systemic lupus erythematosus,1584,1984,0.9088,0.9214,0.936,0.2571,0.0126,patients
-lupus,systemic lupus erythematosus,1586,1986,0.8459,0.8489,0.9114,0.3414,0.003,patients
-lupus,systemic lupus erythematosus,1597,1993,0.7868,0.8154,0.871,0.3788,0.0286,patients
-lupus,systemic lupus erythematosus,1623,1979,0.9353,0.951,0.9348,0.3133,0.0157,patients
-lupus,systemic lupus erythematosus,1633,1985,0.8937,0.9008,0.8332,0.3436,0.0071,patients
-lupus,systemic lupus erythematosus,1754,1977,0.9165,0.9251,0.8614,0.3885,0.0086,patients
-lupus,systemic lupus erythematosus,1772,1965,0.8407,0.8585,0.8967,0.3079,0.0178,patients
-lupus,systemic lupus erythematosus,1785,1973,0.9265,0.9377,0.8839,0.3462,0.0112,patients
-lupus,systemic lupus erythematosus,1941,1941,0.8604,0.9083,0.7517,0.4307,0.0479,patients
-lupus,systemic lupus erythematosus,FLARE006,1983,0.822,0.8734,0.886,0.2985,0.0514,patients
-lupus,systemic lupus erythematosus,FLARE007,1975,0.843,0.8841,0.881,0.3276,0.041,patients
-ra,normal,Control01_1_A_M,1706,0.6178,0.5914,0.7679,0.5973,-0.0264,healthy
-ra,normal,Control03_1_C_F,1865,0.5898,0.4938,0.8386,0.6799,-0.096,healthy
-ra,normal,Control04_1_C_F,1929,0.6179,0.6998,0.6573,0.493,0.0819,healthy
-ra,normal,Control05_1_C_M,1947,0.6764,0.8002,0.6954,0.4838,0.1238,healthy
-ra,normal,Control06_1_C_M,1622,0.6153,0.701,0.7189,0.6165,0.0857,healthy
-ra,normal,Control07_1_C_F,1963,0.6898,0.7927,0.7539,0.4814,0.1029,healthy
-ra,normal,Control08_1_C_M,1945,0.6293,0.6833,0.6771,0.4555,0.054,healthy
-ra,normal,Control09_1_C_M,1946,0.6038,0.7343,0.6038,0.4419,0.1305,healthy
-ra,normal,Control10_1_C_F,1937,0.5643,0.6768,0.5968,0.4935,0.1125,healthy
-ra,normal,Control15_1_C_F,1936,0.5873,0.72,0.6281,0.4876,0.1327,healthy
-ra,normal,Control16_1_C_F,1930,0.499,0.6,0.7047,0.6523,0.101,healthy
-ra,normal,Control17_1_C_M,1562,0.8028,0.6895,0.8137,0.6671,-0.1133,healthy
-ra,normal,Control18_1_C_F,1298,0.7974,0.7604,0.7881,0.4985,-0.037,healthy
-ra,normal,Control19_1_C_F,1927,0.7146,0.6959,0.7104,0.3269,-0.0187,healthy
-ra,normal,Control20_1_A_F,1975,0.8552,0.877,0.8476,0.362,0.0218,healthy
-ra,normal,Control21_1_C_F,1923,0.8346,0.8372,0.8331,0.4155,0.0026,healthy
-ra,normal,Control22_1_H_F,1902,0.7907,0.7997,0.7708,0.3339,0.0089,healthy
-ra,normal,Control23_1_C_F,1965,0.8499,0.8595,0.8382,0.3496,0.0097,healthy
-ra,rheumatoid arthritis,RA01_1_A_M,1921,0.6283,0.7538,0.6491,0.4305,0.1255,patients
-ra,rheumatoid arthritis,RA03_1_C_F,1960,0.6776,0.7041,0.8316,0.6648,0.0265,patients
-ra,rheumatoid arthritis,RA04_1_C_F,1963,0.6042,0.5288,0.8334,0.7494,-0.0754,patients
-ra,rheumatoid arthritis,RA05_1_C_M,1973,0.6477,0.8003,0.7608,0.5231,0.1526,patients
-ra,rheumatoid arthritis,RA06_1_C_M,1945,0.6221,0.6751,0.618,0.436,0.053,patients
-ra,rheumatoid arthritis,RA07_1_C_F,1972,0.7074,0.788,0.7561,0.503,0.0806,patients
-ra,rheumatoid arthritis,RA08_1_C_M,1954,0.5824,0.7211,0.675,0.5589,0.1387,patients
-ra,rheumatoid arthritis,RA09_1_C_M,1949,0.6024,0.7193,0.6034,0.4177,0.117,patients
-ra,rheumatoid arthritis,RA10_1_C_F,1951,0.5341,0.6002,0.7027,0.5884,0.0661,patients
-ra,rheumatoid arthritis,RA15_1_C_F,1939,0.5493,0.6514,0.6184,0.5111,0.1021,patients
-ra,rheumatoid arthritis,RA16_1_C_M,1834,0.825,0.554,0.843,0.7519,-0.271,patients
-ra,rheumatoid arthritis,RA17_1_C_F,1961,0.8496,0.8424,0.8332,0.489,-0.0071,patients
-ra,rheumatoid arthritis,RA18_1_C_F,1923,0.7129,0.7062,0.7088,0.4384,-0.0068,patients
-ra,rheumatoid arthritis,RA19_1_A_F,1958,0.7201,0.7319,0.6818,0.2972,0.0117,patients
-ra,rheumatoid arthritis,RA20_1_C_F,1907,0.7441,0.7598,0.7383,0.452,0.0157,patients
-ra,rheumatoid arthritis,RA21_1_H_F,1960,0.6015,0.3311,0.6383,0.5378,-0.2704,patients
-ra,rheumatoid arthritis,RA22_1_C_F,1941,0.8063,0.7779,0.7929,0.5415,-0.0283,patients
-ra,rheumatoid arthritis,RA23_1_C_F,1951,0.8519,0.8667,0.8227,0.307,0.0149,patients
+covid_flu_lee,COVID-19,nCoV 1,1826,0.8461,0.9211,0.9233,0.3625,0.075,patients
+covid_flu_lee,COVID-19,nCoV 11,1935,0.8935,0.9018,0.9018,0.4093,0.0083,patients
+covid_flu_lee,COVID-19,nCoV 2,1918,0.9035,0.8863,0.9046,0.2951,-0.0172,patients
+covid_flu_lee,COVID-19,nCoV 3_4,1083,0.8818,0.879,0.9252,0.4672,-0.0028,patients
+covid_flu_lee,COVID-19,nCoV 5,1914,0.9007,0.8992,0.8626,0.2544,-0.0016,patients
+covid_flu_lee,COVID-19,nCoV 6,1860,0.8995,0.8726,0.8925,0.2312,-0.0269,patients
+covid_flu_lee,COVID-19,nCoV 7_8,1696,0.8502,0.9204,0.8656,0.3732,0.0702,patients
+covid_flu_lee,COVID-19,nCoV 9_10,1923,0.896,0.8991,0.8986,0.4217,0.0031,patients
+covid_flu_lee,influenza,Flu 1,1865,0.8847,0.845,0.8895,0.5753,-0.0397,patients
+covid_flu_lee,influenza,Flu 2,1310,0.874,0.8779,0.9374,0.4344,0.0038,patients
+covid_flu_lee,influenza,Flu 3,1953,0.9247,0.8792,0.9242,0.6252,-0.0456,patients
+covid_flu_lee,influenza,Flu 4,1019,0.8018,0.8077,0.8057,0.3572,0.0059,patients
+covid_flu_lee,influenza,Flu 5,421,0.4869,0.4679,0.4869,0.4228,-0.019,patients
+covid_flu_lee,normal,Normal 1,1948,0.8393,0.8229,0.8583,0.3393,-0.0164,healthy
+covid_flu_lee,normal,Normal 2,1954,0.8618,0.8623,0.8828,0.2656,0.0005,healthy
+covid_flu_lee,normal,Normal 3,1859,0.8768,0.8854,0.8505,0.3061,0.0086,healthy
+covid_flu_lee,normal,Normal 4,1910,0.8754,0.8377,0.8168,0.344,-0.0377,healthy
+covid_wilk,COVID-19,C1,1710,0.7503,0.8029,0.7825,0.4918,0.0526,patients
+covid_wilk,COVID-19,C2,1267,0.8051,0.8477,0.8177,0.3307,0.0426,patients
+covid_wilk,COVID-19,C3,1376,0.8583,0.8939,0.8176,0.3081,0.0356,patients
+covid_wilk,COVID-19,C4,1433,0.7132,0.6636,0.7299,0.395,-0.0495,patients
+covid_wilk,COVID-19,C5,1790,0.7117,0.7726,0.7352,0.3665,0.0609,patients
+covid_wilk,COVID-19,C6,639,0.8732,0.8842,0.8764,0.4335,0.011,patients
+covid_wilk,COVID-19,C7,1700,0.8865,0.8365,0.8347,0.73,-0.05,patients
+covid_wilk,normal,H1,1631,0.7695,0.7756,0.7554,0.3973,0.0061,healthy
+covid_wilk,normal,H2,1675,0.8143,0.834,0.8639,0.3779,0.0197,healthy
+covid_wilk,normal,H3,1398,0.8076,0.8391,0.7969,0.3298,0.0315,healthy
+covid_wilk,normal,H4,1759,0.8067,0.3826,0.7612,0.6606,-0.4241,healthy
+covid_wilk,normal,H5,1270,0.8528,0.8732,0.8055,0.2953,0.0205,healthy
+covid_wilk,normal,H6,1545,0.6382,0.7165,0.6718,0.3767,0.0783,healthy
+jdm,juvenile dermatomyositis,JDM1,1859,0.7983,0.8063,0.9387,0.4024,0.0081,patients
+jdm,juvenile dermatomyositis,JDM10,1290,0.9488,0.6674,0.9829,0.8093,-0.2814,patients
+jdm,juvenile dermatomyositis,JDM11,1917,0.8294,0.8393,0.9322,0.5989,0.0099,patients
+jdm,juvenile dermatomyositis,JDM12,1855,0.8377,0.8464,0.9288,0.2782,0.0086,patients
+jdm,juvenile dermatomyositis,JDM13,1913,0.7125,0.7224,0.9075,0.3006,0.0099,patients
+jdm,juvenile dermatomyositis,JDM14,1846,0.7817,0.7866,0.922,0.4577,0.0049,patients
+jdm,juvenile dermatomyositis,JDM15,1951,0.8411,0.8524,0.9288,0.4941,0.0113,patients
+jdm,juvenile dermatomyositis,JDM2,1956,0.8926,0.9034,0.9381,0.4376,0.0107,patients
+jdm,juvenile dermatomyositis,JDM3,1706,0.8406,0.8564,0.888,0.3306,0.0158,patients
+jdm,juvenile dermatomyositis,JDM4,1922,0.8767,0.8855,0.9402,0.4521,0.0088,patients
+jdm,juvenile dermatomyositis,JDM5,1959,0.8305,0.8412,0.9352,0.4461,0.0107,patients
+jdm,juvenile dermatomyositis,JDM6,1946,0.8474,0.8715,0.9234,0.4995,0.0242,patients
+jdm,juvenile dermatomyositis,JDM7,1923,0.8222,0.831,0.9548,0.3879,0.0088,patients
+jdm,juvenile dermatomyositis,JDM8,1952,0.9011,0.9016,0.9508,0.4011,0.0005,patients
+jdm,juvenile dermatomyositis,JDM9,1580,0.9266,0.8994,0.9291,0.5487,-0.0272,patients
+jdm,normal,HC16,1851,0.8606,0.8698,0.9163,0.3603,0.0092,healthy
+jdm,normal,HC17,1884,0.8944,0.8965,0.9538,0.3524,0.0021,healthy
+jdm,normal,HC18,1934,0.7792,0.7937,0.9312,0.4504,0.0145,healthy
+jdm,normal,HC19,1853,0.8548,0.8564,0.9509,0.4744,0.0016,healthy
+jdm,normal,HC20,1877,0.8929,0.8945,0.9627,0.4582,0.0016,healthy
+lupus,normal,HC-002,1985,0.8282,0.863,0.8947,0.3778,0.0348,healthy
+lupus,normal,HC-008,1888,0.8189,0.8904,0.8422,0.4137,0.0715,healthy
+lupus,normal,HC-501,1980,0.8449,0.8747,0.8076,0.2838,0.0298,healthy
+lupus,normal,HC-533,1981,0.7718,0.8486,0.8375,0.2736,0.0767,healthy
+lupus,normal,HC-556,1919,0.7301,0.8061,0.8431,0.4075,0.0761,healthy
+lupus,normal,HC-563,1978,0.7846,0.9151,0.7851,0.408,0.1304,healthy
+lupus,normal,IGTB1372,1976,0.8376,0.8659,0.8968,0.374,0.0283,healthy
+lupus,normal,IGTB1793,1971,0.7839,0.8097,0.8985,0.3983,0.0259,healthy
+lupus,normal,IGTB1814,1981,0.8799,0.8879,0.945,0.3347,0.0081,healthy
+lupus,normal,IGTB645,1969,0.8542,0.8862,0.9081,0.4596,0.032,healthy
+lupus,systemic lupus erythematosus,1015,1979,0.8823,0.9232,0.9085,0.3178,0.0409,patients
+lupus,systemic lupus erythematosus,1039,1945,0.853,0.8833,0.873,0.4051,0.0303,patients
+lupus,systemic lupus erythematosus,1056,1975,0.8835,0.9003,0.9225,0.2689,0.0167,patients
+lupus,systemic lupus erythematosus,1195,1973,0.8049,0.8799,0.8287,0.4156,0.075,patients
+lupus,systemic lupus erythematosus,1248,1970,0.8472,0.8777,0.9051,0.2386,0.0305,patients
+lupus,systemic lupus erythematosus,1262,1987,0.8289,0.848,0.919,0.3915,0.0191,patients
+lupus,systemic lupus erythematosus,1472,1946,0.9034,0.9234,0.9219,0.3284,0.02,patients
+lupus,systemic lupus erythematosus,1493,1961,0.7175,0.8572,0.8557,0.3529,0.1397,patients
+lupus,systemic lupus erythematosus,1558,1983,0.9385,0.9546,0.9304,0.4135,0.0161,patients
+lupus,systemic lupus erythematosus,1584,1984,0.9007,0.9204,0.936,0.2571,0.0197,patients
+lupus,systemic lupus erythematosus,1586,1986,0.8454,0.851,0.9114,0.3414,0.0055,patients
+lupus,systemic lupus erythematosus,1597,1993,0.7822,0.8144,0.871,0.3788,0.0321,patients
+lupus,systemic lupus erythematosus,1623,1979,0.9237,0.9495,0.9348,0.3133,0.0258,patients
+lupus,systemic lupus erythematosus,1633,1985,0.8821,0.9003,0.8332,0.3436,0.0181,patients
+lupus,systemic lupus erythematosus,1754,1977,0.9064,0.9236,0.8614,0.3885,0.0172,patients
+lupus,systemic lupus erythematosus,1772,1965,0.8295,0.858,0.8967,0.3079,0.0285,patients
+lupus,systemic lupus erythematosus,1785,1973,0.9265,0.9382,0.8839,0.3462,0.0117,patients
+lupus,systemic lupus erythematosus,1941,1941,0.8223,0.9057,0.7517,0.4307,0.0835,patients
+lupus,systemic lupus erythematosus,FLARE006,1983,0.818,0.8739,0.886,0.2985,0.056,patients
+lupus,systemic lupus erythematosus,FLARE007,1975,0.8375,0.8835,0.881,0.3276,0.0461,patients
+ra,normal,Control01_1_A_M,1706,0.6553,0.6325,0.7679,0.5973,-0.0229,healthy
+ra,normal,Control03_1_C_F,1865,0.7147,0.5501,0.8386,0.6799,-0.1646,healthy
+ra,normal,Control04_1_C_F,1929,0.5998,0.718,0.6573,0.493,0.1182,healthy
+ra,normal,Control05_1_C_M,1947,0.7139,0.8023,0.6954,0.4838,0.0883,healthy
+ra,normal,Control06_1_C_M,1622,0.7164,0.7226,0.7189,0.6165,0.0062,healthy
+ra,normal,Control07_1_C_F,1963,0.7376,0.7947,0.7539,0.4814,0.0571,healthy
+ra,normal,Control08_1_C_M,1945,0.6365,0.6874,0.6771,0.4555,0.0509,healthy
+ra,normal,Control09_1_C_M,1946,0.5617,0.7369,0.6038,0.4419,0.1752,healthy
+ra,normal,Control10_1_C_F,1937,0.5808,0.6794,0.5968,0.4935,0.0986,healthy
+ra,normal,Control15_1_C_F,1936,0.5821,0.7309,0.6281,0.4876,0.1488,healthy
+ra,normal,Control16_1_C_F,1930,0.6876,0.6295,0.7047,0.6523,-0.058,healthy
+ra,normal,Control17_1_C_M,1562,0.8239,0.7106,0.8137,0.6671,-0.1133,healthy
+ra,normal,Control18_1_C_F,1298,0.8074,0.7681,0.7881,0.4985,-0.0393,healthy
+ra,normal,Control19_1_C_F,1927,0.6757,0.7089,0.7104,0.3269,0.0332,healthy
+ra,normal,Control20_1_A_F,1975,0.8491,0.8744,0.8476,0.362,0.0253,healthy
+ra,normal,Control21_1_C_F,1923,0.8086,0.8367,0.8331,0.4155,0.0281,healthy
+ra,normal,Control22_1_H_F,1902,0.7597,0.8049,0.7708,0.3339,0.0452,healthy
+ra,normal,Control23_1_C_F,1965,0.8275,0.8595,0.8382,0.3496,0.0321,healthy
+ra,rheumatoid arthritis,RA01_1_A_M,1921,0.6564,0.7605,0.6491,0.4305,0.1041,patients
+ra,rheumatoid arthritis,RA03_1_C_F,1960,0.774,0.7342,0.8316,0.6648,-0.0398,patients
+ra,rheumatoid arthritis,RA04_1_C_F,1963,0.7855,0.5777,0.8334,0.7494,-0.2078,patients
+ra,rheumatoid arthritis,RA05_1_C_M,1973,0.7496,0.8049,0.7608,0.5231,0.0552,patients
+ra,rheumatoid arthritis,RA06_1_C_M,1945,0.599,0.6838,0.618,0.436,0.0848,patients
+ra,rheumatoid arthritis,RA07_1_C_F,1972,0.6785,0.7982,0.7561,0.503,0.1197,patients
+ra,rheumatoid arthritis,RA08_1_C_M,1954,0.739,0.7354,0.675,0.5589,-0.0036,patients
+ra,rheumatoid arthritis,RA09_1_C_M,1949,0.51,0.7296,0.6034,0.4177,0.2196,patients
+ra,rheumatoid arthritis,RA10_1_C_F,1951,0.6248,0.634,0.7027,0.5884,0.0092,patients
+ra,rheumatoid arthritis,RA15_1_C_F,1939,0.6245,0.6627,0.6184,0.5111,0.0382,patients
+ra,rheumatoid arthritis,RA16_1_C_M,1834,0.8866,0.5954,0.843,0.7519,-0.2912,patients
+ra,rheumatoid arthritis,RA17_1_C_F,1961,0.8542,0.8485,0.8332,0.489,-0.0056,patients
+ra,rheumatoid arthritis,RA18_1_C_F,1923,0.7187,0.7192,0.7088,0.4384,0.0005,patients
+ra,rheumatoid arthritis,RA19_1_A_F,1958,0.6874,0.7324,0.6818,0.2972,0.0449,patients
+ra,rheumatoid arthritis,RA20_1_C_F,1907,0.7514,0.7703,0.7383,0.452,0.0189,patients
+ra,rheumatoid arthritis,RA21_1_H_F,1960,0.6148,0.3745,0.6383,0.5378,-0.2403,patients
+ra,rheumatoid arthritis,RA22_1_C_F,1941,0.8192,0.7867,0.7929,0.5415,-0.0325,patients
+ra,rheumatoid arthritis,RA23_1_C_F,1951,0.8344,0.8621,0.8227,0.307,0.0277,patients

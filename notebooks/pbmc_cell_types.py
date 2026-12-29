@@ -91,7 +91,7 @@ cv = StratifiedKFold(5, shuffle=True, random_state=0)
 
 cv_rows = []
 for C in (0.01, 0.1, 1.0):
-    proba = cross_val_predict(mdl.make_classifier(C), X, y, cv=cv, method="predict_proba")
+    proba = cross_val_predict(mdl.make_classifier(C), X, y, cv=cv, n_jobs=-1, method="predict_proba")
     pred = np.array(classes)[proba.argmax(1)]
     cv_rows.append({"C": C, "log_loss": log_loss(y, proba, labels=classes),
                     "accuracy": accuracy_score(y, pred),
@@ -102,7 +102,7 @@ print(f"{len(genes)} genes; chosen C = {best_C} (lowest cross-validated log-loss
 cv_table.round(3)
 
 # %%
-cv_proba = cross_val_predict(mdl.make_classifier(best_C), X, y, cv=cv, method="predict_proba")
+cv_proba = cross_val_predict(mdl.make_classifier(best_C), X, y, cv=cv, n_jobs=-1, method="predict_proba")
 cv_pred = np.array(classes)[cv_proba.argmax(1)]
 metrics["base_model"] = {
     "training_cells": int(train.n_obs), "genes": len(genes), "C": best_C,
@@ -166,7 +166,7 @@ plt.savefig(FIG / "03_confusion.png"); plt.show()
 # inDrops, detect the fewest genes per cell in this benchmark (median about 400-500, against
 # about 1,100 for the 10x v2 run); the plate-based methods (Smart-seq2, CEL-Seq2) detect many
 # genes but still lose accuracy because their chemistry differs from the training data.
-# The confusion matrix shows where the errors go; the largest group (about 2,800 of 7,400
+# The confusion matrix shows where the errors go; the largest group (about 2,600 of 7,200
 # errors) is cytotoxic T cells predicted as CD4+ T cells, the naive CD8 weakness of the
 # training labels noted above. The second is monocytes predicted as T cells, mostly in
 # the low-gene technologies.

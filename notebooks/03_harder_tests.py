@@ -120,9 +120,9 @@ plt.savefig(FIG / "10_lupus_patients.png"); plt.show()
 # %% [markdown]
 # **What this shows.** On blood from lupus patients the model is clearly weaker than on
 # healthy blood, and CellTypist drops even more. Stimulation with interferon is **not** the
-# main problem: control and stimulated cells score about the same. The errors point to the
+# main problem: stimulated cells even score a little higher than control cells. The errors point to the
 # sample itself. Many classical monocytes are called CD16+ monocytes, and many cytotoxic
-# T cells, B cells and megakaryocytes are called CD4+ T cells, the type the model falls back
+# T cells, B cells, NK cells and megakaryocytes are called CD4+ T cells, the type the model falls back
 # on when a cell carries little information. A model trained on healthy blood should be
 # checked before it is used on patients.
 
@@ -197,12 +197,13 @@ ax.set_title("Simple model vs deep learning, same training data")
 plt.savefig(FIG / "11_deep_learning.png"); plt.show()
 
 # %% [markdown]
-# **What this shows.** Applied directly, scANVI is about as accurate as the logistic
-# regression on the 7-technology benchmark (ahead on some technologies, behind on others)
-# and does better on the lupus patients, but it needs a neural network and many minutes of
-# training instead of seconds. The recommended query step makes it
+# **What this shows.** Applied directly, scANVI beats the logistic regression overall on
+# the 7-technology benchmark (84% vs 80%), mostly thanks to Seq-Well, Drop-seq and inDrops,
+# while it is behind on CEL-Seq2 and Smart-seq2. It is clearly better on the lupus patients
+# (74% vs 62%). The price is a neural network and many minutes of training instead of seconds. The recommended query step makes it
 # *worse* here, probably because it adapts the network to the new data without any labels
-# to anchor it. For broad blood cell types, the extra complexity does not pay off.
+# to anchor it. The logistic regression stays the model of this project
+# because every decision can be read gene by gene, not because it is the most accurate.
 
 # %% [markdown]
 # ## C. Finer cell types
@@ -219,7 +220,7 @@ fine_labels, fine_scores = an.annotate_fine(lab10k)
 X10k = mdl.feature_matrix(raw10k, genes)
 y_fine = np.asarray(fine_labels.astype(str), dtype=object)
 cv = StratifiedKFold(5, shuffle=True, random_state=0)
-cv_fine = cross_val_predict(mdl.make_classifier(0.1), X10k, y_fine, cv=cv)
+cv_fine = cross_val_predict(mdl.make_classifier(0.1), X10k, y_fine, cv=cv, n_jobs=-1)
 fine_model = mdl.make_classifier(0.1).fit(X10k, y_fine)
 counts_fine = pd.Series(y_fine).value_counts()
 cv_by_type = pd.Series(cv_fine == y_fine).groupby(y_fine).mean()
@@ -334,9 +335,9 @@ plt.savefig(FIG / "12_samples.png"); plt.show()
 
 # %% [markdown]
 # **What this shows.** Pooling four smaller samples, cut to the same number of cells,
-# gives a model at least as good as the single big PBMC 10k sample: variety between
-# samples is worth as much as size. Adding cells beyond that does not help further. The
-# single samples differ a lot (from about 76% to 84%), so the choice of training sample
+# gives a model about as good as the single big PBMC 10k sample (78% to 80% against 80%):
+# variety between samples is worth as much as size. Adding cells beyond that does not help further. The
+# single samples differ a lot (from about 74% to 80%), so the choice of training sample
 # matters more than its size.
 
 # %%

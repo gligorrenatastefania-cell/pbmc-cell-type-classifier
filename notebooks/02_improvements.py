@@ -95,10 +95,10 @@ classes = sorted(set(y10k))
 cv = StratifiedKFold(5, shuffle=True, random_state=0)
 cv_loss = {}
 for C in (0.01, 0.1, 1.0):
-    p = cross_val_predict(mdl.make_classifier(C), X10k, y10k, cv=cv, method="predict_proba")
+    p = cross_val_predict(mdl.make_classifier(C), X10k, y10k, cv=cv, n_jobs=-1, method="predict_proba")
     cv_loss[C] = log_loss(y10k, p, labels=classes)
 best_C = min(cv_loss, key=cv_loss.get)
-cv_proba = cross_val_predict(mdl.make_classifier(best_C), X10k, y10k, cv=cv, method="predict_proba")
+cv_proba = cross_val_predict(mdl.make_classifier(best_C), X10k, y10k, cv=cv, n_jobs=-1, method="predict_proba")
 cv_pred = np.array(classes)[cv_proba.argmax(1)]
 clf10k = mdl.make_classifier(best_C).fit(X10k, y10k)
 
@@ -137,8 +137,8 @@ errors
 # %% [markdown]
 # **What this shows.** More and deeper training data raises test accuracy on every
 # technology. The biggest gain is on the hardest one, Seq-Well. The error of Part 1, cytotoxic T cells called helper
-# T cells, is now much smaller, but some of it has turned into the opposite error (helper
-# called cytotoxic). Errors now go both ways in similar numbers, which suggests the line
+# T cells, is smaller, but some of it has turned into the opposite error (helper
+# called cytotoxic). Errors now go both ways, which suggests the line
 # between the two is simply fuzzy in shallow data and is drawn slightly differently by the
 # marker rule used here and by the benchmark's authors.
 
@@ -196,12 +196,12 @@ plt.savefig(FIG / "08_leave_one_technology_out.png"); plt.show()
 
 # %% [markdown]
 # **What this shows.** Training on many technologies helps most where the single-sample
-# model is weakest (Seq-Well, CEL-Seq2) and on 10x v3, but costs accuracy on two of the
-# three 10x v2 runs and on Drop-seq, and on
-# average it is about the same as the PBMC 10k model alone (both about 83%), even with
-# the advantage of seeing the same people. On/off genes and mixing both training sets do not change the picture.
-# The honest conclusion is that a well-labelled, deep sample from one technology is
-# worth as much here as a mix of technologies.
+# model is weakest (Seq-Well, 55% to 75%) and costs accuracy on one 10x v2 run (95% to 87%).
+# On average it is about 2 points better than the PBMC 10k model (83% vs 81%). But this
+# comparison favours it: it learned from the same study it is tested on, with the same
+# people and the same authors' labels. On/off genes and mixing both training sets do not
+# add anything. The PBMC 10k model is kept because it never saw this study, so the
+# benchmark stays an independent test for it.
 
 # %% [markdown]
 # ## C. A better "I don't know"?
@@ -218,7 +218,8 @@ plt.savefig(FIG / "08_leave_one_technology_out.png"); plt.show()
 # %%
 dense = X10k.toarray()
 center = dense.mean(axis=0)
-pca = PCA(30, random_state=0).fit(dense - center)
+pca = PCA(30, svd_solver="covariance_eigh")  # exact, so the same on every computer
+pca = pca.fit(dense - center)
 Z_train = pca.transform(dense - center)
 Z_test = pca.transform(X_test.toarray() - center)
 

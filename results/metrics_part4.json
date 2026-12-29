@@ -1,84 +1,84 @@
 {
   "A1_protein_labels": {
-    "accuracy (this model)": 0.8981,
+    "accuracy (this model)": 0.8939,
     "accuracy (CellTypist)": 0.9278,
-    "set aside as Unknown": 0.1548,
-    "accuracy on cells kept": 0.9459,
-    "unseen pDCs called Unknown": 0.6719
+    "set aside as Unknown": 0.1368,
+    "accuracy on cells kept": 0.9344,
+    "unseen pDCs called Unknown": 0.6992
   },
   "A1_t_cells": {
     "CD4 Naive": {
-      "CD4+ T cell": 0.9935,
-      "Cytotoxic T cell": 0.0024
+      "CD4+ T cell": 0.9952,
+      "Cytotoxic T cell": 0.0011
     },
     "CD4 TCM": {
-      "CD4+ T cell": 0.9585,
-      "Cytotoxic T cell": 0.0267
+      "CD4+ T cell": 0.9722,
+      "Cytotoxic T cell": 0.0155
     },
     "CD4 TEM": {
-      "CD4+ T cell": 0.6713,
-      "Cytotoxic T cell": 0.3226
+      "CD4+ T cell": 0.7554,
+      "Cytotoxic T cell": 0.2402
     },
     "Treg": {
-      "CD4+ T cell": 0.9675,
-      "Cytotoxic T cell": 0.0116
+      "CD4+ T cell": 0.9803,
+      "Cytotoxic T cell": 0.0058
     },
     "CD8 Naive": {
-      "CD4+ T cell": 0.9009,
-      "Cytotoxic T cell": 0.0959
+      "CD4+ T cell": 0.9433,
+      "Cytotoxic T cell": 0.0549
     },
     "CD8 TCM": {
-      "CD4+ T cell": 0.4626,
-      "Cytotoxic T cell": 0.5374
+      "CD4+ T cell": 0.5494,
+      "Cytotoxic T cell": 0.4506
     },
     "CD8 TEM": {
-      "CD4+ T cell": 0.0618,
-      "Cytotoxic T cell": 0.9164
+      "CD4+ T cell": 0.0759,
+      "Cytotoxic T cell": 0.9102
     }
   },
   "A2_training_labels": {
     "7 technologies (Ding)": {
-      "PBMC 10k, marker labels (Part 2)": 0.8296,
-      "Hao donors P1-P4, protein labels": 0.7966
+      "PBMC 10k, marker labels (Part 2)": 0.7974,
+      "Hao donors P1-P4, protein labels": 0.7909
     },
     "lupus patients (Kang)": {
-      "PBMC 10k, marker labels (Part 2)": 0.69,
-      "Hao donors P1-P4, protein labels": 0.867
+      "PBMC 10k, marker labels (Part 2)": 0.6184,
+      "Hao donors P1-P4, protein labels": 0.8742
     },
     "protein labels (Hao) (donors P5-P8)": {
-      "PBMC 10k, marker labels (Part 2)": 0.9182,
-      "Hao donors P1-P4, protein labels": 0.9648
+      "PBMC 10k, marker labels (Part 2)": 0.9143,
+      "Hao donors P1-P4, protein labels": 0.9646
     }
   },
   "A3_fine_on_hao": {
     "CD4 naive T": {
-      "Part 3 fine model (marker labels)": 0.9649,
+      "Part 3 fine model (marker labels)": 0.9593,
       "fine model on Hao labels (P1-P4)": 0.9442,
       "CellTypist": 0.9756
     },
     "CD4 memory T": {
-      "Part 3 fine model (marker labels)": 0.7405,
-      "fine model on Hao labels (P1-P4)": 0.7744,
+      "Part 3 fine model (marker labels)": 0.7617,
+      "fine model on Hao labels (P1-P4)": 0.772,
       "CellTypist": 0.4795
     },
     "Regulatory T": {
-      "Part 3 fine model (marker labels)": 0.7925,
+      "Part 3 fine model (marker labels)": 0.7799,
       "fine model on Hao labels (P1-P4)": 0.9434,
       "CellTypist": 0.761
     },
     "CD8 naive T": {
-      "Part 3 fine model (marker labels)": 0.0249,
-      "fine model on Hao labels (P1-P4)": 0.9382,
+      "Part 3 fine model (marker labels)": 0.0206,
+      "fine model on Hao labels (P1-P4)": 0.9393,
       "CellTypist": 0.9176
     },
     "CD8 effector/memory T": {
-      "Part 3 fine model (marker labels)": 0.7867,
-      "fine model on Hao labels (P1-P4)": 0.9337,
+      "Part 3 fine model (marker labels)": 0.7941,
+      "fine model on Hao labels (P1-P4)": 0.936,
       "CellTypist": 0.8271
     },
     "B naive": {
-      "Part 3 fine model (marker labels)": 0.8472,
-      "fine model on Hao labels (P1-P4)": 0.8801,
+      "Part 3 fine model (marker labels)": 0.8485,
+      "fine model on Hao labels (P1-P4)": 0.875,
       "CellTypist": 0.8902
     },
     "B memory": {
@@ -87,251 +87,251 @@
       "CellTypist": 0.8967
     },
     "all 7 subtypes": {
-      "Part 3 fine model (marker labels)": 0.7485,
-      "fine model on Hao labels (P1-P4)": 0.8896,
+      "Part 3 fine model (marker labels)": 0.7548,
+      "fine model on Hao labels (P1-P4)": 0.8893,
       "CellTypist": 0.7775
     }
   },
   "A3_cd4_naive_memory_lupus": {
     "accuracy": {
-      "Part 3 fine model (marker labels)": 0.673,
-      "fine model on Hao labels (P1-P4)": 0.6774,
+      "Part 3 fine model (marker labels)": 0.6749,
+      "fine model on Hao labels (P1-P4)": 0.6803,
       "CellTypist": 0.5849
     },
     "naive cells called naive": {
-      "Part 3 fine model (marker labels)": 0.9908,
-      "fine model on Hao labels (P1-P4)": 0.5727,
+      "Part 3 fine model (marker labels)": 0.9888,
+      "fine model on Hao labels (P1-P4)": 0.5907,
       "CellTypist": 0.5575
     },
     "memory cells called memory": {
-      "Part 3 fine model (marker labels)": 0.2213,
-      "fine model on Hao labels (P1-P4)": 0.8263,
+      "Part 3 fine model (marker labels)": 0.2287,
+      "fine model on Hao labels (P1-P4)": 0.8076,
       "CellTypist": 0.6237
     }
   },
   "B_correction": {
     "7 technologies (Ding)": {
-      "Part 2 model": 0.8296,
-      "with per-sample correction": 0.8277
+      "Part 2 model": 0.7974,
+      "with per-sample correction": 0.8297
     },
     "lupus patients (Kang)": {
-      "Part 2 model": 0.69,
-      "with per-sample correction": 0.8836
+      "Part 2 model": 0.6184,
+      "with per-sample correction": 0.8808
     },
     "protein labels (Hao)": {
-      "Part 2 model": 0.8981,
-      "with per-sample correction": 0.8976
+      "Part 2 model": 0.8939,
+      "with per-sample correction": 0.8972
     }
   },
   "B_correction_lupus_per_type": {
     "B cell": {
-      "Part 2 model": 0.653,
-      "with per-sample correction": 0.9268
+      "Part 2 model": 0.4158,
+      "with per-sample correction": 0.9297
     },
     "CD14+ monocyte": {
-      "Part 2 model": 0.4204,
-      "with per-sample correction": 0.92
+      "Part 2 model": 0.3425,
+      "with per-sample correction": 0.9094
     },
     "CD16+ monocyte": {
-      "Part 2 model": 0.9818,
-      "with per-sample correction": 0.908
+      "Part 2 model": 0.9492,
+      "with per-sample correction": 0.9148
     },
     "CD4+ T cell": {
-      "Part 2 model": 0.9993,
-      "with per-sample correction": 0.9133
+      "Part 2 model": 0.9998,
+      "with per-sample correction": 0.9173
     },
     "Cytotoxic T cell": {
-      "Part 2 model": 0.4447,
-      "with per-sample correction": 0.8673
+      "Part 2 model": 0.3673,
+      "with per-sample correction": 0.8686
     },
     "Dendritic cell": {
-      "Part 2 model": 0.4301,
-      "with per-sample correction": 0.3919
+      "Part 2 model": 0.4513,
+      "with per-sample correction": 0.3983
     },
     "Megakaryocyte": {
-      "Part 2 model": 0.3305,
+      "Part 2 model": 0.2712,
       "with per-sample correction": 0.5254
     },
     "Natural killer cell": {
-      "Part 2 model": 0.7044,
-      "with per-sample correction": 0.8191
+      "Part 2 model": 0.4136,
+      "with per-sample correction": 0.7819
     }
   },
   "B_correction_checks": {
     "80% of monocytes removed": {
-      "Part 2 model": 0.7668,
-      "with per-sample correction": 0.8356
+      "Part 2 model": 0.6917,
+      "with per-sample correction": 0.8413
     },
     "80% of T cells removed": {
-      "Part 2 model": 0.5921,
-      "with per-sample correction": 0.858
+      "Part 2 model": 0.4938,
+      "with per-sample correction": 0.8505
     },
     "200 random cells (5 draws, mean)": {
       "Part 2 model": null,
-      "with per-sample correction": 0.8709
+      "with per-sample correction": 0.8699
     },
     "500 random cells (5 draws, mean)": {
       "Part 2 model": null,
-      "with per-sample correction": 0.8794
+      "with per-sample correction": 0.8777
     },
     "1000 random cells (5 draws, mean)": {
       "Part 2 model": null,
-      "with per-sample correction": 0.8822
+      "with per-sample correction": 0.8807
     }
   },
   "B_self_training_lupus": {
-    "Part 2 model": 0.6846498216860156,
-    "self-training": 0.6873814401699674
+    "Part 2 model": 0.6171940207906518,
+    "self-training": 0.6142347674330374
   },
   "B_unknown_rules": {
     "7 technologies (Ding) / one cut-off": {
-      "set aside": 0.266,
-      "accuracy on cells kept": 0.9115,
-      "unseen pDCs flagged": 0.9024
+      "set aside": 0.2553,
+      "accuracy on cells kept": 0.8681,
+      "unseen pDCs flagged": 0.8598
     },
     "7 technologies (Ding) / one cut-off per type": {
-      "set aside": 0.2647,
-      "accuracy on cells kept": 0.894,
-      "unseen pDCs flagged": 0.8293
+      "set aside": 0.2528,
+      "accuracy on cells kept": 0.8496,
+      "unseen pDCs flagged": 0.7622
     },
     "lupus patients (Kang) / one cut-off": {
-      "set aside": 0.4837,
-      "accuracy on cells kept": 0.8758,
-      "unseen pDCs flagged": 0.9167
+      "set aside": 0.4912,
+      "accuracy on cells kept": 0.8282,
+      "unseen pDCs flagged": 0.8788
     },
     "lupus patients (Kang) / one cut-off per type": {
-      "set aside": 0.4877,
-      "accuracy on cells kept": 0.8565,
-      "unseen pDCs flagged": 0.8258
+      "set aside": 0.4815,
+      "accuracy on cells kept": 0.8018,
+      "unseen pDCs flagged": 0.7803
     },
     "protein labels (Hao) / one cut-off": {
-      "set aside": 0.1552,
-      "accuracy on cells kept": 0.9454,
-      "unseen pDCs flagged": 0.6797
+      "set aside": 0.1369,
+      "accuracy on cells kept": 0.9343,
+      "unseen pDCs flagged": 0.6992
     },
     "protein labels (Hao) / one cut-off per type": {
-      "set aside": 0.1593,
-      "accuracy on cells kept": 0.9347,
-      "unseen pDCs flagged": 0.3789
+      "set aside": 0.1488,
+      "accuracy on cells kept": 0.9246,
+      "unseen pDCs flagged": 0.3555
     }
   },
   "B_final_model": {
-    "threshold": 0.9147961735725403,
+    "threshold": 0.9168319148491575,
     "agreement_saved_vs_memory": 1.0,
     "tests": {
       "7 technologies (Ding)": {
-        "accuracy": 0.8277238648534614,
-        "set aside as Unknown": 0.3335821622147934,
-        "accuracy on cells kept": 0.9278235036283057,
+        "accuracy": 0.8297361331991822,
+        "set aside as Unknown": 0.332381292395573,
+        "accuracy on cells kept": 0.928099173553719,
         "unseen pDCs called Unknown": 0.8536585365853658,
         "per technology": {
-          "10x Chromium (v2)": 0.9517,
-          "10x Chromium (v2) A": 0.8645,
-          "10x Chromium (v2) B": 0.8271,
-          "10x Chromium (v3)": 0.8625,
-          "CEL-Seq2": 0.7871,
-          "Drop-seq": 0.8333,
-          "Seq-Well": 0.6731,
-          "Smart-seq2": 0.8346,
-          "inDrops": 0.8144
+          "10x Chromium (v2)": 0.9523,
+          "10x Chromium (v2) A": 0.8667,
+          "10x Chromium (v2) B": 0.8287,
+          "10x Chromium (v3)": 0.8653,
+          "CEL-Seq2": 0.7947,
+          "Drop-seq": 0.8362,
+          "Seq-Well": 0.676,
+          "Smart-seq2": 0.8365,
+          "inDrops": 0.815
         }
       },
       "lupus patients (Kang)": {
-        "accuracy": 0.8836027012671674,
-        "set aside as Unknown": 0.4985203733211928,
-        "accuracy on cells kept": 0.9723104857013164,
-        "unseen pDCs called Unknown": 0.8636363636363636
+        "accuracy": 0.8807952044919949,
+        "set aside as Unknown": 0.5043630017452007,
+        "accuracy on cells kept": 0.9733619105939988,
+        "unseen pDCs called Unknown": 0.8787878787878788
       },
       "protein labels (Hao)": {
-        "accuracy": 0.8976477930574386,
-        "set aside as Unknown": 0.14636193427593777,
-        "accuracy on cells kept": 0.9377552563908638,
-        "unseen pDCs called Unknown": 0.86328125
+        "accuracy": 0.8972389007252459,
+        "set aside as Unknown": 0.14814814814814814,
+        "accuracy on cells kept": 0.9373215774448627,
+        "unseen pDCs called Unknown": 0.87890625
       }
     }
   },
   "C_monocytes": {
     "called_CD16_by_condition": {
-      "CTRL": 0.3801,
-      "STIM": 0.4886
+      "CTRL": 0.2063,
+      "STIM": 0.3866
     },
     "top_genes": {
       "LYZ": {
-        "push towards CD16+": 1.0529999732971191,
-        "training CD14+ monocytes": 4.965000152587891,
-        "patients' CD14+ monocytes": 2.5439999103546143,
-        "training CD16+ monocytes": 2.503999948501587
+        "push towards CD16+": 1.063,
+        "training CD14+ monocytes": 4.965,
+        "patients' CD14+ monocytes": 2.544,
+        "training CD16+ monocytes": 2.504
       },
       "FOS": {
-        "push towards CD16+": 0.9330000281333923,
-        "training CD14+ monocytes": 4.298999786376953,
-        "patients' CD14+ monocytes": 0.34200000762939453,
-        "training CD16+ monocytes": 3.1489999294281006
-      },
-      "DUSP1": {
-        "push towards CD16+": 0.7149999737739563,
-        "training CD14+ monocytes": 3.561000108718872,
-        "patients' CD14+ monocytes": 0.9449999928474426,
-        "training CD16+ monocytes": 2.944000005722046
+        "push towards CD16+": 0.929,
+        "training CD14+ monocytes": 4.299,
+        "patients' CD14+ monocytes": 0.342,
+        "training CD16+ monocytes": 3.149
       },
       "ISG15": {
-        "push towards CD16+": 0.7089999914169312,
-        "training CD14+ monocytes": 0.3330000042915344,
-        "patients' CD14+ monocytes": 3.3570001125335693,
-        "training CD16+ monocytes": 0.7239999771118164
+        "push towards CD16+": 0.714,
+        "training CD14+ monocytes": 0.333,
+        "patients' CD14+ monocytes": 3.357,
+        "training CD16+ monocytes": 0.724
+      },
+      "DUSP1": {
+        "push towards CD16+": 0.711,
+        "training CD14+ monocytes": 3.561,
+        "patients' CD14+ monocytes": 0.945,
+        "training CD16+ monocytes": 2.944
       },
       "FCGR3A": {
-        "push towards CD16+": 0.5929999947547913,
-        "training CD14+ monocytes": 0.11900000274181366,
-        "patients' CD14+ monocytes": 0.828000009059906,
-        "training CD16+ monocytes": 2.944000005722046
+        "push towards CD16+": 0.598,
+        "training CD14+ monocytes": 0.119,
+        "patients' CD14+ monocytes": 0.828,
+        "training CD16+ monocytes": 2.944
       },
       "TIMP1": {
-        "push towards CD16+": 0.5249999761581421,
-        "training CD14+ monocytes": 0.9589999914169312,
-        "patients' CD14+ monocytes": 4.244999885559082,
-        "training CD16+ monocytes": 1.312999963760376
+        "push towards CD16+": 0.516,
+        "training CD14+ monocytes": 0.959,
+        "patients' CD14+ monocytes": 4.245,
+        "training CD16+ monocytes": 1.313
       },
       "S100A12": {
-        "push towards CD16+": 0.4790000021457672,
-        "training CD14+ monocytes": 2.933000087738037,
-        "patients' CD14+ monocytes": 0.40799999237060547,
-        "training CD16+ monocytes": 0.23399999737739563
+        "push towards CD16+": 0.483,
+        "training CD14+ monocytes": 2.933,
+        "patients' CD14+ monocytes": 0.408,
+        "training CD16+ monocytes": 0.234
       },
       "IFITM3": {
-        "push towards CD16+": 0.4740000069141388,
-        "training CD14+ monocytes": 0.3449999988079071,
-        "patients' CD14+ monocytes": 2.2720000743865967,
-        "training CD16+ monocytes": 1.2059999704360962
+        "push towards CD16+": 0.466,
+        "training CD14+ monocytes": 0.345,
+        "patients' CD14+ monocytes": 2.272,
+        "training CD16+ monocytes": 1.206
       },
       "S100A9": {
-        "push towards CD16+": 0.43799999356269836,
-        "training CD14+ monocytes": 5.28000020980835,
-        "patients' CD14+ monocytes": 2.01200008392334,
-        "training CD16+ monocytes": 2.390000104904175
+        "push towards CD16+": 0.427,
+        "training CD14+ monocytes": 5.28,
+        "patients' CD14+ monocytes": 2.012,
+        "training CD16+ monocytes": 2.39
       },
       "ZFP36L1": {
-        "push towards CD16+": 0.4129999876022339,
-        "training CD14+ monocytes": 1.6690000295639038,
-        "patients' CD14+ monocytes": 0.40400001406669617,
-        "training CD16+ monocytes": 0.7200000286102295
+        "push towards CD16+": 0.417,
+        "training CD14+ monocytes": 1.669,
+        "patients' CD14+ monocytes": 0.404,
+        "training CD16+ monocytes": 0.72
       },
       "LGALS2": {
-        "push towards CD16+": 0.36899998784065247,
-        "training CD14+ monocytes": 1.343999981880188,
-        "patients' CD14+ monocytes": 0.32899999618530273,
-        "training CD16+ monocytes": 0.2280000001192093
+        "push towards CD16+": 0.37,
+        "training CD14+ monocytes": 1.344,
+        "patients' CD14+ monocytes": 0.329,
+        "training CD16+ monocytes": 0.228
       },
-      "MS4A6A": {
-        "push towards CD16+": 0.3630000054836273,
-        "training CD14+ monocytes": 2.013000011444092,
-        "patients' CD14+ monocytes": 0.7950000166893005,
-        "training CD16+ monocytes": 0.3790000081062317
+      "CPVL": {
+        "push towards CD16+": 0.363,
+        "training CD14+ monocytes": 1.652,
+        "patients' CD14+ monocytes": 0.376,
+        "training CD16+ monocytes": 1.157
       }
     },
     "CD14_monocyte_accuracy": {
-      "Part 2 model": 0.4204,
-      "with per-sample correction": 0.92
+      "Part 2 model": 0.3425,
+      "with per-sample correction": 0.9094
     }
   }
 }

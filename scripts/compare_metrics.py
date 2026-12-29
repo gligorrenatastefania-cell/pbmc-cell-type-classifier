@@ -24,7 +24,7 @@ def main():
     ap.add_argument("committed")
     ap.add_argument("fresh")
     ap.add_argument("--tol", type=float, default=0.02)
-    ap.add_argument("--loose-key", default="CellTypist + voting,scANVI,B_correction_lupus_per_type",
+    ap.add_argument("--loose-key", default="CellTypist + voting,scANVI",
                     help="comma-separated substrings of keys that get --loose-tol")
     ap.add_argument("--loose-tol", type=float, default=0.05)
     a = ap.parse_args()

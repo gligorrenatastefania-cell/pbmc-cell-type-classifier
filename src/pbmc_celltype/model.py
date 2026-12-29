@@ -19,14 +19,13 @@ def feature_matrix(adata: ad.AnnData, genes: list[str]) -> sp.csr_matrix:
     genes, then log1p, then keeps the requested columns.
     """
     x = adata.X if sp.issparse(adata.X) else sp.csr_matrix(adata.X)
-    x = x.astype(np.float32)
+    x = x.astype(np.float64)  # float32 made training stop early, at a point that varied by processor
     totals = np.asarray(x.sum(axis=1)).ravel()
     totals[totals == 0] = 1
     x = sp.diags(1e4 / totals) @ x
     x.data = np.log1p(x.data)
     x = sp.csr_matrix(x)
     index = pd.Index(adata.var_names)
-    out = sp.lil_matrix((adata.n_obs, len(genes)), dtype=np.float32)
     pos = index.get_indexer(genes)
     present = np.where(pos >= 0)[0]
     out = sp.csr_matrix(x[:, pos[present]])
@@ -35,7 +34,9 @@ def feature_matrix(adata: ad.AnnData, genes: list[str]) -> sp.csr_matrix:
 
 
 def make_classifier(C: float = 0.1) -> LogisticRegression:
-    return LogisticRegression(C=C, max_iter=3000, class_weight="balanced", random_state=SEED)
+    # The tight tolerance makes the fit reach its unique optimum, so results do not
+    # depend on the computer.
+    return LogisticRegression(C=C, tol=1e-6, max_iter=3000, class_weight="balanced", random_state=SEED)
 
 
 def select_genes(train_counts: ad.AnnData, test_gene_names: list[str], n_top: int = 2000) -> list[str]:
