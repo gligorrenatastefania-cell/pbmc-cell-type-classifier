@@ -5,6 +5,11 @@ scoring were frozen (b7fa146) before the test cohorts were opened. All numbers:
 [development.json](../results/robust/development.json), [final_test.json](../results/robust/final_test.json), one row per person in
 [final_test.people.csv](../results/robust/final_test.people.csv).
 
+> **Corrected on 2026-12-30.** (1) With all T cells as one type, "Other T cell" was wrongly counted as an error. Corrected, the advantage over SingleR is **+1.2 (0.7 to 1.8), not +4.0**, and
+> over CellTypist +1.9 (1.2 to 2.7), not +2.1. (2) Four malaria volunteers gave both a healthy and an ill sample. Taking that into account, the drop in patients is -3.8 (-6.3 to -1.0) for the new model,
+> but three of these four show almost no drop within the same person, so "no model is robust" is **less certain** than written below. (3) Judged by receptors, the general advantage
+> [was not confirmed](receptor_validation_results.md). Numbers: [earlier_test_corrected.json](../results/receptors/earlier_test_corrected.json).
+
 ## In short
 
 * In patients with diseases it never saw (32 with sepsis, 32 with acute infections), the new model names cells better than v0.5.2,
@@ -30,7 +35,7 @@ Balanced accuracy: share right within each cell type, averaged over types, then 
 One infection patient had too few named cells to be scored. The advantage is positive in both cohorts and in all seven infections.
 
 **With all T cells as one type**, the fairer comparison for v0.5.2, the advantage shrinks but holds: +2.9 over v0.5.2 (2.3 to 3.6), +2.1 over CellTypist
-(1.3 to 2.8), +2.9 over CellTypist with voting (2.0 to 3.8), +4.0 over SingleR (3.2 to 4.9). About half or more of the gain is therefore about telling CD4+ from CD8+ T cells.
+(1.3 to 2.8), +2.9 over CellTypist with voting (2.0 to 3.8), +4.0 over SingleR (3.2 to 4.9). *(Corrected: +1.9 over CellTypist, +1.2 over SingleR; see the note at the top.)* About half or more of the gain is therefore about telling CD4+ from CD8+ T cells.
 
 **Stable against ordinary genes**: +0.4 points on 7 types, +0.1 (-0.1 to +0.3) with T cells as one. The second condition fails, so by the fixed rule
 stable genes are **not** shown to help. In a full repeat even the first difference vanished (section 5). The one practical plus: 1,000 genes instead of 2,000 for the same accuracy.
@@ -108,7 +113,7 @@ That describes the *test*, not the method. **The method itself is not new, and n
 
 ## 7. Reasonable next steps
 
-1. Test the "same rules" doubt: judge by something neither rules nor models use, such as T- and B-cell receptor sequences.
+1. Test the "same rules" doubt: judge by something neither rules nor models use, such as T- and B-cell receptor sequences. *(Done: [results](receptor_validation_results.md).)*
 2. Look at why accuracy drops in patients: activated cells, sample quality or protein signal.
 3. Add platelets, red cells, progenitors and dividing cells before offering the model as a tool.
 4. Any further model needs a **new** final test: sepsis and infections are now used.

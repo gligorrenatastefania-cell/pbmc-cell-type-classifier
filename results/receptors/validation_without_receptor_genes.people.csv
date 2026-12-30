@@ -1,0 +1,499 @@
+cohort,person,class,model,share right,measure
+Myeloma,Myeloma|M01,B cell,stable-gene model,0.26087,E1
+Myeloma,Myeloma|M01,B cell,all-gene model,0.26708,E1
+Myeloma,Myeloma|M01,B cell,v0.5.2,0.09938,E1
+Myeloma,Myeloma|M01,B cell,CellTypist,0.90062,E1
+Myeloma,Myeloma|M01,B cell,"CellTypist, voting",0.93789,E1
+Myeloma,Myeloma|M01,B cell,SingleR,0.85714,E1
+Myeloma,Myeloma|M01,T cell,stable-gene model,0.90379,E1
+Myeloma,Myeloma|M01,T cell,all-gene model,0.89796,E1
+Myeloma,Myeloma|M01,T cell,v0.5.2,0.89504,E1
+Myeloma,Myeloma|M01,T cell,CellTypist,0.87464,E1
+Myeloma,Myeloma|M01,T cell,"CellTypist, voting",0.86006,E1
+Myeloma,Myeloma|M01,T cell,SingleR,0.87755,E1
+Myeloma,Myeloma|M06,B cell,stable-gene model,0.01149,E1
+Myeloma,Myeloma|M06,B cell,all-gene model,0.01149,E1
+Myeloma,Myeloma|M06,B cell,v0.5.2,0.01149,E1
+Myeloma,Myeloma|M06,B cell,CellTypist,0.02299,E1
+Myeloma,Myeloma|M06,B cell,"CellTypist, voting",0.02299,E1
+Myeloma,Myeloma|M06,B cell,SingleR,0.02299,E1
+Myeloma,Myeloma|M06,T cell,stable-gene model,0.85806,E1
+Myeloma,Myeloma|M06,T cell,all-gene model,0.85806,E1
+Myeloma,Myeloma|M06,T cell,v0.5.2,0.86452,E1
+Myeloma,Myeloma|M06,T cell,CellTypist,0.70323,E1
+Myeloma,Myeloma|M06,T cell,"CellTypist, voting",0.73548,E1
+Myeloma,Myeloma|M06,T cell,SingleR,0.83871,E1
+Myeloma,Myeloma|M07,B cell,stable-gene model,0.93812,E1
+Myeloma,Myeloma|M07,B cell,all-gene model,0.92615,E1
+Myeloma,Myeloma|M07,B cell,v0.5.2,0.92415,E1
+Myeloma,Myeloma|M07,B cell,CellTypist,0.92016,E1
+Myeloma,Myeloma|M07,B cell,"CellTypist, voting",0.96008,E1
+Myeloma,Myeloma|M07,B cell,SingleR,0.94611,E1
+Myeloma,Myeloma|M07,T cell,stable-gene model,0.96512,E1
+Myeloma,Myeloma|M07,T cell,all-gene model,0.96512,E1
+Myeloma,Myeloma|M07,T cell,v0.5.2,0.96279,E1
+Myeloma,Myeloma|M07,T cell,CellTypist,0.95465,E1
+Myeloma,Myeloma|M07,T cell,"CellTypist, voting",0.96279,E1
+Myeloma,Myeloma|M07,T cell,SingleR,0.97326,E1
+Myeloma,Myeloma|M08,B cell,stable-gene model,0.97297,E1
+Myeloma,Myeloma|M08,B cell,all-gene model,0.97297,E1
+Myeloma,Myeloma|M08,B cell,v0.5.2,0.98649,E1
+Myeloma,Myeloma|M08,B cell,CellTypist,0.97297,E1
+Myeloma,Myeloma|M08,B cell,"CellTypist, voting",0.98649,E1
+Myeloma,Myeloma|M08,B cell,SingleR,0.97297,E1
+Myeloma,Myeloma|M08,T cell,stable-gene model,0.99301,E1
+Myeloma,Myeloma|M08,T cell,all-gene model,0.98601,E1
+Myeloma,Myeloma|M08,T cell,v0.5.2,0.99301,E1
+Myeloma,Myeloma|M08,T cell,CellTypist,0.98601,E1
+Myeloma,Myeloma|M08,T cell,"CellTypist, voting",0.98368,E1
+Myeloma,Myeloma|M08,T cell,SingleR,0.98834,E1
+Myeloma,Myeloma|M09,B cell,stable-gene model,0.92655,E1
+Myeloma,Myeloma|M09,B cell,all-gene model,0.92655,E1
+Myeloma,Myeloma|M09,B cell,v0.5.2,0.9209,E1
+Myeloma,Myeloma|M09,B cell,CellTypist,0.9096,E1
+Myeloma,Myeloma|M09,B cell,"CellTypist, voting",0.9774,E1
+Myeloma,Myeloma|M09,B cell,SingleR,0.9435,E1
+Myeloma,Myeloma|M09,T cell,stable-gene model,0.95018,E1
+Myeloma,Myeloma|M09,T cell,all-gene model,0.94807,E1
+Myeloma,Myeloma|M09,T cell,v0.5.2,0.96561,E1
+Myeloma,Myeloma|M09,T cell,CellTypist,0.95579,E1
+Myeloma,Myeloma|M09,T cell,"CellTypist, voting",0.95719,E1
+Myeloma,Myeloma|M09,T cell,SingleR,0.9586,E1
+Myeloma,Myeloma|M10,B cell,stable-gene model,0.90385,E1
+Myeloma,Myeloma|M10,B cell,all-gene model,0.90385,E1
+Myeloma,Myeloma|M10,B cell,v0.5.2,0.92308,E1
+Myeloma,Myeloma|M10,B cell,CellTypist,0.92308,E1
+Myeloma,Myeloma|M10,B cell,"CellTypist, voting",0.96154,E1
+Myeloma,Myeloma|M10,B cell,SingleR,0.92308,E1
+Myeloma,Myeloma|M10,T cell,stable-gene model,0.96815,E1
+Myeloma,Myeloma|M10,T cell,all-gene model,0.97452,E1
+Myeloma,Myeloma|M10,T cell,v0.5.2,0.98089,E1
+Myeloma,Myeloma|M10,T cell,CellTypist,0.96178,E1
+Myeloma,Myeloma|M10,T cell,"CellTypist, voting",0.94268,E1
+Myeloma,Myeloma|M10,T cell,SingleR,0.97452,E1
+Myeloma,Myeloma|M11,B cell,stable-gene model,0.94406,E1
+Myeloma,Myeloma|M11,B cell,all-gene model,0.93706,E1
+Myeloma,Myeloma|M11,B cell,v0.5.2,0.90909,E1
+Myeloma,Myeloma|M11,B cell,CellTypist,0.90909,E1
+Myeloma,Myeloma|M11,B cell,"CellTypist, voting",0.98601,E1
+Myeloma,Myeloma|M11,B cell,SingleR,0.96503,E1
+Myeloma,Myeloma|M11,T cell,stable-gene model,0.93472,E1
+Myeloma,Myeloma|M11,T cell,all-gene model,0.93472,E1
+Myeloma,Myeloma|M11,T cell,v0.5.2,0.94362,E1
+Myeloma,Myeloma|M11,T cell,CellTypist,0.90208,E1
+Myeloma,Myeloma|M11,T cell,"CellTypist, voting",0.89021,E1
+Myeloma,Myeloma|M11,T cell,SingleR,0.90504,E1
+Myeloma,Myeloma|M12,B cell,stable-gene model,0.68293,E1
+Myeloma,Myeloma|M12,B cell,all-gene model,0.68293,E1
+Myeloma,Myeloma|M12,B cell,v0.5.2,0.58537,E1
+Myeloma,Myeloma|M12,B cell,CellTypist,0.82927,E1
+Myeloma,Myeloma|M12,B cell,"CellTypist, voting",0.97561,E1
+Myeloma,Myeloma|M12,B cell,SingleR,0.80488,E1
+Myeloma,Myeloma|M12,T cell,stable-gene model,0.92237,E1
+Myeloma,Myeloma|M12,T cell,all-gene model,0.92378,E1
+Myeloma,Myeloma|M12,T cell,v0.5.2,0.92943,E1
+Myeloma,Myeloma|M12,T cell,CellTypist,0.90967,E1
+Myeloma,Myeloma|M12,T cell,"CellTypist, voting",0.89697,E1
+Myeloma,Myeloma|M12,T cell,SingleR,0.92167,E1
+Myeloma,Myeloma|M13,B cell,stable-gene model,0.83871,E1
+Myeloma,Myeloma|M13,B cell,all-gene model,0.81935,E1
+Myeloma,Myeloma|M13,B cell,v0.5.2,0.80645,E1
+Myeloma,Myeloma|M13,B cell,CellTypist,0.83871,E1
+Myeloma,Myeloma|M13,B cell,"CellTypist, voting",0.96129,E1
+Myeloma,Myeloma|M13,B cell,SingleR,0.89677,E1
+Myeloma,Myeloma|M13,T cell,stable-gene model,0.95172,E1
+Myeloma,Myeloma|M13,T cell,all-gene model,0.95,E1
+Myeloma,Myeloma|M13,T cell,v0.5.2,0.95431,E1
+Myeloma,Myeloma|M13,T cell,CellTypist,0.94569,E1
+Myeloma,Myeloma|M13,T cell,"CellTypist, voting",0.93621,E1
+Myeloma,Myeloma|M13,T cell,SingleR,0.93879,E1
+Myeloma,Myeloma|M14,B cell,stable-gene model,1.0,E1
+Myeloma,Myeloma|M14,B cell,all-gene model,1.0,E1
+Myeloma,Myeloma|M14,B cell,v0.5.2,0.96078,E1
+Myeloma,Myeloma|M14,B cell,CellTypist,0.92157,E1
+Myeloma,Myeloma|M14,B cell,"CellTypist, voting",1.0,E1
+Myeloma,Myeloma|M14,B cell,SingleR,1.0,E1
+Myeloma,Myeloma|M14,T cell,stable-gene model,0.95307,E1
+Myeloma,Myeloma|M14,T cell,all-gene model,0.95487,E1
+Myeloma,Myeloma|M14,T cell,v0.5.2,0.95217,E1
+Myeloma,Myeloma|M14,T cell,CellTypist,0.93773,E1
+Myeloma,Myeloma|M14,T cell,"CellTypist, voting",0.92058,E1
+Myeloma,Myeloma|M14,T cell,SingleR,0.94495,E1
+Oesophageal cancer,Oesophageal cancer|O01,B cell,stable-gene model,0.93333,E1
+Oesophageal cancer,Oesophageal cancer|O01,B cell,all-gene model,0.92,E1
+Oesophageal cancer,Oesophageal cancer|O01,B cell,v0.5.2,0.94667,E1
+Oesophageal cancer,Oesophageal cancer|O01,B cell,CellTypist,0.97333,E1
+Oesophageal cancer,Oesophageal cancer|O01,B cell,"CellTypist, voting",0.97333,E1
+Oesophageal cancer,Oesophageal cancer|O01,B cell,SingleR,0.93333,E1
+Oesophageal cancer,Oesophageal cancer|O01,T cell,stable-gene model,1.0,E1
+Oesophageal cancer,Oesophageal cancer|O01,T cell,all-gene model,0.98,E1
+Oesophageal cancer,Oesophageal cancer|O01,T cell,v0.5.2,1.0,E1
+Oesophageal cancer,Oesophageal cancer|O01,T cell,CellTypist,0.96,E1
+Oesophageal cancer,Oesophageal cancer|O01,T cell,"CellTypist, voting",0.96,E1
+Oesophageal cancer,Oesophageal cancer|O01,T cell,SingleR,1.0,E1
+Oesophageal cancer,Oesophageal cancer|O02,B cell,stable-gene model,1.0,E1
+Oesophageal cancer,Oesophageal cancer|O02,B cell,all-gene model,0.96429,E1
+Oesophageal cancer,Oesophageal cancer|O02,B cell,v0.5.2,0.92857,E1
+Oesophageal cancer,Oesophageal cancer|O02,B cell,CellTypist,1.0,E1
+Oesophageal cancer,Oesophageal cancer|O02,B cell,"CellTypist, voting",1.0,E1
+Oesophageal cancer,Oesophageal cancer|O02,B cell,SingleR,1.0,E1
+Oesophageal cancer,Oesophageal cancer|O02,T cell,stable-gene model,0.95455,E1
+Oesophageal cancer,Oesophageal cancer|O02,T cell,all-gene model,0.95455,E1
+Oesophageal cancer,Oesophageal cancer|O02,T cell,v0.5.2,0.95455,E1
+Oesophageal cancer,Oesophageal cancer|O02,T cell,CellTypist,0.95455,E1
+Oesophageal cancer,Oesophageal cancer|O02,T cell,"CellTypist, voting",0.90909,E1
+Oesophageal cancer,Oesophageal cancer|O02,T cell,SingleR,0.95455,E1
+Oesophageal cancer,Oesophageal cancer|O03,B cell,stable-gene model,0.8972,E1
+Oesophageal cancer,Oesophageal cancer|O03,B cell,all-gene model,0.88785,E1
+Oesophageal cancer,Oesophageal cancer|O03,B cell,v0.5.2,0.7757,E1
+Oesophageal cancer,Oesophageal cancer|O03,B cell,CellTypist,0.96262,E1
+Oesophageal cancer,Oesophageal cancer|O03,B cell,"CellTypist, voting",0.95327,E1
+Oesophageal cancer,Oesophageal cancer|O03,B cell,SingleR,0.96262,E1
+Oesophageal cancer,Oesophageal cancer|O03,T cell,stable-gene model,0.97403,E1
+Oesophageal cancer,Oesophageal cancer|O03,T cell,all-gene model,0.97403,E1
+Oesophageal cancer,Oesophageal cancer|O03,T cell,v0.5.2,0.96104,E1
+Oesophageal cancer,Oesophageal cancer|O03,T cell,CellTypist,0.87013,E1
+Oesophageal cancer,Oesophageal cancer|O03,T cell,"CellTypist, voting",0.84416,E1
+Oesophageal cancer,Oesophageal cancer|O03,T cell,SingleR,0.94805,E1
+Oesophageal cancer,Oesophageal cancer|O04,B cell,stable-gene model,0.86713,E1
+Oesophageal cancer,Oesophageal cancer|O04,B cell,all-gene model,0.88112,E1
+Oesophageal cancer,Oesophageal cancer|O04,B cell,v0.5.2,0.88112,E1
+Oesophageal cancer,Oesophageal cancer|O04,B cell,CellTypist,0.87413,E1
+Oesophageal cancer,Oesophageal cancer|O04,B cell,"CellTypist, voting",0.88112,E1
+Oesophageal cancer,Oesophageal cancer|O04,B cell,SingleR,0.87413,E1
+Oesophageal cancer,Oesophageal cancer|O04,T cell,stable-gene model,1.0,E1
+Oesophageal cancer,Oesophageal cancer|O04,T cell,all-gene model,1.0,E1
+Oesophageal cancer,Oesophageal cancer|O04,T cell,v0.5.2,0.97872,E1
+Oesophageal cancer,Oesophageal cancer|O04,T cell,CellTypist,0.93617,E1
+Oesophageal cancer,Oesophageal cancer|O04,T cell,"CellTypist, voting",0.93617,E1
+Oesophageal cancer,Oesophageal cancer|O04,T cell,SingleR,1.0,E1
+Oesophageal cancer,Oesophageal cancer|O05,B cell,stable-gene model,0.96552,E1
+Oesophageal cancer,Oesophageal cancer|O05,B cell,all-gene model,0.96552,E1
+Oesophageal cancer,Oesophageal cancer|O05,B cell,v0.5.2,0.96552,E1
+Oesophageal cancer,Oesophageal cancer|O05,B cell,CellTypist,1.0,E1
+Oesophageal cancer,Oesophageal cancer|O05,B cell,"CellTypist, voting",0.93103,E1
+Oesophageal cancer,Oesophageal cancer|O05,B cell,SingleR,1.0,E1
+Oesophageal cancer,Oesophageal cancer|O05,T cell,stable-gene model,0.98507,E1
+Oesophageal cancer,Oesophageal cancer|O05,T cell,all-gene model,0.98507,E1
+Oesophageal cancer,Oesophageal cancer|O05,T cell,v0.5.2,0.97015,E1
+Oesophageal cancer,Oesophageal cancer|O05,T cell,CellTypist,0.9403,E1
+Oesophageal cancer,Oesophageal cancer|O05,T cell,"CellTypist, voting",0.9403,E1
+Oesophageal cancer,Oesophageal cancer|O05,T cell,SingleR,0.98507,E1
+Oesophageal cancer,Oesophageal cancer|O06,B cell,stable-gene model,0.89143,E1
+Oesophageal cancer,Oesophageal cancer|O06,B cell,all-gene model,0.88,E1
+Oesophageal cancer,Oesophageal cancer|O06,B cell,v0.5.2,0.86857,E1
+Oesophageal cancer,Oesophageal cancer|O06,B cell,CellTypist,0.89714,E1
+Oesophageal cancer,Oesophageal cancer|O06,B cell,"CellTypist, voting",0.90857,E1
+Oesophageal cancer,Oesophageal cancer|O06,B cell,SingleR,0.90286,E1
+Oesophageal cancer,Oesophageal cancer|O06,T cell,stable-gene model,1.0,E1
+Oesophageal cancer,Oesophageal cancer|O06,T cell,all-gene model,0.98913,E1
+Oesophageal cancer,Oesophageal cancer|O06,T cell,v0.5.2,0.96739,E1
+Oesophageal cancer,Oesophageal cancer|O06,T cell,CellTypist,0.97826,E1
+Oesophageal cancer,Oesophageal cancer|O06,T cell,"CellTypist, voting",0.93478,E1
+Oesophageal cancer,Oesophageal cancer|O06,T cell,SingleR,0.98913,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P02,B cell,stable-gene model,0.99522,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P02,B cell,all-gene model,0.99553,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P02,B cell,v0.5.2,0.99362,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P02,B cell,CellTypist,0.99171,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P02,B cell,"CellTypist, voting",0.99426,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P02,B cell,SingleR,0.99809,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P02,T cell,stable-gene model,0.98305,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P02,T cell,all-gene model,0.98305,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P02,T cell,v0.5.2,0.98305,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P02,T cell,CellTypist,0.97458,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P02,T cell,"CellTypist, voting",0.97458,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P02,T cell,SingleR,0.98305,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P03,B cell,stable-gene model,,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P03,B cell,all-gene model,,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P03,B cell,v0.5.2,,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P03,B cell,CellTypist,,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P03,B cell,"CellTypist, voting",,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P03,B cell,SingleR,,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P03,T cell,stable-gene model,0.9,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P03,T cell,all-gene model,0.95,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P03,T cell,v0.5.2,0.95,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P03,T cell,CellTypist,0.9,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P03,T cell,"CellTypist, voting",0.95,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P03,T cell,SingleR,0.95,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P04,T cell,stable-gene model,0.99338,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P04,T cell,all-gene model,1.0,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P04,T cell,v0.5.2,0.96689,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P04,T cell,CellTypist,0.92053,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P04,T cell,"CellTypist, voting",0.96026,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P04,T cell,SingleR,1.0,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P05,T cell,stable-gene model,,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P05,T cell,all-gene model,,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P05,T cell,v0.5.2,,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P05,T cell,CellTypist,,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P05,T cell,"CellTypist, voting",,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P05,T cell,SingleR,,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P06,B cell,stable-gene model,0.94545,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P06,B cell,all-gene model,0.97483,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P06,B cell,v0.5.2,0.94545,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P06,B cell,CellTypist,0.98322,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P06,B cell,"CellTypist, voting",0.98042,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P06,B cell,SingleR,0.99301,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P06,T cell,stable-gene model,0.99289,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P06,T cell,all-gene model,0.99526,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P06,T cell,v0.5.2,0.98341,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P06,T cell,CellTypist,0.96445,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P06,T cell,"CellTypist, voting",0.91943,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P06,T cell,SingleR,0.98341,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P07,B cell,stable-gene model,0.89655,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P07,B cell,all-gene model,0.93103,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P07,B cell,v0.5.2,0.82759,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P07,B cell,CellTypist,0.86207,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P07,B cell,"CellTypist, voting",0.89655,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P07,B cell,SingleR,0.93103,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P07,T cell,stable-gene model,0.97076,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P07,T cell,all-gene model,0.97076,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P07,T cell,v0.5.2,0.97661,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P07,T cell,CellTypist,0.94152,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P07,T cell,"CellTypist, voting",0.93567,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P07,T cell,SingleR,0.97661,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P08,T cell,stable-gene model,,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P08,T cell,all-gene model,,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P08,T cell,v0.5.2,,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P08,T cell,CellTypist,,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P08,T cell,"CellTypist, voting",,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P08,T cell,SingleR,,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P09,B cell,stable-gene model,,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P09,B cell,all-gene model,,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P09,B cell,v0.5.2,,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P09,B cell,CellTypist,,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P09,B cell,"CellTypist, voting",,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P09,B cell,SingleR,,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P09,T cell,stable-gene model,,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P09,T cell,all-gene model,,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P09,T cell,v0.5.2,,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P09,T cell,CellTypist,,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P09,T cell,"CellTypist, voting",,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P09,T cell,SingleR,,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P10,T cell,stable-gene model,,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P10,T cell,all-gene model,,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P10,T cell,v0.5.2,,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P10,T cell,CellTypist,,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P10,T cell,"CellTypist, voting",,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P10,T cell,SingleR,,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P11,B cell,stable-gene model,0.98969,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P11,B cell,all-gene model,0.98454,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P11,B cell,v0.5.2,0.96907,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P11,B cell,CellTypist,0.96907,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P11,B cell,"CellTypist, voting",0.97423,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P11,B cell,SingleR,0.98969,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P11,T cell,stable-gene model,0.98182,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P11,T cell,all-gene model,0.98182,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P11,T cell,v0.5.2,0.98182,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P11,T cell,CellTypist,0.97273,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P11,T cell,"CellTypist, voting",0.95455,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P11,T cell,SingleR,0.98182,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P12,B cell,stable-gene model,,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P12,B cell,all-gene model,,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P12,B cell,v0.5.2,,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P12,B cell,CellTypist,,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P12,B cell,"CellTypist, voting",,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P12,B cell,SingleR,,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P12,T cell,stable-gene model,0.91011,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P12,T cell,all-gene model,0.91011,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P12,T cell,v0.5.2,0.92135,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P12,T cell,CellTypist,0.88764,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P12,T cell,"CellTypist, voting",0.89888,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P12,T cell,SingleR,0.91011,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P13,B cell,stable-gene model,0.97403,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P13,B cell,all-gene model,0.98701,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P13,B cell,v0.5.2,0.92208,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P13,B cell,CellTypist,0.96104,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P13,B cell,"CellTypist, voting",1.0,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P13,B cell,SingleR,1.0,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P13,T cell,stable-gene model,0.98305,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P13,T cell,all-gene model,0.98305,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P13,T cell,v0.5.2,1.0,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P13,T cell,CellTypist,0.94915,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P13,T cell,"CellTypist, voting",0.94915,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P13,T cell,SingleR,0.94915,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P14,B cell,stable-gene model,0.95808,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P14,B cell,all-gene model,0.96407,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P14,B cell,v0.5.2,0.91018,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P14,B cell,CellTypist,0.97006,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P14,B cell,"CellTypist, voting",0.97006,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P14,B cell,SingleR,0.98204,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P14,T cell,stable-gene model,1.0,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P14,T cell,all-gene model,1.0,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P14,T cell,v0.5.2,1.0,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P14,T cell,CellTypist,0.99281,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P14,T cell,"CellTypist, voting",0.99281,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P14,T cell,SingleR,1.0,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P16,B cell,stable-gene model,1.0,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P16,B cell,all-gene model,1.0,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P16,B cell,v0.5.2,0.95699,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P16,B cell,CellTypist,0.97849,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P16,B cell,"CellTypist, voting",1.0,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P16,B cell,SingleR,1.0,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P16,T cell,stable-gene model,1.0,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P16,T cell,all-gene model,1.0,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P16,T cell,v0.5.2,1.0,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P16,T cell,CellTypist,1.0,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P16,T cell,"CellTypist, voting",1.0,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P16,T cell,SingleR,1.0,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P17,B cell,stable-gene model,0.98013,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P17,B cell,all-gene model,0.98896,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P17,B cell,v0.5.2,0.9713,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P17,B cell,CellTypist,0.99558,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P17,B cell,"CellTypist, voting",0.98896,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P17,B cell,SingleR,1.0,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P17,T cell,stable-gene model,0.99689,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P17,T cell,all-gene model,0.99626,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P17,T cell,v0.5.2,0.99689,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P17,T cell,CellTypist,0.9726,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P17,T cell,"CellTypist, voting",0.99004,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P17,T cell,SingleR,0.99377,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P18,B cell,stable-gene model,0.99095,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P18,B cell,all-gene model,0.99095,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P18,B cell,v0.5.2,0.9819,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P18,B cell,CellTypist,0.98869,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P18,B cell,"CellTypist, voting",0.98416,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P18,B cell,SingleR,0.99321,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P18,T cell,stable-gene model,0.99537,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P18,T cell,all-gene model,0.99537,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P18,T cell,v0.5.2,0.99421,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P18,T cell,CellTypist,0.98264,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P18,T cell,"CellTypist, voting",0.99074,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P18,T cell,SingleR,0.99537,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P19,B cell,stable-gene model,0.99117,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P19,B cell,all-gene model,0.99293,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P19,B cell,v0.5.2,0.98233,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P19,B cell,CellTypist,0.99117,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P19,B cell,"CellTypist, voting",0.98763,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P19,B cell,SingleR,0.99647,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P19,T cell,stable-gene model,0.99258,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P19,T cell,all-gene model,0.99135,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P19,T cell,v0.5.2,0.99011,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P19,T cell,CellTypist,0.97281,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P19,T cell,"CellTypist, voting",0.97528,E1
+RAG deficiency and healthy,RAG deficiency and healthy|P19,T cell,SingleR,0.99011,E1
+Myeloma,Myeloma|M01,CD8+ T cell,stable-gene model,0.95238,E2
+Myeloma,Myeloma|M01,CD8+ T cell,all-gene model,0.95238,E2
+Myeloma,Myeloma|M01,CD8+ T cell,v0.5.2,0.95238,E2
+Myeloma,Myeloma|M01,CD8+ T cell,CellTypist,0.85714,E2
+Myeloma,Myeloma|M01,CD8+ T cell,"CellTypist, voting",0.71429,E2
+Myeloma,Myeloma|M01,CD8+ T cell,SingleR,0.85714,E2
+Myeloma,Myeloma|M06,CD4+ T cell,stable-gene model,,E2
+Myeloma,Myeloma|M06,CD4+ T cell,all-gene model,,E2
+Myeloma,Myeloma|M06,CD4+ T cell,v0.5.2,,E2
+Myeloma,Myeloma|M06,CD4+ T cell,CellTypist,,E2
+Myeloma,Myeloma|M06,CD4+ T cell,"CellTypist, voting",,E2
+Myeloma,Myeloma|M06,CD4+ T cell,SingleR,,E2
+Myeloma,Myeloma|M06,CD8+ T cell,stable-gene model,0.91489,E2
+Myeloma,Myeloma|M06,CD8+ T cell,all-gene model,0.91489,E2
+Myeloma,Myeloma|M06,CD8+ T cell,v0.5.2,0.91489,E2
+Myeloma,Myeloma|M06,CD8+ T cell,CellTypist,0.87234,E2
+Myeloma,Myeloma|M06,CD8+ T cell,"CellTypist, voting",0.85106,E2
+Myeloma,Myeloma|M06,CD8+ T cell,SingleR,0.6383,E2
+Myeloma,Myeloma|M07,CD4+ T cell,stable-gene model,,E2
+Myeloma,Myeloma|M07,CD4+ T cell,all-gene model,,E2
+Myeloma,Myeloma|M07,CD4+ T cell,v0.5.2,,E2
+Myeloma,Myeloma|M07,CD4+ T cell,CellTypist,,E2
+Myeloma,Myeloma|M07,CD4+ T cell,"CellTypist, voting",,E2
+Myeloma,Myeloma|M07,CD4+ T cell,SingleR,,E2
+Myeloma,Myeloma|M07,CD8+ T cell,stable-gene model,0.96057,E2
+Myeloma,Myeloma|M07,CD8+ T cell,all-gene model,0.94624,E2
+Myeloma,Myeloma|M07,CD8+ T cell,v0.5.2,0.96416,E2
+Myeloma,Myeloma|M07,CD8+ T cell,CellTypist,0.94624,E2
+Myeloma,Myeloma|M07,CD8+ T cell,"CellTypist, voting",0.94624,E2
+Myeloma,Myeloma|M07,CD8+ T cell,SingleR,0.7957,E2
+Myeloma,Myeloma|M08,CD4+ T cell,stable-gene model,0.42424,E2
+Myeloma,Myeloma|M08,CD4+ T cell,all-gene model,0.39394,E2
+Myeloma,Myeloma|M08,CD4+ T cell,v0.5.2,0.0,E2
+Myeloma,Myeloma|M08,CD4+ T cell,CellTypist,0.0,E2
+Myeloma,Myeloma|M08,CD4+ T cell,"CellTypist, voting",0.0,E2
+Myeloma,Myeloma|M08,CD4+ T cell,SingleR,0.39394,E2
+Myeloma,Myeloma|M08,CD8+ T cell,stable-gene model,0.98895,E2
+Myeloma,Myeloma|M08,CD8+ T cell,all-gene model,0.98343,E2
+Myeloma,Myeloma|M08,CD8+ T cell,v0.5.2,0.98895,E2
+Myeloma,Myeloma|M08,CD8+ T cell,CellTypist,0.9779,E2
+Myeloma,Myeloma|M08,CD8+ T cell,"CellTypist, voting",0.9779,E2
+Myeloma,Myeloma|M08,CD8+ T cell,SingleR,0.9116,E2
+Myeloma,Myeloma|M09,CD4+ T cell,stable-gene model,,E2
+Myeloma,Myeloma|M09,CD4+ T cell,all-gene model,,E2
+Myeloma,Myeloma|M09,CD4+ T cell,v0.5.2,,E2
+Myeloma,Myeloma|M09,CD4+ T cell,CellTypist,,E2
+Myeloma,Myeloma|M09,CD4+ T cell,"CellTypist, voting",,E2
+Myeloma,Myeloma|M09,CD4+ T cell,SingleR,,E2
+Myeloma,Myeloma|M09,CD8+ T cell,stable-gene model,0.95,E2
+Myeloma,Myeloma|M09,CD8+ T cell,all-gene model,0.946,E2
+Myeloma,Myeloma|M09,CD8+ T cell,v0.5.2,0.97,E2
+Myeloma,Myeloma|M09,CD8+ T cell,CellTypist,0.961,E2
+Myeloma,Myeloma|M09,CD8+ T cell,"CellTypist, voting",0.965,E2
+Myeloma,Myeloma|M09,CD8+ T cell,SingleR,0.779,E2
+Myeloma,Myeloma|M10,CD8+ T cell,stable-gene model,,E2
+Myeloma,Myeloma|M10,CD8+ T cell,all-gene model,,E2
+Myeloma,Myeloma|M10,CD8+ T cell,v0.5.2,,E2
+Myeloma,Myeloma|M10,CD8+ T cell,CellTypist,,E2
+Myeloma,Myeloma|M10,CD8+ T cell,"CellTypist, voting",,E2
+Myeloma,Myeloma|M10,CD8+ T cell,SingleR,,E2
+Myeloma,Myeloma|M11,CD4+ T cell,stable-gene model,,E2
+Myeloma,Myeloma|M11,CD4+ T cell,all-gene model,,E2
+Myeloma,Myeloma|M11,CD4+ T cell,v0.5.2,,E2
+Myeloma,Myeloma|M11,CD4+ T cell,CellTypist,,E2
+Myeloma,Myeloma|M11,CD4+ T cell,"CellTypist, voting",,E2
+Myeloma,Myeloma|M11,CD4+ T cell,SingleR,,E2
+Myeloma,Myeloma|M11,CD8+ T cell,stable-gene model,0.92593,E2
+Myeloma,Myeloma|M11,CD8+ T cell,all-gene model,0.92593,E2
+Myeloma,Myeloma|M11,CD8+ T cell,v0.5.2,0.96296,E2
+Myeloma,Myeloma|M11,CD8+ T cell,CellTypist,0.90741,E2
+Myeloma,Myeloma|M11,CD8+ T cell,"CellTypist, voting",0.87037,E2
+Myeloma,Myeloma|M11,CD8+ T cell,SingleR,0.82407,E2
+Myeloma,Myeloma|M12,CD4+ T cell,stable-gene model,,E2
+Myeloma,Myeloma|M12,CD4+ T cell,all-gene model,,E2
+Myeloma,Myeloma|M12,CD4+ T cell,v0.5.2,,E2
+Myeloma,Myeloma|M12,CD4+ T cell,CellTypist,,E2
+Myeloma,Myeloma|M12,CD4+ T cell,"CellTypist, voting",,E2
+Myeloma,Myeloma|M12,CD4+ T cell,SingleR,,E2
+Myeloma,Myeloma|M12,CD8+ T cell,stable-gene model,0.91707,E2
+Myeloma,Myeloma|M12,CD8+ T cell,all-gene model,0.92026,E2
+Myeloma,Myeloma|M12,CD8+ T cell,v0.5.2,0.92982,E2
+Myeloma,Myeloma|M12,CD8+ T cell,CellTypist,0.90431,E2
+Myeloma,Myeloma|M12,CD8+ T cell,"CellTypist, voting",0.88517,E2
+Myeloma,Myeloma|M12,CD8+ T cell,SingleR,0.69697,E2
+Myeloma,Myeloma|M13,CD4+ T cell,stable-gene model,0.61538,E2
+Myeloma,Myeloma|M13,CD4+ T cell,all-gene model,0.65385,E2
+Myeloma,Myeloma|M13,CD4+ T cell,v0.5.2,0.0,E2
+Myeloma,Myeloma|M13,CD4+ T cell,CellTypist,0.0,E2
+Myeloma,Myeloma|M13,CD4+ T cell,"CellTypist, voting",0.0,E2
+Myeloma,Myeloma|M13,CD4+ T cell,SingleR,0.42308,E2
+Myeloma,Myeloma|M13,CD8+ T cell,stable-gene model,0.95199,E2
+Myeloma,Myeloma|M13,CD8+ T cell,all-gene model,0.94702,E2
+Myeloma,Myeloma|M13,CD8+ T cell,v0.5.2,0.95695,E2
+Myeloma,Myeloma|M13,CD8+ T cell,CellTypist,0.93874,E2
+Myeloma,Myeloma|M13,CD8+ T cell,"CellTypist, voting",0.94205,E2
+Myeloma,Myeloma|M13,CD8+ T cell,SingleR,0.80132,E2
+Myeloma,Myeloma|M14,CD8+ T cell,stable-gene model,0.96127,E2
+Myeloma,Myeloma|M14,CD8+ T cell,all-gene model,0.95775,E2
+Myeloma,Myeloma|M14,CD8+ T cell,v0.5.2,0.97887,E2
+Myeloma,Myeloma|M14,CD8+ T cell,CellTypist,0.94366,E2
+Myeloma,Myeloma|M14,CD8+ T cell,"CellTypist, voting",0.9331,E2
+Myeloma,Myeloma|M14,CD8+ T cell,SingleR,0.83451,E2
+Oesophageal cancer,Oesophageal cancer|O01,CD4+ T cell,stable-gene model,,E2
+Oesophageal cancer,Oesophageal cancer|O01,CD4+ T cell,all-gene model,,E2
+Oesophageal cancer,Oesophageal cancer|O01,CD4+ T cell,v0.5.2,,E2
+Oesophageal cancer,Oesophageal cancer|O01,CD4+ T cell,CellTypist,,E2
+Oesophageal cancer,Oesophageal cancer|O01,CD4+ T cell,"CellTypist, voting",,E2
+Oesophageal cancer,Oesophageal cancer|O01,CD4+ T cell,SingleR,,E2
+Oesophageal cancer,Oesophageal cancer|O01,CD8+ T cell,stable-gene model,,E2
+Oesophageal cancer,Oesophageal cancer|O01,CD8+ T cell,all-gene model,,E2
+Oesophageal cancer,Oesophageal cancer|O01,CD8+ T cell,v0.5.2,,E2
+Oesophageal cancer,Oesophageal cancer|O01,CD8+ T cell,CellTypist,,E2
+Oesophageal cancer,Oesophageal cancer|O01,CD8+ T cell,"CellTypist, voting",,E2
+Oesophageal cancer,Oesophageal cancer|O01,CD8+ T cell,SingleR,,E2
+Oesophageal cancer,Oesophageal cancer|O04,CD4+ T cell,stable-gene model,,E2
+Oesophageal cancer,Oesophageal cancer|O04,CD4+ T cell,all-gene model,,E2
+Oesophageal cancer,Oesophageal cancer|O04,CD4+ T cell,v0.5.2,,E2
+Oesophageal cancer,Oesophageal cancer|O04,CD4+ T cell,CellTypist,,E2
+Oesophageal cancer,Oesophageal cancer|O04,CD4+ T cell,"CellTypist, voting",,E2
+Oesophageal cancer,Oesophageal cancer|O04,CD4+ T cell,SingleR,,E2
+Oesophageal cancer,Oesophageal cancer|O05,CD8+ T cell,stable-gene model,0.90909,E2
+Oesophageal cancer,Oesophageal cancer|O05,CD8+ T cell,all-gene model,0.90909,E2
+Oesophageal cancer,Oesophageal cancer|O05,CD8+ T cell,v0.5.2,0.90909,E2
+Oesophageal cancer,Oesophageal cancer|O05,CD8+ T cell,CellTypist,0.63636,E2
+Oesophageal cancer,Oesophageal cancer|O05,CD8+ T cell,"CellTypist, voting",0.72727,E2
+Oesophageal cancer,Oesophageal cancer|O05,CD8+ T cell,SingleR,0.72727,E2

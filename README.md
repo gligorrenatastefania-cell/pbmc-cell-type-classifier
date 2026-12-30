@@ -255,10 +255,13 @@ The question, the rules and the test patients were [fixed in advance](protocols/
 proteins on the cell surface, never from a prediction. Two new models were trained on 254 people (healthy, multiple sclerosis,
 psoriatic disease, COVID-19), then tested once on patients with sepsis and seven acute infections.
 
-* The new model did better than this project's classifier, CellTypist and SingleR in both test cohorts.
+* Judged by proteins, the new model did better than this project's classifier, CellTypist and SingleR in both test cohorts.
+* Judged by **T- and B-cell receptors**, which neither the training nor the naming rules used, [that general advantage was not
+  confirmed](protocols/receptor_validation_results.md) (3 new cohorts, 33 people, two of the cohorts cancer). At telling T from B cells the models are level.
+  The one gain that held, on killer-like CD4+ T cells, rests on two people.
 * Choosing *stable* genes, the original idea, made practically no difference.
-* No model was robust to disease: all of them did worse in patients.
-* It names only seven cell types, so it is a research result, not a replacement for the installed model.
+* All models did worse in patients than in healthy people, though the size of the drop is uncertain.
+* It names only seven cell types and mistakes plasma cells for dendritic cells, so it is a research result, not a replacement for the installed model.
 
 [Full results, limits and related work](protocols/disease_robust_identity_results.md). An earlier question on the same branch, whether
 12 monocyte genes mark autoimmune disease in general, was [answered with no](protocols/monocyte_signature_autoimmune_results.md).

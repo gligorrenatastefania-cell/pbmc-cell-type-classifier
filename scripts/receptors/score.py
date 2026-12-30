@@ -197,6 +197,10 @@ def main(folder, out, masked=False):
         report["E1"][title]["cells"] = n.groupby(level=[0, 2]).sum().unstack().to_dict("index")
         if title == "main":
             people = [r.stack().rename("share right").reset_index().set_axis(["cohort", "person", "class", "model", "share right"], axis=1).assign(measure="E1")]
+    # Written after the main result was seen: B-cell clones of 10 or more cells in one sample are tumour or plasma-cell clones, which only some models know.
+    size = first[first.receptor == rc.B].groupby(["person", "clone"]).genes.transform("size").reindex(first.index)
+    r, n = recalls(first[~(size >= 10)], "receptor", [rc.T, rc.B], 20)
+    report["E1"]["post hoc, without expanded B-cell clones"] = score(r, [rc.T, rc.B], rng) | {"cells": n.groupby(level=[0, 2]).sum().unstack().to_dict("index")}
     e2 = {"main": (first, "every cell"), "after Unknown, only named cells": (first, "only named cells"), "after Unknown, counted as an error": (first, "Unknown is an error"),
           "cells the protein rules left unnamed": (first[first.truth.isna()], "every cell"), "all dates": (d, "every cell")}
     report["E2"] = {}

@@ -7,7 +7,7 @@ NB4 = notebooks/04_better_labels_and_patients
 
 NB5 = notebooks/05_external_patients
 
-.PHONY: all install notebook external robustness robust-data robust test clean app
+.PHONY: all install notebook external robustness robust-data robust receptors test clean app
 
 all: notebook test
 
@@ -47,6 +47,17 @@ robust-data:
 robust:
 	$(PYTHON) scripts/robust/train.py $(DEV)
 	bash scripts/robust/compare.sh $(RAW) $(DEV) $(FINAL)
+
+# Receptor test (protocols/receptor_validation.md), after robust-data (it needs the SingleR reference). About 6 GB of downloads, under an hour on 4 CPUs.
+REC ?= data/receptors
+COMPARED = $(RAW)/GSE107011_Processed_data_TPM.txt.gz data/pbmc10k_v3.h5 data/celltypist/data/models/Immune_All_Low.pkl
+receptors:
+	bash scripts/receptors/fetch.sh $(REC)/raw
+	for c in oesophagus myeloma rag; do $(PYTHON) scripts/receptors/load.py $$c $(REC)/raw/$$c $(REC)/cells || exit 1; done
+	for f in $(REC)/cells/*.h5ad; do $(PYTHON) scripts/robust/predict_all.py $(REC)/cells $$(basename $$f .h5ad) $(COMPARED) || exit 1; done
+	$(PYTHON) scripts/receptors/score.py $(REC)/cells results/receptors/validation.json
+	$(PYTHON) scripts/receptors/score.py $(REC)/cells results/receptors/validation_without_receptor_genes.json --masked
+	$(PYTHON) scripts/receptors/discordant.py $(REC)/cells results/receptors/discordant.json
 
 app:
 	$(PYTHON) -m streamlit run app/streamlit_app.py

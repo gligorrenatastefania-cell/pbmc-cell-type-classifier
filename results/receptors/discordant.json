@@ -1,0 +1,3571 @@
+{
+ "cells": 181412,
+ "receptor state, all dates": {
+  "Myeloma": {
+   "B cell": 1442,
+   "T cell": 7391,
+   "no receptor detected": 56102,
+   "partial": 2860,
+   "same-lineage excess": 198,
+   "two lineages": 27
+  },
+  "Oesophageal cancer": {
+   "B cell": 2266,
+   "T cell": 1144,
+   "no receptor detected": 35132,
+   "partial": 8434,
+   "same-lineage excess": 205,
+   "two lineages": 4
+  },
+  "RAG deficiency and healthy": {
+   "B cell": 5891,
+   "T cell": 4653,
+   "no receptor detected": 48860,
+   "partial": 6660,
+   "same-lineage excess": 134,
+   "two lineages": 9
+  }
+ },
+ "protein name by receptor": {
+  "Myeloma": {
+   "B cell": {
+    "B cell": 968,
+    "T cell": 6,
+    "no receptor detected": 1260,
+    "partial": 116,
+    "same-lineage excess": 14,
+    "two lineages": 2
+   },
+   "CD14+ monocyte": {
+    "B cell": 19,
+    "T cell": 10,
+    "no receptor detected": 25753,
+    "partial": 96,
+    "same-lineage excess": 1,
+    "two lineages": 1
+   },
+   "CD16+ monocyte": {
+    "B cell": 6,
+    "T cell": 4,
+    "no receptor detected": 2556,
+    "partial": 24,
+    "same-lineage excess": 1,
+    "two lineages": 0
+   },
+   "CD4+ T cell": {
+    "B cell": 5,
+    "T cell": 1599,
+    "no receptor detected": 1333,
+    "partial": 558,
+    "same-lineage excess": 30,
+    "two lineages": 0
+   },
+   "CD8+ T cell": {
+    "B cell": 0,
+    "T cell": 3821,
+    "no receptor detected": 1815,
+    "partial": 1140,
+    "same-lineage excess": 76,
+    "two lineages": 0
+   },
+   "Natural killer cell": {
+    "B cell": 118,
+    "T cell": 4,
+    "no receptor detected": 6810,
+    "partial": 19,
+    "same-lineage excess": 0,
+    "two lineages": 0
+   },
+   "unnamed": {
+    "B cell": 326,
+    "T cell": 1947,
+    "no receptor detected": 16575,
+    "partial": 907,
+    "same-lineage excess": 76,
+    "two lineages": 24
+   }
+  },
+  "Oesophageal cancer": {
+   "B cell": {
+    "B cell": 292,
+    "T cell": 0,
+    "no receptor detected": 248,
+    "partial": 385,
+    "same-lineage excess": 4,
+    "two lineages": 0
+   },
+   "CD14+ monocyte": {
+    "B cell": 1,
+    "T cell": 0,
+    "no receptor detected": 1351,
+    "partial": 2,
+    "same-lineage excess": 0,
+    "two lineages": 0
+   },
+   "CD16+ monocyte": {
+    "B cell": 0,
+    "T cell": 0,
+    "no receptor detected": 65,
+    "partial": 0,
+    "same-lineage excess": 0,
+    "two lineages": 0
+   },
+   "CD4+ T cell": {
+    "B cell": 3,
+    "T cell": 205,
+    "no receptor detected": 2198,
+    "partial": 1173,
+    "same-lineage excess": 37,
+    "two lineages": 0
+   },
+   "CD8+ T cell": {
+    "B cell": 2,
+    "T cell": 37,
+    "no receptor detected": 970,
+    "partial": 318,
+    "same-lineage excess": 9,
+    "two lineages": 0
+   },
+   "Dendritic cell": {
+    "B cell": 1,
+    "T cell": 0,
+    "no receptor detected": 29,
+    "partial": 0,
+    "same-lineage excess": 0,
+    "two lineages": 0
+   },
+   "Natural killer cell": {
+    "B cell": 1,
+    "T cell": 0,
+    "no receptor detected": 222,
+    "partial": 1,
+    "same-lineage excess": 0,
+    "two lineages": 0
+   },
+   "unnamed": {
+    "B cell": 257,
+    "T cell": 113,
+    "no receptor detected": 4270,
+    "partial": 880,
+    "same-lineage excess": 21,
+    "two lineages": 1
+   }
+  }
+ },
+ "protein lineage of confirmed cells": {
+  "Myeloma": {
+   "B cell": {
+    "B cell": 0.6713,
+    "unnamed": 0.2261,
+    "Natural killer cell": 0.0818,
+    "CD14+ monocyte": 0.0132,
+    "CD16+ monocyte": 0.0042,
+    "T cell": 0.0035
+   },
+   "T cell": {
+    "T cell": 0.7333,
+    "unnamed": 0.2634,
+    "CD14+ monocyte": 0.0014,
+    "B cell": 0.0008,
+    "Natural killer cell": 0.0005,
+    "CD16+ monocyte": 0.0005
+   }
+  },
+  "Oesophageal cancer": {
+   "B cell": {
+    "B cell": 0.5242,
+    "unnamed": 0.4614,
+    "T cell": 0.009,
+    "Natural killer cell": 0.0018,
+    "CD14+ monocyte": 0.0018,
+    "Dendritic cell": 0.0018
+   },
+   "T cell": {
+    "T cell": 0.6817,
+    "unnamed": 0.3183
+   }
+  }
+ },
+ "three-way agreement": {
+  "stable-gene model": {
+   "Myeloma / B cell": {
+    "protein agrees / model agrees": 928,
+    "protein agrees / model disagrees": 40,
+    "protein disagrees / model agrees": 22,
+    "protein disagrees / model disagrees": 126,
+    "protein gives no name / model agrees": 172,
+    "protein gives no name / model disagrees": 154
+   },
+   "Myeloma / T cell": {
+    "protein agrees / model agrees": 5331,
+    "protein agrees / model disagrees": 89,
+    "protein disagrees / model agrees": 1,
+    "protein disagrees / model disagrees": 23,
+    "protein gives no name / model agrees": 1655,
+    "protein gives no name / model disagrees": 292
+   },
+   "Oesophageal cancer / B cell": {
+    "protein agrees / model agrees": 287,
+    "protein agrees / model disagrees": 5,
+    "protein disagrees / model agrees": 2,
+    "protein disagrees / model disagrees": 6,
+    "protein gives no name / model agrees": 212,
+    "protein gives no name / model disagrees": 45
+   },
+   "Oesophageal cancer / T cell": {
+    "protein agrees / model agrees": 241,
+    "protein agrees / model disagrees": 1,
+    "protein disagrees / model agrees": 0,
+    "protein disagrees / model disagrees": 0,
+    "protein gives no name / model agrees": 110,
+    "protein gives no name / model disagrees": 3
+   },
+   "RAG deficiency and healthy / B cell": {
+    "protein agrees / model agrees": 0,
+    "protein agrees / model disagrees": 0,
+    "protein disagrees / model agrees": 0,
+    "protein disagrees / model disagrees": 0,
+    "protein gives no name / model agrees": 5799,
+    "protein gives no name / model disagrees": 92
+   },
+   "RAG deficiency and healthy / T cell": {
+    "protein agrees / model agrees": 0,
+    "protein agrees / model disagrees": 0,
+    "protein disagrees / model agrees": 0,
+    "protein disagrees / model disagrees": 0,
+    "protein gives no name / model agrees": 4606,
+    "protein gives no name / model disagrees": 47
+   }
+  },
+  "all-gene model": {
+   "Myeloma / B cell": {
+    "protein agrees / model agrees": 916,
+    "protein agrees / model disagrees": 52,
+    "protein disagrees / model agrees": 23,
+    "protein disagrees / model disagrees": 125,
+    "protein gives no name / model agrees": 171,
+    "protein gives no name / model disagrees": 155
+   },
+   "Myeloma / T cell": {
+    "protein agrees / model agrees": 5318,
+    "protein agrees / model disagrees": 102,
+    "protein disagrees / model agrees": 2,
+    "protein disagrees / model disagrees": 22,
+    "protein gives no name / model agrees": 1663,
+    "protein gives no name / model disagrees": 284
+   },
+   "Oesophageal cancer / B cell": {
+    "protein agrees / model agrees": 284,
+    "protein agrees / model disagrees": 8,
+    "protein disagrees / model agrees": 2,
+    "protein disagrees / model disagrees": 6,
+    "protein gives no name / model agrees": 212,
+    "protein gives no name / model disagrees": 45
+   },
+   "Oesophageal cancer / T cell": {
+    "protein agrees / model agrees": 240,
+    "protein agrees / model disagrees": 2,
+    "protein disagrees / model agrees": 0,
+    "protein disagrees / model disagrees": 0,
+    "protein gives no name / model agrees": 109,
+    "protein gives no name / model disagrees": 4
+   },
+   "RAG deficiency and healthy / B cell": {
+    "protein agrees / model agrees": 0,
+    "protein agrees / model disagrees": 0,
+    "protein disagrees / model agrees": 0,
+    "protein disagrees / model disagrees": 0,
+    "protein gives no name / model agrees": 5828,
+    "protein gives no name / model disagrees": 63
+   },
+   "RAG deficiency and healthy / T cell": {
+    "protein agrees / model agrees": 0,
+    "protein agrees / model disagrees": 0,
+    "protein disagrees / model agrees": 0,
+    "protein disagrees / model disagrees": 0,
+    "protein gives no name / model agrees": 4607,
+    "protein gives no name / model disagrees": 46
+   }
+  },
+  "v0.5.2": {
+   "Myeloma / B cell": {
+    "protein agrees / model agrees": 933,
+    "protein agrees / model disagrees": 35,
+    "protein disagrees / model agrees": 35,
+    "protein disagrees / model disagrees": 113,
+    "protein gives no name / model agrees": 172,
+    "protein gives no name / model disagrees": 154
+   },
+   "Myeloma / T cell": {
+    "protein agrees / model agrees": 5334,
+    "protein agrees / model disagrees": 86,
+    "protein disagrees / model agrees": 1,
+    "protein disagrees / model disagrees": 23,
+    "protein gives no name / model agrees": 1694,
+    "protein gives no name / model disagrees": 253
+   },
+   "Oesophageal cancer / B cell": {
+    "protein agrees / model agrees": 288,
+    "protein agrees / model disagrees": 4,
+    "protein disagrees / model agrees": 4,
+    "protein disagrees / model disagrees": 4,
+    "protein gives no name / model agrees": 218,
+    "protein gives no name / model disagrees": 39
+   },
+   "Oesophageal cancer / T cell": {
+    "protein agrees / model agrees": 236,
+    "protein agrees / model disagrees": 6,
+    "protein disagrees / model agrees": 0,
+    "protein disagrees / model disagrees": 0,
+    "protein gives no name / model agrees": 109,
+    "protein gives no name / model disagrees": 4
+   },
+   "RAG deficiency and healthy / B cell": {
+    "protein agrees / model agrees": 0,
+    "protein agrees / model disagrees": 0,
+    "protein disagrees / model agrees": 0,
+    "protein disagrees / model disagrees": 0,
+    "protein gives no name / model agrees": 5759,
+    "protein gives no name / model disagrees": 132
+   },
+   "RAG deficiency and healthy / T cell": {
+    "protein agrees / model agrees": 0,
+    "protein agrees / model disagrees": 0,
+    "protein disagrees / model agrees": 0,
+    "protein disagrees / model disagrees": 0,
+    "protein gives no name / model agrees": 4599,
+    "protein gives no name / model disagrees": 54
+   }
+  },
+  "CellTypist": {
+   "Myeloma / B cell": {
+    "protein agrees / model agrees": 921,
+    "protein agrees / model disagrees": 47,
+    "protein disagrees / model agrees": 127,
+    "protein disagrees / model disagrees": 21,
+    "protein gives no name / model agrees": 186,
+    "protein gives no name / model disagrees": 140
+   },
+   "Myeloma / T cell": {
+    "protein agrees / model agrees": 5283,
+    "protein agrees / model disagrees": 137,
+    "protein disagrees / model agrees": 2,
+    "protein disagrees / model disagrees": 22,
+    "protein gives no name / model agrees": 1613,
+    "protein gives no name / model disagrees": 334
+   },
+   "Oesophageal cancer / B cell": {
+    "protein agrees / model agrees": 288,
+    "protein agrees / model disagrees": 4,
+    "protein disagrees / model agrees": 4,
+    "protein disagrees / model disagrees": 4,
+    "protein gives no name / model agrees": 226,
+    "protein gives no name / model disagrees": 31
+   },
+   "Oesophageal cancer / T cell": {
+    "protein agrees / model agrees": 233,
+    "protein agrees / model disagrees": 9,
+    "protein disagrees / model agrees": 0,
+    "protein disagrees / model disagrees": 0,
+    "protein gives no name / model agrees": 102,
+    "protein gives no name / model disagrees": 11
+   },
+   "RAG deficiency and healthy / B cell": {
+    "protein agrees / model agrees": 0,
+    "protein agrees / model disagrees": 0,
+    "protein disagrees / model agrees": 0,
+    "protein disagrees / model disagrees": 0,
+    "protein gives no name / model agrees": 5816,
+    "protein gives no name / model disagrees": 75
+   },
+   "RAG deficiency and healthy / T cell": {
+    "protein agrees / model agrees": 0,
+    "protein agrees / model disagrees": 0,
+    "protein disagrees / model agrees": 0,
+    "protein disagrees / model disagrees": 0,
+    "protein gives no name / model agrees": 4503,
+    "protein gives no name / model disagrees": 150
+   }
+  },
+  "CellTypist, voting": {
+   "Myeloma / B cell": {
+    "protein agrees / model agrees": 939,
+    "protein agrees / model disagrees": 29,
+    "protein disagrees / model agrees": 134,
+    "protein disagrees / model disagrees": 14,
+    "protein gives no name / model agrees": 243,
+    "protein gives no name / model disagrees": 83
+   },
+   "Myeloma / T cell": {
+    "protein agrees / model agrees": 5257,
+    "protein agrees / model disagrees": 163,
+    "protein disagrees / model agrees": 1,
+    "protein disagrees / model disagrees": 23,
+    "protein gives no name / model agrees": 1579,
+    "protein gives no name / model disagrees": 368
+   },
+   "Oesophageal cancer / B cell": {
+    "protein agrees / model agrees": 285,
+    "protein agrees / model disagrees": 7,
+    "protein disagrees / model agrees": 5,
+    "protein disagrees / model disagrees": 3,
+    "protein gives no name / model agrees": 223,
+    "protein gives no name / model disagrees": 34
+   },
+   "Oesophageal cancer / T cell": {
+    "protein agrees / model agrees": 230,
+    "protein agrees / model disagrees": 12,
+    "protein disagrees / model agrees": 0,
+    "protein disagrees / model disagrees": 0,
+    "protein gives no name / model agrees": 103,
+    "protein gives no name / model disagrees": 10
+   },
+   "RAG deficiency and healthy / B cell": {
+    "protein agrees / model agrees": 0,
+    "protein agrees / model disagrees": 0,
+    "protein disagrees / model agrees": 0,
+    "protein disagrees / model disagrees": 0,
+    "protein gives no name / model agrees": 5827,
+    "protein gives no name / model disagrees": 64
+   },
+   "RAG deficiency and healthy / T cell": {
+    "protein agrees / model agrees": 0,
+    "protein agrees / model disagrees": 0,
+    "protein disagrees / model agrees": 0,
+    "protein disagrees / model disagrees": 0,
+    "protein gives no name / model agrees": 4522,
+    "protein gives no name / model disagrees": 131
+   }
+  },
+  "SingleR": {
+   "Myeloma / B cell": {
+    "protein agrees / model agrees": 923,
+    "protein agrees / model disagrees": 45,
+    "protein disagrees / model agrees": 116,
+    "protein disagrees / model disagrees": 32,
+    "protein gives no name / model agrees": 156,
+    "protein gives no name / model disagrees": 170
+   },
+   "Myeloma / T cell": {
+    "protein agrees / model agrees": 5300,
+    "protein agrees / model disagrees": 120,
+    "protein disagrees / model agrees": 1,
+    "protein disagrees / model disagrees": 23,
+    "protein gives no name / model agrees": 1569,
+    "protein gives no name / model disagrees": 378
+   },
+   "Oesophageal cancer / B cell": {
+    "protein agrees / model agrees": 288,
+    "protein agrees / model disagrees": 4,
+    "protein disagrees / model agrees": 2,
+    "protein disagrees / model disagrees": 6,
+    "protein gives no name / model agrees": 224,
+    "protein gives no name / model disagrees": 33
+   },
+   "Oesophageal cancer / T cell": {
+    "protein agrees / model agrees": 237,
+    "protein agrees / model disagrees": 5,
+    "protein disagrees / model agrees": 0,
+    "protein disagrees / model disagrees": 0,
+    "protein gives no name / model agrees": 109,
+    "protein gives no name / model disagrees": 4
+   },
+   "RAG deficiency and healthy / B cell": {
+    "protein agrees / model agrees": 0,
+    "protein agrees / model disagrees": 0,
+    "protein disagrees / model agrees": 0,
+    "protein disagrees / model disagrees": 0,
+    "protein gives no name / model agrees": 5862,
+    "protein gives no name / model disagrees": 29
+   },
+   "RAG deficiency and healthy / T cell": {
+    "protein agrees / model agrees": 0,
+    "protein agrees / model disagrees": 0,
+    "protein disagrees / model agrees": 0,
+    "protein disagrees / model disagrees": 0,
+    "protein gives no name / model agrees": 4598,
+    "protein gives no name / model disagrees": 55
+   }
+  }
+ },
+ "what confirmed cells are called": {
+  "stable-gene model": {
+   "Myeloma / B cell": {
+    "B cell": 1122,
+    "CD14+ monocyte": 125,
+    "CD16+ monocyte": 19,
+    "CD4+ T cell": 2,
+    "CD8+ T cell": 2,
+    "Dendritic cell": 165,
+    "Natural killer cell": 7
+   },
+   "Myeloma / T cell": {
+    "B cell": 3,
+    "CD14+ monocyte": 198,
+    "CD16+ monocyte": 73,
+    "CD4+ T cell": 1802,
+    "CD8+ T cell": 5185,
+    "Dendritic cell": 44,
+    "Natural killer cell": 86
+   },
+   "Oesophageal cancer / B cell": {
+    "B cell": 501,
+    "CD14+ monocyte": 16,
+    "CD16+ monocyte": 0,
+    "CD4+ T cell": 7,
+    "CD8+ T cell": 4,
+    "Dendritic cell": 28,
+    "Natural killer cell": 1
+   },
+   "Oesophageal cancer / T cell": {
+    "B cell": 0,
+    "CD14+ monocyte": 1,
+    "CD16+ monocyte": 1,
+    "CD4+ T cell": 276,
+    "CD8+ T cell": 75,
+    "Dendritic cell": 1,
+    "Natural killer cell": 1
+   },
+   "RAG deficiency and healthy / B cell": {
+    "B cell": 5799,
+    "CD14+ monocyte": 15,
+    "CD16+ monocyte": 4,
+    "CD4+ T cell": 3,
+    "CD8+ T cell": 4,
+    "Dendritic cell": 65,
+    "Natural killer cell": 1
+   },
+   "RAG deficiency and healthy / T cell": {
+    "B cell": 0,
+    "CD14+ monocyte": 21,
+    "CD16+ monocyte": 9,
+    "CD4+ T cell": 3112,
+    "CD8+ T cell": 1494,
+    "Dendritic cell": 13,
+    "Natural killer cell": 4
+   }
+  },
+  "all-gene model": {
+   "Myeloma / B cell": {
+    "B cell": 1110,
+    "CD14+ monocyte": 141,
+    "CD16+ monocyte": 17,
+    "CD4+ T cell": 2,
+    "CD8+ T cell": 2,
+    "Dendritic cell": 160,
+    "Natural killer cell": 10
+   },
+   "Myeloma / T cell": {
+    "B cell": 1,
+    "CD14+ monocyte": 193,
+    "CD16+ monocyte": 56,
+    "CD4+ T cell": 1843,
+    "CD8+ T cell": 5140,
+    "Dendritic cell": 47,
+    "Natural killer cell": 111
+   },
+   "Oesophageal cancer / B cell": {
+    "B cell": 498,
+    "CD14+ monocyte": 19,
+    "CD16+ monocyte": 0,
+    "CD4+ T cell": 9,
+    "CD8+ T cell": 2,
+    "Dendritic cell": 29,
+    "Natural killer cell": 0
+   },
+   "Oesophageal cancer / T cell": {
+    "B cell": 0,
+    "CD14+ monocyte": 1,
+    "CD16+ monocyte": 1,
+    "CD4+ T cell": 280,
+    "CD8+ T cell": 69,
+    "Dendritic cell": 2,
+    "Natural killer cell": 2
+   },
+   "RAG deficiency and healthy / B cell": {
+    "B cell": 5828,
+    "CD14+ monocyte": 15,
+    "CD16+ monocyte": 5,
+    "CD4+ T cell": 7,
+    "CD8+ T cell": 3,
+    "Dendritic cell": 31,
+    "Natural killer cell": 2
+   },
+   "RAG deficiency and healthy / T cell": {
+    "B cell": 0,
+    "CD14+ monocyte": 21,
+    "CD16+ monocyte": 8,
+    "CD4+ T cell": 3082,
+    "CD8+ T cell": 1525,
+    "Dendritic cell": 11,
+    "Natural killer cell": 6
+   }
+  },
+  "v0.5.2": {
+   "Myeloma / B cell": {
+    "B cell": 1140,
+    "CD14+ monocyte": 142,
+    "CD16+ monocyte": 22,
+    "CD4+ T cell": 117,
+    "CD8+ T cell": 5,
+    "Dendritic cell": 12,
+    "Natural killer cell": 3,
+    "Other": 1
+   },
+   "Myeloma / T cell": {
+    "B cell": 3,
+    "CD14+ monocyte": 201,
+    "CD16+ monocyte": 46,
+    "CD4+ T cell": 1756,
+    "CD8+ T cell": 5273,
+    "Dendritic cell": 38,
+    "Natural killer cell": 73,
+    "Other": 1
+   },
+   "Oesophageal cancer / B cell": {
+    "B cell": 510,
+    "CD14+ monocyte": 19,
+    "CD16+ monocyte": 1,
+    "CD4+ T cell": 19,
+    "CD8+ T cell": 2,
+    "Dendritic cell": 6,
+    "Natural killer cell": 0,
+    "Other": 0
+   },
+   "Oesophageal cancer / T cell": {
+    "B cell": 0,
+    "CD14+ monocyte": 3,
+    "CD16+ monocyte": 0,
+    "CD4+ T cell": 266,
+    "CD8+ T cell": 79,
+    "Dendritic cell": 4,
+    "Natural killer cell": 1,
+    "Other": 2
+   },
+   "RAG deficiency and healthy / B cell": {
+    "B cell": 5759,
+    "CD14+ monocyte": 21,
+    "CD16+ monocyte": 5,
+    "CD4+ T cell": 68,
+    "CD8+ T cell": 7,
+    "Dendritic cell": 23,
+    "Natural killer cell": 1,
+    "Other": 7
+   },
+   "RAG deficiency and healthy / T cell": {
+    "B cell": 0,
+    "CD14+ monocyte": 29,
+    "CD16+ monocyte": 7,
+    "CD4+ T cell": 3027,
+    "CD8+ T cell": 1572,
+    "Dendritic cell": 11,
+    "Natural killer cell": 5,
+    "Other": 2
+   }
+  },
+  "CellTypist": {
+   "Myeloma / B cell": {
+    "B cell": 1234,
+    "CD14+ monocyte": 157,
+    "CD16+ monocyte": 15,
+    "CD4+ T cell": 7,
+    "CD8+ T cell": 3,
+    "Dendritic cell": 6,
+    "Natural killer cell": 17,
+    "Other": 3,
+    "Other T cell": 0
+   },
+   "Myeloma / T cell": {
+    "B cell": 48,
+    "CD14+ monocyte": 260,
+    "CD16+ monocyte": 57,
+    "CD4+ T cell": 1751,
+    "CD8+ T cell": 5121,
+    "Dendritic cell": 23,
+    "Natural killer cell": 99,
+    "Other": 6,
+    "Other T cell": 26
+   },
+   "Oesophageal cancer / B cell": {
+    "B cell": 518,
+    "CD14+ monocyte": 22,
+    "CD16+ monocyte": 1,
+    "CD4+ T cell": 3,
+    "CD8+ T cell": 3,
+    "Dendritic cell": 5,
+    "Natural killer cell": 3,
+    "Other": 2,
+    "Other T cell": 0
+   },
+   "Oesophageal cancer / T cell": {
+    "B cell": 5,
+    "CD14+ monocyte": 5,
+    "CD16+ monocyte": 0,
+    "CD4+ T cell": 261,
+    "CD8+ T cell": 73,
+    "Dendritic cell": 0,
+    "Natural killer cell": 10,
+    "Other": 0,
+    "Other T cell": 1
+   },
+   "RAG deficiency and healthy / B cell": {
+    "B cell": 5816,
+    "CD14+ monocyte": 34,
+    "CD16+ monocyte": 6,
+    "CD4+ T cell": 11,
+    "CD8+ T cell": 4,
+    "Dendritic cell": 4,
+    "Natural killer cell": 8,
+    "Other": 4,
+    "Other T cell": 4
+   },
+   "RAG deficiency and healthy / T cell": {
+    "B cell": 21,
+    "CD14+ monocyte": 39,
+    "CD16+ monocyte": 11,
+    "CD4+ T cell": 2842,
+    "CD8+ T cell": 1603,
+    "Dendritic cell": 3,
+    "Natural killer cell": 72,
+    "Other": 4,
+    "Other T cell": 58
+   }
+  },
+  "CellTypist, voting": {
+   "Myeloma / B cell": {
+    "B cell": 1316,
+    "CD14+ monocyte": 105,
+    "CD16+ monocyte": 6,
+    "CD4+ T cell": 2,
+    "CD8+ T cell": 1,
+    "Dendritic cell": 3,
+    "Natural killer cell": 9,
+    "Other": 0
+   },
+   "Myeloma / T cell": {
+    "B cell": 44,
+    "CD14+ monocyte": 311,
+    "CD16+ monocyte": 20,
+    "CD4+ T cell": 1789,
+    "CD8+ T cell": 5048,
+    "Dendritic cell": 22,
+    "Natural killer cell": 154,
+    "Other": 3
+   },
+   "Oesophageal cancer / B cell": {
+    "B cell": 513,
+    "CD14+ monocyte": 30,
+    "CD16+ monocyte": 0,
+    "CD4+ T cell": 6,
+    "CD8+ T cell": 0,
+    "Dendritic cell": 4,
+    "Natural killer cell": 4,
+    "Other": 0
+   },
+   "Oesophageal cancer / T cell": {
+    "B cell": 6,
+    "CD14+ monocyte": 2,
+    "CD16+ monocyte": 1,
+    "CD4+ T cell": 244,
+    "CD8+ T cell": 89,
+    "Dendritic cell": 2,
+    "Natural killer cell": 9,
+    "Other": 2
+   },
+   "RAG deficiency and healthy / B cell": {
+    "B cell": 5827,
+    "CD14+ monocyte": 24,
+    "CD16+ monocyte": 5,
+    "CD4+ T cell": 18,
+    "CD8+ T cell": 4,
+    "Dendritic cell": 2,
+    "Natural killer cell": 2,
+    "Other": 9
+   },
+   "RAG deficiency and healthy / T cell": {
+    "B cell": 40,
+    "CD14+ monocyte": 36,
+    "CD16+ monocyte": 8,
+    "CD4+ T cell": 2946,
+    "CD8+ T cell": 1576,
+    "Dendritic cell": 5,
+    "Natural killer cell": 42,
+    "Other": 0
+   }
+  },
+  "SingleR": {
+   "Myeloma / B cell": {
+    "B cell": 1195,
+    "CD14+ monocyte": 118,
+    "CD16+ monocyte": 46,
+    "CD4+ T cell": 1,
+    "CD8+ T cell": 0,
+    "Dendritic cell": 54,
+    "Natural killer cell": 25,
+    "Other": 2,
+    "Other T cell": 1
+   },
+   "Myeloma / T cell": {
+    "B cell": 1,
+    "CD14+ monocyte": 109,
+    "CD16+ monocyte": 237,
+    "CD4+ T cell": 1672,
+    "CD8+ T cell": 4125,
+    "Dendritic cell": 29,
+    "Natural killer cell": 145,
+    "Other": 0,
+    "Other T cell": 1073
+   },
+   "Oesophageal cancer / B cell": {
+    "B cell": 514,
+    "CD14+ monocyte": 10,
+    "CD16+ monocyte": 11,
+    "CD4+ T cell": 1,
+    "CD8+ T cell": 1,
+    "Dendritic cell": 12,
+    "Natural killer cell": 6,
+    "Other": 0,
+    "Other T cell": 2
+   },
+   "Oesophageal cancer / T cell": {
+    "B cell": 0,
+    "CD14+ monocyte": 1,
+    "CD16+ monocyte": 3,
+    "CD4+ T cell": 235,
+    "CD8+ T cell": 97,
+    "Dendritic cell": 2,
+    "Natural killer cell": 2,
+    "Other": 1,
+    "Other T cell": 14
+   },
+   "RAG deficiency and healthy / B cell": {
+    "B cell": 5862,
+    "CD14+ monocyte": 8,
+    "CD16+ monocyte": 6,
+    "CD4+ T cell": 2,
+    "CD8+ T cell": 2,
+    "Dendritic cell": 7,
+    "Natural killer cell": 1,
+    "Other": 0,
+    "Other T cell": 3
+   },
+   "RAG deficiency and healthy / T cell": {
+    "B cell": 0,
+    "CD14+ monocyte": 13,
+    "CD16+ monocyte": 24,
+    "CD4+ T cell": 3075,
+    "CD8+ T cell": 1334,
+    "Dendritic cell": 9,
+    "Natural killer cell": 9,
+    "Other": 0,
+    "Other T cell": 189
+   }
+  }
+ },
+ "receptor found in protein-named cells, by RNA depth": {
+  "Myeloma / B cell / quarter 1": 0.269,
+  "Myeloma / B cell / quarter 2": 0.4916,
+  "Myeloma / B cell / quarter 3": 0.466,
+  "Myeloma / B cell / quarter 4": 0.5829,
+  "Myeloma / T cell / quarter 1": 0.1838,
+  "Myeloma / T cell / quarter 2": 0.7665,
+  "Myeloma / T cell / quarter 3": 0.9203,
+  "Myeloma / T cell / quarter 4": 0.9152,
+  "Oesophageal cancer / B cell / quarter 1": 0.6151,
+  "Oesophageal cancer / B cell / quarter 2": 0.7846,
+  "Oesophageal cancer / B cell / quarter 3": 0.7635,
+  "Oesophageal cancer / B cell / quarter 4": 0.8333,
+  "Oesophageal cancer / T cell / quarter 1": 0.1874,
+  "Oesophageal cancer / T cell / quarter 2": 0.3267,
+  "Oesophageal cancer / T cell / quarter 3": 0.3708,
+  "Oesophageal cancer / T cell / quarter 4": 0.5259
+ },
+ "new model against receptor": [
+  {
+   "cohort": "Myeloma",
+   "receptor": "B cell",
+   "model": "model agrees with receptor",
+   "cells": 1122,
+   "people": 10,
+   "genes": 1771.0,
+   "rna_molecules": 4667.5,
+   "protein_molecules": 559.5,
+   "receptor_molecules": 76.0,
+   "doublet_score": 0.0211,
+   "top_tenth_by_doublet_score": 0.1319,
+   "two_lineage_proteins": 0.0558
+  },
+  {
+   "cohort": "Myeloma",
+   "receptor": "B cell",
+   "model": "model disagrees",
+   "cells": 320,
+   "people": 9,
+   "genes": 2476.5,
+   "rna_molecules": 9096.0,
+   "protein_molecules": 819.0,
+   "receptor_molecules": 276.0,
+   "doublet_score": 0.0546,
+   "top_tenth_by_doublet_score": 0.2719,
+   "two_lineage_proteins": 0.1684
+  },
+  {
+   "cohort": "Myeloma",
+   "receptor": "T cell",
+   "model": "model agrees with receptor",
+   "cells": 6987,
+   "people": 10,
+   "genes": 1914.0,
+   "rna_molecules": 4827.0,
+   "protein_molecules": 592.0,
+   "receptor_molecules": 17.0,
+   "doublet_score": 0.0304,
+   "top_tenth_by_doublet_score": 0.0653,
+   "two_lineage_proteins": 0.0254
+  },
+  {
+   "cohort": "Myeloma",
+   "receptor": "T cell",
+   "model": "model disagrees",
+   "cells": 404,
+   "people": 10,
+   "genes": 3539.5,
+   "rna_molecules": 10977.5,
+   "protein_molecules": 1545.0,
+   "receptor_molecules": 15.0,
+   "doublet_score": 0.2732,
+   "top_tenth_by_doublet_score": 0.854,
+   "two_lineage_proteins": 0.4963
+  },
+  {
+   "cohort": "Oesophageal cancer",
+   "receptor": "B cell",
+   "model": "model agrees with receptor",
+   "cells": 501,
+   "people": 6,
+   "genes": 679.0,
+   "rna_molecules": 1682.0,
+   "protein_molecules": 877.0,
+   "receptor_molecules": 11.0,
+   "doublet_score": 0.0212,
+   "top_tenth_by_doublet_score": 0.0559,
+   "two_lineage_proteins": 0.018
+  },
+  {
+   "cohort": "Oesophageal cancer",
+   "receptor": "B cell",
+   "model": "model disagrees",
+   "cells": 56,
+   "people": 5,
+   "genes": 854.0,
+   "rna_molecules": 2301.5,
+   "protein_molecules": 896.5,
+   "receptor_molecules": 67.0,
+   "doublet_score": 0.0706,
+   "top_tenth_by_doublet_score": 0.1964,
+   "two_lineage_proteins": 0.1071
+  },
+  {
+   "cohort": "Oesophageal cancer",
+   "receptor": "T cell",
+   "model": "model agrees with receptor",
+   "cells": 351,
+   "people": 6,
+   "genes": 860.0,
+   "rna_molecules": 2237.0,
+   "protein_molecules": 796.0,
+   "receptor_molecules": 6.0,
+   "doublet_score": 0.0417,
+   "top_tenth_by_doublet_score": 0.0826,
+   "two_lineage_proteins": 0.0028
+  },
+  {
+   "cohort": "Oesophageal cancer",
+   "receptor": "T cell",
+   "model": "model disagrees",
+   "cells": 4,
+   "people": 3,
+   "genes": 2019.0,
+   "rna_molecules": 6491.5,
+   "protein_molecules": 1593.5,
+   "receptor_molecules": 7.0,
+   "doublet_score": 0.2745,
+   "top_tenth_by_doublet_score": 1.0,
+   "two_lineage_proteins": 0.5
+  },
+  {
+   "cohort": "RAG deficiency and healthy",
+   "receptor": "B cell",
+   "model": "model agrees with receptor",
+   "cells": 5799,
+   "people": 11,
+   "genes": 1131.0,
+   "rna_molecules": 3118.0,
+   "protein_molecules": 1846.0,
+   "receptor_molecules": 46.0,
+   "doublet_score": 0.0199,
+   "top_tenth_by_doublet_score": 0.0447,
+   "two_lineage_proteins": NaN
+  },
+  {
+   "cohort": "RAG deficiency and healthy",
+   "receptor": "B cell",
+   "model": "model disagrees",
+   "cells": 92,
+   "people": 12,
+   "genes": 1700.0,
+   "rna_molecules": 5240.5,
+   "protein_molecules": 2147.0,
+   "receptor_molecules": 58.0,
+   "doublet_score": 0.0837,
+   "top_tenth_by_doublet_score": 0.5543,
+   "two_lineage_proteins": NaN
+  },
+  {
+   "cohort": "RAG deficiency and healthy",
+   "receptor": "T cell",
+   "model": "model agrees with receptor",
+   "cells": 4606,
+   "people": 17,
+   "genes": 1268.5,
+   "rna_molecules": 3531.5,
+   "protein_molecules": 1601.5,
+   "receptor_molecules": 11.0,
+   "doublet_score": 0.0253,
+   "top_tenth_by_doublet_score": 0.0677,
+   "two_lineage_proteins": NaN
+  },
+  {
+   "cohort": "RAG deficiency and healthy",
+   "receptor": "T cell",
+   "model": "model disagrees",
+   "cells": 47,
+   "people": 13,
+   "genes": 2421.0,
+   "rna_molecules": 9005.0,
+   "protein_molecules": 2361.0,
+   "receptor_molecules": 9.0,
+   "doublet_score": 0.1435,
+   "top_tenth_by_doublet_score": 0.7872,
+   "two_lineage_proteins": NaN
+  }
+ ],
+ "every classifier against the receptor": {
+  "Myeloma / B cell": {
+   "sum": 115,
+   "mean": 0.0798
+  },
+  "Myeloma / T cell": {
+   "sum": 276,
+   "mean": 0.0373
+  },
+  "Oesophageal cancer / B cell": {
+   "sum": 26,
+   "mean": 0.0467
+  },
+  "Oesophageal cancer / T cell": {
+   "sum": 3,
+   "mean": 0.0085
+  },
+  "RAG deficiency and healthy / B cell": {
+   "sum": 22,
+   "mean": 0.0037
+  },
+  "RAG deficiency and healthy / T cell": {
+   "sum": 37,
+   "mean": 0.008
+  }
+ },
+ "protein against receptor": [
+  {
+   "cohort": "Myeloma",
+   "receptor": "B cell",
+   "protein": "B cell",
+   "cells": 968,
+   "people": 10,
+   "genes": 1736.5,
+   "rna_molecules": 4556.0,
+   "protein_molecules": 532.5,
+   "receptor_molecules": 78.0,
+   "doublet_score": 0.0196,
+   "top_tenth_by_doublet_score": 0.1012,
+   "two_lineage_proteins": 0.0186
+  },
+  {
+   "cohort": "Myeloma",
+   "receptor": "B cell",
+   "protein": "CD14+ monocyte",
+   "cells": 19,
+   "people": 9,
+   "genes": 2880.0,
+   "rna_molecules": 7518.0,
+   "protein_molecules": 2078.0,
+   "receptor_molecules": 55.0,
+   "doublet_score": 0.1153,
+   "top_tenth_by_doublet_score": 0.5789,
+   "two_lineage_proteins": 0.0
+  },
+  {
+   "cohort": "Myeloma",
+   "receptor": "B cell",
+   "protein": "CD16+ monocyte",
+   "cells": 6,
+   "people": 4,
+   "genes": 3044.5,
+   "rna_molecules": 7933.5,
+   "protein_molecules": 2069.0,
+   "receptor_molecules": 34.0,
+   "doublet_score": 0.1856,
+   "top_tenth_by_doublet_score": 0.8333,
+   "two_lineage_proteins": 0.0
+  },
+  {
+   "cohort": "Myeloma",
+   "receptor": "B cell",
+   "protein": "Natural killer cell",
+   "cells": 118,
+   "people": 5,
+   "genes": 3040.5,
+   "rna_molecules": 15818.0,
+   "protein_molecules": 685.5,
+   "receptor_molecules": 6971.5,
+   "doublet_score": 0.0495,
+   "top_tenth_by_doublet_score": 0.0847,
+   "two_lineage_proteins": 0.0
+  },
+  {
+   "cohort": "Myeloma",
+   "receptor": "B cell",
+   "protein": "T cell",
+   "cells": 5,
+   "people": 3,
+   "genes": 1947.0,
+   "rna_molecules": 4985.0,
+   "protein_molecules": 1425.0,
+   "receptor_molecules": 70.0,
+   "doublet_score": 0.0525,
+   "top_tenth_by_doublet_score": 0.0,
+   "two_lineage_proteins": 0.0
+  },
+  {
+   "cohort": "Myeloma",
+   "receptor": "B cell",
+   "protein": "unnamed",
+   "cells": 326,
+   "people": 10,
+   "genes": 1928.5,
+   "rna_molecules": 5273.0,
+   "protein_molecules": 1100.0,
+   "receptor_molecules": 99.0,
+   "doublet_score": 0.0452,
+   "top_tenth_by_doublet_score": 0.3405,
+   "two_lineage_proteins": 0.3274
+  },
+  {
+   "cohort": "Myeloma",
+   "receptor": "T cell",
+   "protein": "B cell",
+   "cells": 6,
+   "people": 1,
+   "genes": 1346.0,
+   "rna_molecules": 2310.5,
+   "protein_molecules": 240.0,
+   "receptor_molecules": 6.0,
+   "doublet_score": 0.032,
+   "top_tenth_by_doublet_score": 0.0,
+   "two_lineage_proteins": 0.0
+  },
+  {
+   "cohort": "Myeloma",
+   "receptor": "T cell",
+   "protein": "CD14+ monocyte",
+   "cells": 10,
+   "people": 5,
+   "genes": 4203.5,
+   "rna_molecules": 13695.0,
+   "protein_molecules": 1829.5,
+   "receptor_molecules": 11.0,
+   "doublet_score": 0.2791,
+   "top_tenth_by_doublet_score": 1.0,
+   "two_lineage_proteins": 0.0
+  },
+  {
+   "cohort": "Myeloma",
+   "receptor": "T cell",
+   "protein": "CD16+ monocyte",
+   "cells": 4,
+   "people": 3,
+   "genes": 4309.0,
+   "rna_molecules": 15437.0,
+   "protein_molecules": 3477.0,
+   "receptor_molecules": 9.0,
+   "doublet_score": 0.2893,
+   "top_tenth_by_doublet_score": 1.0,
+   "two_lineage_proteins": 0.0
+  },
+  {
+   "cohort": "Myeloma",
+   "receptor": "T cell",
+   "protein": "Natural killer cell",
+   "cells": 4,
+   "people": 4,
+   "genes": 1589.0,
+   "rna_molecules": 3612.0,
+   "protein_molecules": 786.0,
+   "receptor_molecules": 7.0,
+   "doublet_score": 0.0432,
+   "top_tenth_by_doublet_score": 0.25,
+   "two_lineage_proteins": 0.0
+  },
+  {
+   "cohort": "Myeloma",
+   "receptor": "T cell",
+   "protein": "T cell",
+   "cells": 5420,
+   "people": 10,
+   "genes": 1900.0,
+   "rna_molecules": 4795.5,
+   "protein_molecules": 615.5,
+   "receptor_molecules": 17.0,
+   "doublet_score": 0.0311,
+   "top_tenth_by_doublet_score": 0.0685,
+   "two_lineage_proteins": 0.0037
+  },
+  {
+   "cohort": "Myeloma",
+   "receptor": "T cell",
+   "protein": "unnamed",
+   "cells": 1947,
+   "people": 10,
+   "genes": 2088.0,
+   "rna_molecules": 5420.0,
+   "protein_molecules": 591.0,
+   "receptor_molecules": 16.0,
+   "doublet_score": 0.0356,
+   "top_tenth_by_doublet_score": 0.2131,
+   "two_lineage_proteins": 0.1869
+  },
+  {
+   "cohort": "Oesophageal cancer",
+   "receptor": "B cell",
+   "protein": "B cell",
+   "cells": 292,
+   "people": 6,
+   "genes": 678.0,
+   "rna_molecules": 1698.5,
+   "protein_molecules": 893.0,
+   "receptor_molecules": 11.0,
+   "doublet_score": 0.0209,
+   "top_tenth_by_doublet_score": 0.0479,
+   "two_lineage_proteins": 0.0034
+  },
+  {
+   "cohort": "Oesophageal cancer",
+   "receptor": "B cell",
+   "protein": "CD14+ monocyte",
+   "cells": 1,
+   "people": 1,
+   "genes": 1587.0,
+   "rna_molecules": 4551.0,
+   "protein_molecules": 2233.0,
+   "receptor_molecules": 7.0,
+   "doublet_score": 0.0545,
+   "top_tenth_by_doublet_score": 0.0,
+   "two_lineage_proteins": 0.0
+  },
+  {
+   "cohort": "Oesophageal cancer",
+   "receptor": "B cell",
+   "protein": "Dendritic cell",
+   "cells": 1,
+   "people": 1,
+   "genes": 1339.0,
+   "rna_molecules": 3497.0,
+   "protein_molecules": 1390.0,
+   "receptor_molecules": 33.0,
+   "doublet_score": 0.0495,
+   "top_tenth_by_doublet_score": 0.0,
+   "two_lineage_proteins": 0.0
+  },
+  {
+   "cohort": "Oesophageal cancer",
+   "receptor": "B cell",
+   "protein": "Natural killer cell",
+   "cells": 1,
+   "people": 1,
+   "genes": 1228.0,
+   "rna_molecules": 3134.0,
+   "protein_molecules": 1005.0,
+   "receptor_molecules": 9.0,
+   "doublet_score": 0.3214,
+   "top_tenth_by_doublet_score": 1.0,
+   "two_lineage_proteins": 0.0
+  },
+  {
+   "cohort": "Oesophageal cancer",
+   "receptor": "B cell",
+   "protein": "T cell",
+   "cells": 5,
+   "people": 3,
+   "genes": 1113.0,
+   "rna_molecules": 3361.0,
+   "protein_molecules": 965.0,
+   "receptor_molecules": 17.0,
+   "doublet_score": 0.184,
+   "top_tenth_by_doublet_score": 0.6,
+   "two_lineage_proteins": 0.0
+  },
+  {
+   "cohort": "Oesophageal cancer",
+   "receptor": "B cell",
+   "protein": "unnamed",
+   "cells": 257,
+   "people": 6,
+   "genes": 712.0,
+   "rna_molecules": 1762.0,
+   "protein_molecules": 846.0,
+   "receptor_molecules": 14.0,
+   "doublet_score": 0.028,
+   "top_tenth_by_doublet_score": 0.0817,
+   "two_lineage_proteins": 0.0545
+  },
+  {
+   "cohort": "Oesophageal cancer",
+   "receptor": "T cell",
+   "protein": "T cell",
+   "cells": 242,
+   "people": 6,
+   "genes": 840.5,
+   "rna_molecules": 2282.5,
+   "protein_molecules": 808.0,
+   "receptor_molecules": 6.0,
+   "doublet_score": 0.0431,
+   "top_tenth_by_doublet_score": 0.0868,
+   "two_lineage_proteins": 0.0041
+  },
+  {
+   "cohort": "Oesophageal cancer",
+   "receptor": "T cell",
+   "protein": "unnamed",
+   "cells": 113,
+   "people": 6,
+   "genes": 913.0,
+   "rna_molecules": 2237.0,
+   "protein_molecules": 771.0,
+   "receptor_molecules": 6.0,
+   "doublet_score": 0.0392,
+   "top_tenth_by_doublet_score": 0.1062,
+   "two_lineage_proteins": 0.0177
+  }
+ ],
+ "states": [
+  {
+   "cohort": "Myeloma",
+   "receptor": "B cell",
+   "cells": 1442,
+   "people": 10,
+   "genes": 1814.5,
+   "rna_molecules": 4936.0,
+   "protein_molecules": 590.0,
+   "receptor_molecules": 87.0,
+   "doublet_score": 0.026,
+   "top_tenth_by_doublet_score": 0.163,
+   "two_lineage_proteins": 0.0787
+  },
+  {
+   "cohort": "Myeloma",
+   "receptor": "T cell",
+   "cells": 7391,
+   "people": 10,
+   "genes": 1943.0,
+   "rna_molecules": 4926.0,
+   "protein_molecules": 611.0,
+   "receptor_molecules": 17.0,
+   "doublet_score": 0.0321,
+   "top_tenth_by_doublet_score": 0.1084,
+   "two_lineage_proteins": 0.0511
+  },
+  {
+   "cohort": "Myeloma",
+   "receptor": "no receptor detected",
+   "cells": 56102,
+   "people": 10,
+   "genes": 1983.0,
+   "rna_molecules": 4676.0,
+   "protein_molecules": 891.0,
+   "receptor_molecules": 0.0,
+   "doublet_score": 0.0442,
+   "top_tenth_by_doublet_score": 0.0938,
+   "two_lineage_proteins": 0.0371
+  },
+  {
+   "cohort": "Myeloma",
+   "receptor": "partial",
+   "cells": 2860,
+   "people": 10,
+   "genes": 1584.0,
+   "rna_molecules": 3731.0,
+   "protein_molecules": 586.0,
+   "receptor_molecules": 7.0,
+   "doublet_score": 0.0392,
+   "top_tenth_by_doublet_score": 0.1329,
+   "two_lineage_proteins": 0.0734
+  },
+  {
+   "cohort": "Myeloma",
+   "receptor": "same-lineage excess",
+   "cells": 198,
+   "people": 9,
+   "genes": 2360.0,
+   "rna_molecules": 6444.5,
+   "protein_molecules": 703.0,
+   "receptor_molecules": 29.0,
+   "doublet_score": 0.0324,
+   "top_tenth_by_doublet_score": 0.2323,
+   "two_lineage_proteins": 0.0859
+  },
+  {
+   "cohort": "Myeloma",
+   "receptor": "two lineages",
+   "cells": 27,
+   "people": 7,
+   "genes": 3257.0,
+   "rna_molecules": 10428.0,
+   "protein_molecules": 1489.0,
+   "receptor_molecules": 79.0,
+   "doublet_score": 0.2276,
+   "top_tenth_by_doublet_score": 0.7407,
+   "two_lineage_proteins": 0.5926
+  },
+  {
+   "cohort": "Oesophageal cancer",
+   "receptor": "B cell",
+   "cells": 557,
+   "people": 6,
+   "genes": 696.0,
+   "rna_molecules": 1714.0,
+   "protein_molecules": 880.0,
+   "receptor_molecules": 12.0,
+   "doublet_score": 0.0235,
+   "top_tenth_by_doublet_score": 0.07,
+   "two_lineage_proteins": 0.0269
+  },
+  {
+   "cohort": "Oesophageal cancer",
+   "receptor": "T cell",
+   "cells": 355,
+   "people": 6,
+   "genes": 865.0,
+   "rna_molecules": 2250.0,
+   "protein_molecules": 800.0,
+   "receptor_molecules": 6.0,
+   "doublet_score": 0.0418,
+   "top_tenth_by_doublet_score": 0.093,
+   "two_lineage_proteins": 0.0085
+  },
+  {
+   "cohort": "Oesophageal cancer",
+   "receptor": "no receptor detected",
+   "cells": 9353,
+   "people": 6,
+   "genes": 720.0,
+   "rna_molecules": 1674.0,
+   "protein_molecules": 891.0,
+   "receptor_molecules": 0.0,
+   "doublet_score": 0.0445,
+   "top_tenth_by_doublet_score": 0.0948,
+   "two_lineage_proteins": 0.009
+  },
+  {
+   "cohort": "Oesophageal cancer",
+   "receptor": "partial",
+   "cells": 2759,
+   "people": 6,
+   "genes": 751.0,
+   "rna_molecules": 1901.0,
+   "protein_molecules": 799.0,
+   "receptor_molecules": 4.0,
+   "doublet_score": 0.0398,
+   "top_tenth_by_doublet_score": 0.1,
+   "two_lineage_proteins": 0.0181
+  },
+  {
+   "cohort": "Oesophageal cancer",
+   "receptor": "same-lineage excess",
+   "cells": 71,
+   "people": 6,
+   "genes": 1153.0,
+   "rna_molecules": 3105.0,
+   "protein_molecules": 860.0,
+   "receptor_molecules": 7.0,
+   "doublet_score": 0.0604,
+   "top_tenth_by_doublet_score": 0.2394,
+   "two_lineage_proteins": 0.0
+  },
+  {
+   "cohort": "Oesophageal cancer",
+   "receptor": "two lineages",
+   "cells": 1,
+   "people": 1,
+   "genes": 1549.0,
+   "rna_molecules": 4383.0,
+   "protein_molecules": 1346.0,
+   "receptor_molecules": 21.0,
+   "doublet_score": 0.4432,
+   "top_tenth_by_doublet_score": 1.0,
+   "two_lineage_proteins": 0.0
+  },
+  {
+   "cohort": "RAG deficiency and healthy",
+   "receptor": "B cell",
+   "cells": 5891,
+   "people": 13,
+   "genes": 1132.0,
+   "rna_molecules": 3123.0,
+   "protein_molecules": 1848.0,
+   "receptor_molecules": 47.0,
+   "doublet_score": 0.0201,
+   "top_tenth_by_doublet_score": 0.0526,
+   "two_lineage_proteins": NaN
+  },
+  {
+   "cohort": "RAG deficiency and healthy",
+   "receptor": "T cell",
+   "cells": 4653,
+   "people": 17,
+   "genes": 1272.0,
+   "rna_molecules": 3541.0,
+   "protein_molecules": 1604.0,
+   "receptor_molecules": 11.0,
+   "doublet_score": 0.0253,
+   "top_tenth_by_doublet_score": 0.075,
+   "two_lineage_proteins": NaN
+  },
+  {
+   "cohort": "RAG deficiency and healthy",
+   "receptor": "no receptor detected",
+   "cells": 48860,
+   "people": 17,
+   "genes": 1136.0,
+   "rna_molecules": 3002.0,
+   "protein_molecules": 2002.0,
+   "receptor_molecules": 0.0,
+   "doublet_score": 0.0344,
+   "top_tenth_by_doublet_score": 0.1046,
+   "two_lineage_proteins": NaN
+  },
+  {
+   "cohort": "RAG deficiency and healthy",
+   "receptor": "partial",
+   "cells": 6660,
+   "people": 16,
+   "genes": 1136.0,
+   "rna_molecules": 3266.5,
+   "protein_molecules": 1654.0,
+   "receptor_molecules": 5.0,
+   "doublet_score": 0.0303,
+   "top_tenth_by_doublet_score": 0.1179,
+   "two_lineage_proteins": NaN
+  },
+  {
+   "cohort": "RAG deficiency and healthy",
+   "receptor": "same-lineage excess",
+   "cells": 134,
+   "people": 9,
+   "genes": 1494.0,
+   "rna_molecules": 4526.0,
+   "protein_molecules": 2249.0,
+   "receptor_molecules": 25.0,
+   "doublet_score": 0.0231,
+   "top_tenth_by_doublet_score": 0.0373,
+   "two_lineage_proteins": NaN
+  },
+  {
+   "cohort": "RAG deficiency and healthy",
+   "receptor": "two lineages",
+   "cells": 9,
+   "people": 4,
+   "genes": 2311.0,
+   "rna_molecules": 7886.0,
+   "protein_molecules": 1670.0,
+   "receptor_molecules": 94.0,
+   "doublet_score": 0.3702,
+   "top_tenth_by_doublet_score": 0.8889,
+   "two_lineage_proteins": NaN
+  }
+ ],
+ "marker RNA, cells the new model names against the receptor": [
+  {
+   "cohort": "Myeloma",
+   "receptor": "B cell",
+   "stable-gene model": "CD14+ monocyte",
+   "CD3D": 0.024,
+   "CD3E": 0.096,
+   "CD8A": 0.048,
+   "CD8B": 0.048,
+   "CD4": 0.336,
+   "MS4A1": 0.256,
+   "CD79A": 0.304,
+   "LYZ": 0.984,
+   "S100A8": 1.0,
+   "NKG7": 0.264,
+   "GNLY": 0.312,
+   "NCAM1": 0.08,
+   "KLRF1": 0.0,
+   "MZB1": 0.688,
+   "SDC1": 0.096,
+   "TNFRSF17": 0.136,
+   "MKI67": 0.008,
+   "HBB": 0.008,
+   "PPBP": 0.08,
+   "cells": 125
+  },
+  {
+   "cohort": "Myeloma",
+   "receptor": "B cell",
+   "stable-gene model": "CD16+ monocyte",
+   "CD3D": 0.053,
+   "CD3E": 0.105,
+   "CD8A": 0.0,
+   "CD8B": 0.0,
+   "CD4": 0.737,
+   "MS4A1": 0.684,
+   "CD79A": 0.632,
+   "LYZ": 0.947,
+   "S100A8": 0.947,
+   "NKG7": 0.526,
+   "GNLY": 0.316,
+   "NCAM1": 0.211,
+   "KLRF1": 0.105,
+   "MZB1": 0.316,
+   "SDC1": 0.053,
+   "TNFRSF17": 0.105,
+   "MKI67": 0.0,
+   "HBB": 0.0,
+   "PPBP": 0.0,
+   "cells": 19
+  },
+  {
+   "cohort": "Myeloma",
+   "receptor": "B cell",
+   "stable-gene model": "CD4+ T cell",
+   "CD3D": 0.0,
+   "CD3E": 0.0,
+   "CD8A": 0.0,
+   "CD8B": 0.0,
+   "CD4": 0.5,
+   "MS4A1": 0.5,
+   "CD79A": 0.5,
+   "LYZ": 1.0,
+   "S100A8": 1.0,
+   "NKG7": 0.0,
+   "GNLY": 0.0,
+   "NCAM1": 0.0,
+   "KLRF1": 0.0,
+   "MZB1": 0.0,
+   "SDC1": 0.0,
+   "TNFRSF17": 0.0,
+   "MKI67": 0.0,
+   "HBB": 0.0,
+   "PPBP": 0.0,
+   "cells": 2
+  },
+  {
+   "cohort": "Myeloma",
+   "receptor": "B cell",
+   "stable-gene model": "CD8+ T cell",
+   "CD3D": 1.0,
+   "CD3E": 1.0,
+   "CD8A": 1.0,
+   "CD8B": 1.0,
+   "CD4": 0.5,
+   "MS4A1": 1.0,
+   "CD79A": 1.0,
+   "LYZ": 0.5,
+   "S100A8": 0.5,
+   "NKG7": 1.0,
+   "GNLY": 1.0,
+   "NCAM1": 1.0,
+   "KLRF1": 0.5,
+   "MZB1": 0.5,
+   "SDC1": 0.0,
+   "TNFRSF17": 0.0,
+   "MKI67": 0.0,
+   "HBB": 0.0,
+   "PPBP": 0.0,
+   "cells": 2
+  },
+  {
+   "cohort": "Myeloma",
+   "receptor": "B cell",
+   "stable-gene model": "Dendritic cell",
+   "CD3D": 0.0,
+   "CD3E": 0.042,
+   "CD8A": 0.03,
+   "CD8B": 0.012,
+   "CD4": 0.127,
+   "MS4A1": 0.048,
+   "CD79A": 0.139,
+   "LYZ": 0.6,
+   "S100A8": 0.558,
+   "NKG7": 0.079,
+   "GNLY": 0.067,
+   "NCAM1": 0.473,
+   "KLRF1": 0.006,
+   "MZB1": 0.927,
+   "SDC1": 0.43,
+   "TNFRSF17": 0.715,
+   "MKI67": 0.018,
+   "HBB": 0.0,
+   "PPBP": 0.036,
+   "cells": 165
+  },
+  {
+   "cohort": "Myeloma",
+   "receptor": "B cell",
+   "stable-gene model": "Natural killer cell",
+   "CD3D": 0.429,
+   "CD3E": 0.571,
+   "CD8A": 0.286,
+   "CD8B": 0.286,
+   "CD4": 0.0,
+   "MS4A1": 0.714,
+   "CD79A": 0.857,
+   "LYZ": 0.286,
+   "S100A8": 0.429,
+   "NKG7": 1.0,
+   "GNLY": 1.0,
+   "NCAM1": 0.857,
+   "KLRF1": 1.0,
+   "MZB1": 0.143,
+   "SDC1": 0.0,
+   "TNFRSF17": 0.0,
+   "MKI67": 0.143,
+   "HBB": 0.0,
+   "PPBP": 0.0,
+   "cells": 7
+  },
+  {
+   "cohort": "Myeloma",
+   "receptor": "T cell",
+   "stable-gene model": "B cell",
+   "CD3D": 1.0,
+   "CD3E": 0.667,
+   "CD8A": 0.333,
+   "CD8B": 0.333,
+   "CD4": 0.333,
+   "MS4A1": 0.667,
+   "CD79A": 0.0,
+   "LYZ": 0.0,
+   "S100A8": 0.333,
+   "NKG7": 0.667,
+   "GNLY": 0.333,
+   "NCAM1": 0.0,
+   "KLRF1": 0.333,
+   "MZB1": 0.0,
+   "SDC1": 0.0,
+   "TNFRSF17": 0.0,
+   "MKI67": 0.0,
+   "HBB": 0.0,
+   "PPBP": 0.0,
+   "cells": 3
+  },
+  {
+   "cohort": "Myeloma",
+   "receptor": "T cell",
+   "stable-gene model": "CD14+ monocyte",
+   "CD3D": 0.919,
+   "CD3E": 0.965,
+   "CD8A": 0.606,
+   "CD8B": 0.641,
+   "CD4": 0.606,
+   "MS4A1": 0.005,
+   "CD79A": 0.015,
+   "LYZ": 0.995,
+   "S100A8": 0.985,
+   "NKG7": 0.732,
+   "GNLY": 0.338,
+   "NCAM1": 0.061,
+   "KLRF1": 0.066,
+   "MZB1": 0.005,
+   "SDC1": 0.0,
+   "TNFRSF17": 0.0,
+   "MKI67": 0.051,
+   "HBB": 0.005,
+   "PPBP": 0.03,
+   "cells": 198
+  },
+  {
+   "cohort": "Myeloma",
+   "receptor": "T cell",
+   "stable-gene model": "CD16+ monocyte",
+   "CD3D": 0.973,
+   "CD3E": 1.0,
+   "CD8A": 0.644,
+   "CD8B": 0.658,
+   "CD4": 0.644,
+   "MS4A1": 0.0,
+   "CD79A": 0.055,
+   "LYZ": 0.932,
+   "S100A8": 0.863,
+   "NKG7": 0.849,
+   "GNLY": 0.507,
+   "NCAM1": 0.151,
+   "KLRF1": 0.219,
+   "MZB1": 0.0,
+   "SDC1": 0.0,
+   "TNFRSF17": 0.0,
+   "MKI67": 0.082,
+   "HBB": 0.014,
+   "PPBP": 0.027,
+   "cells": 73
+  },
+  {
+   "cohort": "Myeloma",
+   "receptor": "T cell",
+   "stable-gene model": "Dendritic cell",
+   "CD3D": 0.841,
+   "CD3E": 0.773,
+   "CD8A": 0.432,
+   "CD8B": 0.409,
+   "CD4": 0.568,
+   "MS4A1": 0.0,
+   "CD79A": 0.091,
+   "LYZ": 0.864,
+   "S100A8": 0.795,
+   "NKG7": 0.659,
+   "GNLY": 0.636,
+   "NCAM1": 0.091,
+   "KLRF1": 0.045,
+   "MZB1": 0.136,
+   "SDC1": 0.0,
+   "TNFRSF17": 0.0,
+   "MKI67": 0.114,
+   "HBB": 0.0,
+   "PPBP": 0.068,
+   "cells": 44
+  },
+  {
+   "cohort": "Myeloma",
+   "receptor": "T cell",
+   "stable-gene model": "Natural killer cell",
+   "CD3D": 0.872,
+   "CD3E": 0.965,
+   "CD8A": 0.709,
+   "CD8B": 0.547,
+   "CD4": 0.105,
+   "MS4A1": 0.035,
+   "CD79A": 0.0,
+   "LYZ": 0.291,
+   "S100A8": 0.384,
+   "NKG7": 1.0,
+   "GNLY": 0.988,
+   "NCAM1": 0.523,
+   "KLRF1": 0.733,
+   "MZB1": 0.035,
+   "SDC1": 0.0,
+   "TNFRSF17": 0.0,
+   "MKI67": 0.023,
+   "HBB": 0.012,
+   "PPBP": 0.012,
+   "cells": 86
+  },
+  {
+   "cohort": "Oesophageal cancer",
+   "receptor": "B cell",
+   "stable-gene model": "CD14+ monocyte",
+   "CD3D": 0.312,
+   "CD3E": 0.562,
+   "CD8A": 0.062,
+   "CD8B": 0.062,
+   "CD4": 0.0,
+   "MS4A1": 0.062,
+   "CD79A": 0.125,
+   "LYZ": 1.0,
+   "S100A8": 1.0,
+   "NKG7": 0.438,
+   "GNLY": 0.375,
+   "NCAM1": 0.0,
+   "KLRF1": 0.0,
+   "MZB1": 0.25,
+   "SDC1": 0.0,
+   "TNFRSF17": 0.062,
+   "MKI67": 0.062,
+   "HBB": 0.312,
+   "PPBP": 0.125,
+   "cells": 16
+  },
+  {
+   "cohort": "Oesophageal cancer",
+   "receptor": "B cell",
+   "stable-gene model": "CD4+ T cell",
+   "CD3D": 0.857,
+   "CD3E": 0.714,
+   "CD8A": 0.0,
+   "CD8B": 0.0,
+   "CD4": 0.286,
+   "MS4A1": 0.143,
+   "CD79A": 0.571,
+   "LYZ": 0.286,
+   "S100A8": 0.143,
+   "NKG7": 0.0,
+   "GNLY": 0.143,
+   "NCAM1": 0.0,
+   "KLRF1": 0.0,
+   "MZB1": 0.143,
+   "SDC1": 0.0,
+   "TNFRSF17": 0.0,
+   "MKI67": 0.0,
+   "HBB": 0.143,
+   "PPBP": 0.143,
+   "cells": 7
+  },
+  {
+   "cohort": "Oesophageal cancer",
+   "receptor": "B cell",
+   "stable-gene model": "CD8+ T cell",
+   "CD3D": 0.25,
+   "CD3E": 0.5,
+   "CD8A": 0.5,
+   "CD8B": 0.5,
+   "CD4": 0.0,
+   "MS4A1": 0.25,
+   "CD79A": 0.75,
+   "LYZ": 0.5,
+   "S100A8": 0.5,
+   "NKG7": 1.0,
+   "GNLY": 0.25,
+   "NCAM1": 0.0,
+   "KLRF1": 0.0,
+   "MZB1": 0.0,
+   "SDC1": 0.0,
+   "TNFRSF17": 0.0,
+   "MKI67": 0.0,
+   "HBB": 0.25,
+   "PPBP": 0.0,
+   "cells": 4
+  },
+  {
+   "cohort": "Oesophageal cancer",
+   "receptor": "B cell",
+   "stable-gene model": "Dendritic cell",
+   "CD3D": 0.179,
+   "CD3E": 0.214,
+   "CD8A": 0.071,
+   "CD8B": 0.0,
+   "CD4": 0.071,
+   "MS4A1": 0.107,
+   "CD79A": 0.464,
+   "LYZ": 0.536,
+   "S100A8": 0.5,
+   "NKG7": 0.179,
+   "GNLY": 0.214,
+   "NCAM1": 0.036,
+   "KLRF1": 0.0,
+   "MZB1": 0.571,
+   "SDC1": 0.0,
+   "TNFRSF17": 0.214,
+   "MKI67": 0.036,
+   "HBB": 0.143,
+   "PPBP": 0.214,
+   "cells": 28
+  },
+  {
+   "cohort": "Oesophageal cancer",
+   "receptor": "B cell",
+   "stable-gene model": "Natural killer cell",
+   "CD3D": 0.0,
+   "CD3E": 0.0,
+   "CD8A": 0.0,
+   "CD8B": 0.0,
+   "CD4": 0.0,
+   "MS4A1": 0.0,
+   "CD79A": 1.0,
+   "LYZ": 0.0,
+   "S100A8": 0.0,
+   "NKG7": 1.0,
+   "GNLY": 1.0,
+   "NCAM1": 1.0,
+   "KLRF1": 1.0,
+   "MZB1": 0.0,
+   "SDC1": 0.0,
+   "TNFRSF17": 0.0,
+   "MKI67": 0.0,
+   "HBB": 0.0,
+   "PPBP": 0.0,
+   "cells": 1
+  },
+  {
+   "cohort": "Oesophageal cancer",
+   "receptor": "T cell",
+   "stable-gene model": "CD14+ monocyte",
+   "CD3D": 1.0,
+   "CD3E": 1.0,
+   "CD8A": 0.0,
+   "CD8B": 0.0,
+   "CD4": 0.0,
+   "MS4A1": 0.0,
+   "CD79A": 0.0,
+   "LYZ": 1.0,
+   "S100A8": 1.0,
+   "NKG7": 0.0,
+   "GNLY": 0.0,
+   "NCAM1": 0.0,
+   "KLRF1": 0.0,
+   "MZB1": 0.0,
+   "SDC1": 0.0,
+   "TNFRSF17": 0.0,
+   "MKI67": 0.0,
+   "HBB": 0.0,
+   "PPBP": 0.0,
+   "cells": 1
+  },
+  {
+   "cohort": "Oesophageal cancer",
+   "receptor": "T cell",
+   "stable-gene model": "CD16+ monocyte",
+   "CD3D": 1.0,
+   "CD3E": 1.0,
+   "CD8A": 1.0,
+   "CD8B": 0.0,
+   "CD4": 1.0,
+   "MS4A1": 0.0,
+   "CD79A": 0.0,
+   "LYZ": 1.0,
+   "S100A8": 1.0,
+   "NKG7": 1.0,
+   "GNLY": 1.0,
+   "NCAM1": 0.0,
+   "KLRF1": 1.0,
+   "MZB1": 0.0,
+   "SDC1": 0.0,
+   "TNFRSF17": 0.0,
+   "MKI67": 0.0,
+   "HBB": 0.0,
+   "PPBP": 0.0,
+   "cells": 1
+  },
+  {
+   "cohort": "Oesophageal cancer",
+   "receptor": "T cell",
+   "stable-gene model": "Dendritic cell",
+   "CD3D": 0.0,
+   "CD3E": 1.0,
+   "CD8A": 0.0,
+   "CD8B": 0.0,
+   "CD4": 0.0,
+   "MS4A1": 0.0,
+   "CD79A": 0.0,
+   "LYZ": 1.0,
+   "S100A8": 1.0,
+   "NKG7": 1.0,
+   "GNLY": 0.0,
+   "NCAM1": 0.0,
+   "KLRF1": 0.0,
+   "MZB1": 0.0,
+   "SDC1": 0.0,
+   "TNFRSF17": 0.0,
+   "MKI67": 0.0,
+   "HBB": 0.0,
+   "PPBP": 0.0,
+   "cells": 1
+  },
+  {
+   "cohort": "Oesophageal cancer",
+   "receptor": "T cell",
+   "stable-gene model": "Natural killer cell",
+   "CD3D": 0.0,
+   "CD3E": 1.0,
+   "CD8A": 0.0,
+   "CD8B": 0.0,
+   "CD4": 0.0,
+   "MS4A1": 0.0,
+   "CD79A": 0.0,
+   "LYZ": 0.0,
+   "S100A8": 1.0,
+   "NKG7": 1.0,
+   "GNLY": 1.0,
+   "NCAM1": 0.0,
+   "KLRF1": 0.0,
+   "MZB1": 0.0,
+   "SDC1": 0.0,
+   "TNFRSF17": 0.0,
+   "MKI67": 0.0,
+   "HBB": 0.0,
+   "PPBP": 0.0,
+   "cells": 1
+  },
+  {
+   "cohort": "RAG deficiency and healthy",
+   "receptor": "B cell",
+   "stable-gene model": "CD14+ monocyte",
+   "CD3D": 0.133,
+   "CD3E": 0.133,
+   "CD8A": 0.067,
+   "CD8B": 0.067,
+   "CD4": 0.333,
+   "MS4A1": 0.667,
+   "CD79A": 0.533,
+   "LYZ": 1.0,
+   "S100A8": 0.933,
+   "NKG7": 0.067,
+   "GNLY": 0.133,
+   "NCAM1": 0.0,
+   "KLRF1": 0.0,
+   "MZB1": 0.133,
+   "SDC1": 0.0,
+   "TNFRSF17": 0.0,
+   "MKI67": 0.0,
+   "HBB": 0.067,
+   "PPBP": 0.0,
+   "cells": 15
+  },
+  {
+   "cohort": "RAG deficiency and healthy",
+   "receptor": "B cell",
+   "stable-gene model": "CD16+ monocyte",
+   "CD3D": 0.0,
+   "CD3E": 0.0,
+   "CD8A": 0.0,
+   "CD8B": 0.0,
+   "CD4": 0.75,
+   "MS4A1": 0.5,
+   "CD79A": 0.5,
+   "LYZ": 1.0,
+   "S100A8": 0.75,
+   "NKG7": 0.5,
+   "GNLY": 0.5,
+   "NCAM1": 0.0,
+   "KLRF1": 0.0,
+   "MZB1": 0.0,
+   "SDC1": 0.0,
+   "TNFRSF17": 0.25,
+   "MKI67": 0.0,
+   "HBB": 0.0,
+   "PPBP": 0.0,
+   "cells": 4
+  },
+  {
+   "cohort": "RAG deficiency and healthy",
+   "receptor": "B cell",
+   "stable-gene model": "CD4+ T cell",
+   "CD3D": 0.667,
+   "CD3E": 0.667,
+   "CD8A": 0.0,
+   "CD8B": 0.0,
+   "CD4": 0.0,
+   "MS4A1": 0.667,
+   "CD79A": 0.333,
+   "LYZ": 0.667,
+   "S100A8": 0.0,
+   "NKG7": 0.0,
+   "GNLY": 0.0,
+   "NCAM1": 0.0,
+   "KLRF1": 0.0,
+   "MZB1": 0.0,
+   "SDC1": 0.0,
+   "TNFRSF17": 0.0,
+   "MKI67": 0.0,
+   "HBB": 0.0,
+   "PPBP": 0.0,
+   "cells": 3
+  },
+  {
+   "cohort": "RAG deficiency and healthy",
+   "receptor": "B cell",
+   "stable-gene model": "CD8+ T cell",
+   "CD3D": 1.0,
+   "CD3E": 1.0,
+   "CD8A": 0.5,
+   "CD8B": 0.5,
+   "CD4": 0.0,
+   "MS4A1": 0.5,
+   "CD79A": 0.75,
+   "LYZ": 0.25,
+   "S100A8": 0.25,
+   "NKG7": 0.75,
+   "GNLY": 0.5,
+   "NCAM1": 0.0,
+   "KLRF1": 0.0,
+   "MZB1": 0.25,
+   "SDC1": 0.0,
+   "TNFRSF17": 0.0,
+   "MKI67": 0.0,
+   "HBB": 0.25,
+   "PPBP": 0.0,
+   "cells": 4
+  },
+  {
+   "cohort": "RAG deficiency and healthy",
+   "receptor": "B cell",
+   "stable-gene model": "Dendritic cell",
+   "CD3D": 0.031,
+   "CD3E": 0.062,
+   "CD8A": 0.015,
+   "CD8B": 0.0,
+   "CD4": 0.046,
+   "MS4A1": 0.308,
+   "CD79A": 0.723,
+   "LYZ": 0.462,
+   "S100A8": 0.2,
+   "NKG7": 0.015,
+   "GNLY": 0.092,
+   "NCAM1": 0.0,
+   "KLRF1": 0.0,
+   "MZB1": 0.723,
+   "SDC1": 0.092,
+   "TNFRSF17": 0.585,
+   "MKI67": 0.231,
+   "HBB": 0.077,
+   "PPBP": 0.031,
+   "cells": 65
+  },
+  {
+   "cohort": "RAG deficiency and healthy",
+   "receptor": "B cell",
+   "stable-gene model": "Natural killer cell",
+   "CD3D": 0.0,
+   "CD3E": 0.0,
+   "CD8A": 0.0,
+   "CD8B": 0.0,
+   "CD4": 0.0,
+   "MS4A1": 1.0,
+   "CD79A": 1.0,
+   "LYZ": 0.0,
+   "S100A8": 1.0,
+   "NKG7": 1.0,
+   "GNLY": 1.0,
+   "NCAM1": 0.0,
+   "KLRF1": 1.0,
+   "MZB1": 1.0,
+   "SDC1": 0.0,
+   "TNFRSF17": 0.0,
+   "MKI67": 0.0,
+   "HBB": 0.0,
+   "PPBP": 0.0,
+   "cells": 1
+  },
+  {
+   "cohort": "RAG deficiency and healthy",
+   "receptor": "T cell",
+   "stable-gene model": "CD14+ monocyte",
+   "CD3D": 0.714,
+   "CD3E": 0.857,
+   "CD8A": 0.19,
+   "CD8B": 0.333,
+   "CD4": 0.238,
+   "MS4A1": 0.0,
+   "CD79A": 0.095,
+   "LYZ": 0.952,
+   "S100A8": 0.952,
+   "NKG7": 0.619,
+   "GNLY": 0.333,
+   "NCAM1": 0.048,
+   "KLRF1": 0.048,
+   "MZB1": 0.0,
+   "SDC1": 0.0,
+   "TNFRSF17": 0.0,
+   "MKI67": 0.0,
+   "HBB": 0.048,
+   "PPBP": 0.048,
+   "cells": 21
+  },
+  {
+   "cohort": "RAG deficiency and healthy",
+   "receptor": "T cell",
+   "stable-gene model": "CD16+ monocyte",
+   "CD3D": 0.889,
+   "CD3E": 0.889,
+   "CD8A": 0.556,
+   "CD8B": 0.444,
+   "CD4": 0.556,
+   "MS4A1": 0.0,
+   "CD79A": 0.0,
+   "LYZ": 1.0,
+   "S100A8": 0.444,
+   "NKG7": 0.667,
+   "GNLY": 0.444,
+   "NCAM1": 0.0,
+   "KLRF1": 0.0,
+   "MZB1": 0.0,
+   "SDC1": 0.0,
+   "TNFRSF17": 0.0,
+   "MKI67": 0.0,
+   "HBB": 0.0,
+   "PPBP": 0.333,
+   "cells": 9
+  },
+  {
+   "cohort": "RAG deficiency and healthy",
+   "receptor": "T cell",
+   "stable-gene model": "Dendritic cell",
+   "CD3D": 0.769,
+   "CD3E": 0.769,
+   "CD8A": 0.385,
+   "CD8B": 0.462,
+   "CD4": 0.538,
+   "MS4A1": 0.077,
+   "CD79A": 0.077,
+   "LYZ": 0.846,
+   "S100A8": 0.385,
+   "NKG7": 0.385,
+   "GNLY": 0.308,
+   "NCAM1": 0.077,
+   "KLRF1": 0.0,
+   "MZB1": 0.0,
+   "SDC1": 0.0,
+   "TNFRSF17": 0.0,
+   "MKI67": 0.077,
+   "HBB": 0.077,
+   "PPBP": 0.0,
+   "cells": 13
+  },
+  {
+   "cohort": "RAG deficiency and healthy",
+   "receptor": "T cell",
+   "stable-gene model": "Natural killer cell",
+   "CD3D": 0.75,
+   "CD3E": 1.0,
+   "CD8A": 0.75,
+   "CD8B": 0.0,
+   "CD4": 0.5,
+   "MS4A1": 0.25,
+   "CD79A": 0.25,
+   "LYZ": 0.5,
+   "S100A8": 0.25,
+   "NKG7": 1.0,
+   "GNLY": 1.0,
+   "NCAM1": 0.0,
+   "KLRF1": 0.75,
+   "MZB1": 0.0,
+   "SDC1": 0.0,
+   "TNFRSF17": 0.0,
+   "MKI67": 0.0,
+   "HBB": 0.25,
+   "PPBP": 0.0,
+   "cells": 4
+  }
+ ],
+ "marker RNA, cells the proteins name against the receptor": [
+  {
+   "cohort": "Myeloma",
+   "receptor": "B cell",
+   "protein": "CD14+ monocyte",
+   "CD3D": 0.0,
+   "CD3E": 0.0,
+   "CD8A": 0.053,
+   "CD8B": 0.0,
+   "CD4": 0.526,
+   "MS4A1": 0.526,
+   "CD79A": 0.526,
+   "LYZ": 0.895,
+   "S100A8": 1.0,
+   "NKG7": 0.211,
+   "GNLY": 0.0,
+   "NCAM1": 0.0,
+   "KLRF1": 0.0,
+   "MZB1": 0.316,
+   "SDC1": 0.053,
+   "TNFRSF17": 0.0,
+   "MKI67": 0.0,
+   "HBB": 0.053,
+   "PPBP": 0.053,
+   "cells": 19,
+   "people": 9
+  },
+  {
+   "cohort": "Myeloma",
+   "receptor": "B cell",
+   "protein": "CD16+ monocyte",
+   "CD3D": 0.0,
+   "CD3E": 0.0,
+   "CD8A": 0.0,
+   "CD8B": 0.0,
+   "CD4": 0.667,
+   "MS4A1": 0.667,
+   "CD79A": 0.667,
+   "LYZ": 1.0,
+   "S100A8": 1.0,
+   "NKG7": 0.333,
+   "GNLY": 0.167,
+   "NCAM1": 0.0,
+   "KLRF1": 0.0,
+   "MZB1": 0.167,
+   "SDC1": 0.0,
+   "TNFRSF17": 0.167,
+   "MKI67": 0.0,
+   "HBB": 0.0,
+   "PPBP": 0.0,
+   "cells": 6,
+   "people": 4
+  },
+  {
+   "cohort": "Myeloma",
+   "receptor": "B cell",
+   "protein": "Natural killer cell",
+   "CD3D": 0.0,
+   "CD3E": 0.034,
+   "CD8A": 0.008,
+   "CD8B": 0.008,
+   "CD4": 0.042,
+   "MS4A1": 0.0,
+   "CD79A": 0.042,
+   "LYZ": 0.525,
+   "S100A8": 0.449,
+   "NKG7": 0.025,
+   "GNLY": 0.042,
+   "NCAM1": 0.644,
+   "KLRF1": 0.008,
+   "MZB1": 0.975,
+   "SDC1": 0.542,
+   "TNFRSF17": 0.856,
+   "MKI67": 0.017,
+   "HBB": 0.0,
+   "PPBP": 0.008,
+   "cells": 118,
+   "people": 5
+  },
+  {
+   "cohort": "Myeloma",
+   "receptor": "B cell",
+   "protein": "T cell",
+   "CD3D": 0.0,
+   "CD3E": 0.0,
+   "CD8A": 0.0,
+   "CD8B": 0.0,
+   "CD4": 0.0,
+   "MS4A1": 0.6,
+   "CD79A": 0.6,
+   "LYZ": 0.6,
+   "S100A8": 0.4,
+   "NKG7": 0.0,
+   "GNLY": 0.0,
+   "NCAM1": 0.2,
+   "KLRF1": 0.0,
+   "MZB1": 0.2,
+   "SDC1": 0.0,
+   "TNFRSF17": 0.2,
+   "MKI67": 0.2,
+   "HBB": 0.0,
+   "PPBP": 0.0,
+   "cells": 5,
+   "people": 3
+  },
+  {
+   "cohort": "Myeloma",
+   "receptor": "T cell",
+   "protein": "B cell",
+   "CD3D": 0.333,
+   "CD3E": 0.333,
+   "CD8A": 0.0,
+   "CD8B": 0.0,
+   "CD4": 0.333,
+   "MS4A1": 0.0,
+   "CD79A": 0.0,
+   "LYZ": 1.0,
+   "S100A8": 1.0,
+   "NKG7": 0.167,
+   "GNLY": 0.833,
+   "NCAM1": 0.333,
+   "KLRF1": 0.0,
+   "MZB1": 0.0,
+   "SDC1": 0.0,
+   "TNFRSF17": 0.0,
+   "MKI67": 0.333,
+   "HBB": 0.0,
+   "PPBP": 0.167,
+   "cells": 6,
+   "people": 1
+  },
+  {
+   "cohort": "Myeloma",
+   "receptor": "T cell",
+   "protein": "CD14+ monocyte",
+   "CD3D": 0.9,
+   "CD3E": 1.0,
+   "CD8A": 0.8,
+   "CD8B": 0.8,
+   "CD4": 0.8,
+   "MS4A1": 0.0,
+   "CD79A": 0.0,
+   "LYZ": 1.0,
+   "S100A8": 1.0,
+   "NKG7": 0.8,
+   "GNLY": 0.2,
+   "NCAM1": 0.0,
+   "KLRF1": 0.3,
+   "MZB1": 0.1,
+   "SDC1": 0.0,
+   "TNFRSF17": 0.0,
+   "MKI67": 0.0,
+   "HBB": 0.0,
+   "PPBP": 0.0,
+   "cells": 10,
+   "people": 5
+  },
+  {
+   "cohort": "Myeloma",
+   "receptor": "T cell",
+   "protein": "CD16+ monocyte",
+   "CD3D": 0.75,
+   "CD3E": 1.0,
+   "CD8A": 0.5,
+   "CD8B": 0.75,
+   "CD4": 0.5,
+   "MS4A1": 0.0,
+   "CD79A": 0.0,
+   "LYZ": 1.0,
+   "S100A8": 0.75,
+   "NKG7": 0.75,
+   "GNLY": 0.5,
+   "NCAM1": 0.25,
+   "KLRF1": 0.5,
+   "MZB1": 0.0,
+   "SDC1": 0.0,
+   "TNFRSF17": 0.0,
+   "MKI67": 0.25,
+   "HBB": 0.0,
+   "PPBP": 0.0,
+   "cells": 4,
+   "people": 3
+  },
+  {
+   "cohort": "Myeloma",
+   "receptor": "T cell",
+   "protein": "Natural killer cell",
+   "CD3D": 0.5,
+   "CD3E": 0.5,
+   "CD8A": 0.25,
+   "CD8B": 0.0,
+   "CD4": 0.0,
+   "MS4A1": 0.0,
+   "CD79A": 0.0,
+   "LYZ": 0.5,
+   "S100A8": 0.75,
+   "NKG7": 0.75,
+   "GNLY": 1.0,
+   "NCAM1": 0.5,
+   "KLRF1": 0.75,
+   "MZB1": 0.25,
+   "SDC1": 0.0,
+   "TNFRSF17": 0.0,
+   "MKI67": 0.25,
+   "HBB": 0.0,
+   "PPBP": 0.25,
+   "cells": 4,
+   "people": 4
+  },
+  {
+   "cohort": "Oesophageal cancer",
+   "receptor": "B cell",
+   "protein": "CD14+ monocyte",
+   "CD3D": 0.0,
+   "CD3E": 0.0,
+   "CD8A": 0.0,
+   "CD8B": 0.0,
+   "CD4": 0.0,
+   "MS4A1": 1.0,
+   "CD79A": 1.0,
+   "LYZ": 1.0,
+   "S100A8": 1.0,
+   "NKG7": 0.0,
+   "GNLY": 0.0,
+   "NCAM1": 0.0,
+   "KLRF1": 0.0,
+   "MZB1": 0.0,
+   "SDC1": 0.0,
+   "TNFRSF17": 0.0,
+   "MKI67": 0.0,
+   "HBB": 0.0,
+   "PPBP": 0.0,
+   "cells": 1,
+   "people": 1
+  },
+  {
+   "cohort": "Oesophageal cancer",
+   "receptor": "B cell",
+   "protein": "Dendritic cell",
+   "CD3D": 0.0,
+   "CD3E": 0.0,
+   "CD8A": 0.0,
+   "CD8B": 0.0,
+   "CD4": 1.0,
+   "MS4A1": 1.0,
+   "CD79A": 1.0,
+   "LYZ": 0.0,
+   "S100A8": 0.0,
+   "NKG7": 0.0,
+   "GNLY": 0.0,
+   "NCAM1": 0.0,
+   "KLRF1": 0.0,
+   "MZB1": 0.0,
+   "SDC1": 0.0,
+   "TNFRSF17": 0.0,
+   "MKI67": 0.0,
+   "HBB": 0.0,
+   "PPBP": 0.0,
+   "cells": 1,
+   "people": 1
+  },
+  {
+   "cohort": "Oesophageal cancer",
+   "receptor": "B cell",
+   "protein": "Natural killer cell",
+   "CD3D": 0.0,
+   "CD3E": 0.0,
+   "CD8A": 0.0,
+   "CD8B": 0.0,
+   "CD4": 0.0,
+   "MS4A1": 0.0,
+   "CD79A": 1.0,
+   "LYZ": 0.0,
+   "S100A8": 0.0,
+   "NKG7": 1.0,
+   "GNLY": 1.0,
+   "NCAM1": 1.0,
+   "KLRF1": 1.0,
+   "MZB1": 0.0,
+   "SDC1": 0.0,
+   "TNFRSF17": 0.0,
+   "MKI67": 0.0,
+   "HBB": 0.0,
+   "PPBP": 0.0,
+   "cells": 1,
+   "people": 1
+  },
+  {
+   "cohort": "Oesophageal cancer",
+   "receptor": "B cell",
+   "protein": "T cell",
+   "CD3D": 0.8,
+   "CD3E": 0.0,
+   "CD8A": 0.4,
+   "CD8B": 0.2,
+   "CD4": 0.4,
+   "MS4A1": 0.4,
+   "CD79A": 0.6,
+   "LYZ": 0.2,
+   "S100A8": 0.2,
+   "NKG7": 0.6,
+   "GNLY": 0.2,
+   "NCAM1": 0.0,
+   "KLRF1": 0.0,
+   "MZB1": 0.0,
+   "SDC1": 0.0,
+   "TNFRSF17": 0.0,
+   "MKI67": 0.0,
+   "HBB": 0.0,
+   "PPBP": 0.0,
+   "cells": 5,
+   "people": 3
+  }
+ ],
+ "marker RNA, confirmed cells named right by all": [
+  {
+   "cohort": "Myeloma",
+   "receptor": "B cell",
+   "CD3D": 0.001,
+   "CD3E": 0.017,
+   "CD8A": 0.003,
+   "CD8B": 0.002,
+   "CD4": 0.005,
+   "MS4A1": 0.925,
+   "CD79A": 0.987,
+   "LYZ": 0.245,
+   "S100A8": 0.239,
+   "NKG7": 0.062,
+   "GNLY": 0.07,
+   "NCAM1": 0.009,
+   "KLRF1": 0.022,
+   "MZB1": 0.29,
+   "SDC1": 0.004,
+   "TNFRSF17": 0.109,
+   "MKI67": 0.018,
+   "HBB": 0.001,
+   "PPBP": 0.0
+  },
+  {
+   "cohort": "Myeloma",
+   "receptor": "T cell",
+   "CD3D": 0.963,
+   "CD3E": 0.991,
+   "CD8A": 0.676,
+   "CD8B": 0.636,
+   "CD4": 0.158,
+   "MS4A1": 0.007,
+   "CD79A": 0.023,
+   "LYZ": 0.249,
+   "S100A8": 0.275,
+   "NKG7": 0.727,
+   "GNLY": 0.332,
+   "NCAM1": 0.026,
+   "KLRF1": 0.056,
+   "MZB1": 0.013,
+   "SDC1": 0.0,
+   "TNFRSF17": 0.0,
+   "MKI67": 0.029,
+   "HBB": 0.009,
+   "PPBP": 0.003
+  },
+  {
+   "cohort": "Oesophageal cancer",
+   "receptor": "B cell",
+   "CD3D": 0.003,
+   "CD3E": 0.0,
+   "CD8A": 0.01,
+   "CD8B": 0.0,
+   "CD4": 0.003,
+   "MS4A1": 0.606,
+   "CD79A": 0.868,
+   "LYZ": 0.049,
+   "S100A8": 0.024,
+   "NKG7": 0.031,
+   "GNLY": 0.017,
+   "NCAM1": 0.0,
+   "KLRF1": 0.0,
+   "MZB1": 0.111,
+   "SDC1": 0.003,
+   "TNFRSF17": 0.014,
+   "MKI67": 0.014,
+   "HBB": 0.084,
+   "PPBP": 0.014
+  },
+  {
+   "cohort": "Oesophageal cancer",
+   "receptor": "T cell",
+   "CD3D": 0.676,
+   "CD3E": 0.813,
+   "CD8A": 0.104,
+   "CD8B": 0.108,
+   "CD4": 0.108,
+   "MS4A1": 0.004,
+   "CD79A": 0.008,
+   "LYZ": 0.054,
+   "S100A8": 0.033,
+   "NKG7": 0.191,
+   "GNLY": 0.124,
+   "NCAM1": 0.004,
+   "KLRF1": 0.008,
+   "MZB1": 0.008,
+   "SDC1": 0.0,
+   "TNFRSF17": 0.0,
+   "MKI67": 0.041,
+   "HBB": 0.1,
+   "PPBP": 0.033
+  }
+ ],
+ "largest B-cell clones": {
+  "Myeloma / Myeloma|M01 / 0": 144,
+  "Myeloma / Myeloma|M06 / 1": 86,
+  "Oesophageal cancer / Oesophageal cancer|O02 / 2": 14,
+  "Myeloma / Myeloma|M12 / 3": 13,
+  "RAG deficiency and healthy / RAG deficiency and healthy|P02 / 4": 10,
+  "Myeloma / Myeloma|M13 / 5": 8,
+  "Oesophageal cancer / Oesophageal cancer|O03 / 6": 7,
+  "Oesophageal cancer / Oesophageal cancer|O04 / 7": 6
+ },
+ "protein NK cells with a B-cell receptor": {
+  "cells": 119,
+  "in a clone of 20 or more": 103,
+  "by person": {
+   "Myeloma|M01": 102,
+   "Myeloma|M13": 7,
+   "Myeloma|M12": 7,
+   "Oesophageal cancer|O01": 1,
+   "Myeloma|M11": 1,
+   "Myeloma|M06": 1
+  }
+ },
+ "cells with receptors of two lineages": {
+  "cells": 37,
+  "called by new model": {
+   "B cell": 21,
+   "CD8+ T cell": 6,
+   "CD4+ T cell": 5,
+   "CD14+ monocyte": 2,
+   "Dendritic cell": 2,
+   "Natural killer cell": 1
+  },
+  "Unknown by new model": 10,
+  "protein name": {
+   "unnamed": 34,
+   "B cell": 2,
+   "CD14+ monocyte": 1
+  }
+ },
+ "share right with and without cells that look like doublets": {
+  "stable-gene model": {
+   "Myeloma / B cell": {
+    "all": 0.7781,
+    "without doublet signs": 0.8135
+   },
+   "Myeloma / T cell": {
+    "all": 0.9453,
+    "without doublet signs": 0.9924
+   },
+   "Oesophageal cancer / B cell": {
+    "all": 0.8995,
+    "without doublet signs": 0.9144
+   },
+   "Oesophageal cancer / T cell": {
+    "all": 0.9887,
+    "without doublet signs": 1.0
+   },
+   "RAG deficiency and healthy / B cell": {
+    "all": 0.9844,
+    "without doublet signs": 0.9927
+   },
+   "RAG deficiency and healthy / T cell": {
+    "all": 0.9899,
+    "without doublet signs": 0.9977
+   }
+  },
+  "all-gene model": {
+   "Myeloma / B cell": {
+    "all": 0.7698,
+    "without doublet signs": 0.8126
+   },
+   "Myeloma / T cell": {
+    "all": 0.9448,
+    "without doublet signs": 0.9913
+   },
+   "Oesophageal cancer / B cell": {
+    "all": 0.8941,
+    "without doublet signs": 0.9086
+   },
+   "Oesophageal cancer / T cell": {
+    "all": 0.9831,
+    "without doublet signs": 1.0
+   },
+   "RAG deficiency and healthy / B cell": {
+    "all": 0.9893,
+    "without doublet signs": 0.9953
+   },
+   "RAG deficiency and healthy / T cell": {
+    "all": 0.9901,
+    "without doublet signs": 0.9977
+   }
+  },
+  "v0.5.2": {
+   "Myeloma / B cell": {
+    "all": 0.7906,
+    "without doublet signs": 0.8221
+   },
+   "Myeloma / T cell": {
+    "all": 0.951,
+    "without doublet signs": 0.9949
+   },
+   "Oesophageal cancer / B cell": {
+    "all": 0.9156,
+    "without doublet signs": 0.9241
+   },
+   "Oesophageal cancer / T cell": {
+    "all": 0.9718,
+    "without doublet signs": 0.9844
+   },
+   "RAG deficiency and healthy / B cell": {
+    "all": 0.9776,
+    "without doublet signs": 0.9878
+   },
+   "RAG deficiency and healthy / T cell": {
+    "all": 0.9884,
+    "without doublet signs": 0.997
+   }
+  },
+  "CellTypist": {
+   "Myeloma / B cell": {
+    "all": 0.8558,
+    "without doublet signs": 0.9154
+   },
+   "Myeloma / T cell": {
+    "all": 0.9333,
+    "without doublet signs": 0.9862
+   },
+   "Oesophageal cancer / B cell": {
+    "all": 0.93,
+    "without doublet signs": 0.9416
+   },
+   "Oesophageal cancer / T cell": {
+    "all": 0.9437,
+    "without doublet signs": 0.9626
+   },
+   "RAG deficiency and healthy / B cell": {
+    "all": 0.9873,
+    "without doublet signs": 0.9934
+   },
+   "RAG deficiency and healthy / T cell": {
+    "all": 0.9678,
+    "without doublet signs": 0.9765
+   }
+  },
+  "CellTypist, voting": {
+   "Myeloma / B cell": {
+    "all": 0.9126,
+    "without doublet signs": 0.9206
+   },
+   "Myeloma / T cell": {
+    "all": 0.925,
+    "without doublet signs": 0.9844
+   },
+   "Oesophageal cancer / B cell": {
+    "all": 0.921,
+    "without doublet signs": 0.9339
+   },
+   "Oesophageal cancer / T cell": {
+    "all": 0.938,
+    "without doublet signs": 0.9564
+   },
+   "RAG deficiency and healthy / B cell": {
+    "all": 0.9891,
+    "without doublet signs": 0.9948
+   },
+   "RAG deficiency and healthy / T cell": {
+    "all": 0.9718,
+    "without doublet signs": 0.9826
+   }
+  },
+  "SingleR": {
+   "Myeloma / B cell": {
+    "all": 0.8287,
+    "without doublet signs": 0.9033
+   },
+   "Myeloma / T cell": {
+    "all": 0.9295,
+    "without doublet signs": 0.9915
+   },
+   "Oesophageal cancer / B cell": {
+    "all": 0.9228,
+    "without doublet signs": 0.9416
+   },
+   "Oesophageal cancer / T cell": {
+    "all": 0.9746,
+    "without doublet signs": 0.9969
+   },
+   "RAG deficiency and healthy / B cell": {
+    "all": 0.9951,
+    "without doublet signs": 0.9978
+   },
+   "RAG deficiency and healthy / T cell": {
+    "all": 0.9882,
+    "without doublet signs": 0.9974
+   }
+  }
+ },
+ "post hoc, activated minus resting without doublet signs": {
+  "Myeloma, T cell": {
+   "people": 10,
+   "cells": [
+    1358,
+    1083
+   ],
+   "stable-gene model": {
+    "activated": 0.9933263810283876,
+    "resting": 0.9892256811398547,
+    "difference": 0.004100699888533033,
+    "ci": [
+     -0.0089,
+     0.0251
+    ]
+   },
+   "all-gene model": {
+    "activated": 0.9904987830143488,
+    "resting": 0.9854537513152932,
+    "difference": 0.005045031699055735,
+    "ci": [
+     -0.013,
+     0.0284
+    ]
+   },
+   "v0.5.2": {
+    "activated": 0.9959225351574172,
+    "resting": 0.9896406188991907,
+    "difference": 0.006281916258226683,
+    "ci": [
+     -0.0058,
+     0.0269
+    ]
+   },
+   "CellTypist": {
+    "activated": 0.9056772344908552,
+    "resting": 0.9828931559731627,
+    "difference": -0.07721592148230758,
+    "ci": [
+     -0.2038,
+     -0.0048
+    ]
+   },
+   "CellTypist, voting": {
+    "activated": 0.8811523875938985,
+    "resting": 0.9859382818758204,
+    "difference": -0.10478589428192198,
+    "ci": [
+     -0.2349,
+     -0.0225
+    ]
+   },
+   "SingleR": {
+    "activated": 0.9869121131935941,
+    "resting": 0.9854774100471853,
+    "difference": 0.0014347031464089777,
+    "ci": [
+     -0.0085,
+     0.0128
+    ]
+   }
+  },
+  "Myeloma, B cell": {
+   "people": 6,
+   "cells": [
+    203,
+    186
+   ],
+   "stable-gene model": {
+    "activated": 0.833550400217067,
+    "resting": 0.8479330360191416,
+    "difference": -0.014382635802074667,
+    "ci": [
+     -0.0525,
+     0.0164
+    ]
+   },
+   "all-gene model": {
+    "activated": 0.8330552163885497,
+    "resting": 0.8640620682772061,
+    "difference": -0.031006851888656373,
+    "ci": [
+     -0.0789,
+     0.0098
+    ]
+   },
+   "v0.5.2": {
+    "activated": 0.8383123049789717,
+    "resting": 0.8514340944786758,
+    "difference": -0.013121789499704184,
+    "ci": [
+     -0.069,
+     0.0249
+    ]
+   },
+   "CellTypist": {
+    "activated": 0.9912087912087912,
+    "resting": 0.9727509967379485,
+    "difference": 0.018457794470842687,
+    "ci": [
+     -0.0036,
+     0.0595
+    ]
+   },
+   "CellTypist, voting": {
+    "activated": 0.9847985347985349,
+    "resting": 0.9753316418992388,
+    "difference": 0.009466892899295976,
+    "ci": [
+     -0.001,
+     0.0233
+    ]
+   },
+   "SingleR": {
+    "activated": 0.927106227106227,
+    "resting": 0.9860843300712818,
+    "difference": -0.058978102965054756,
+    "ci": [
+     -0.1954,
+     0.0195
+    ]
+   }
+  },
+  "Oesophageal cancer, T cell": {
+   "people": 6,
+   "cells": [
+    192,
+    211
+   ],
+   "stable-gene model": {
+    "activated": 1.0,
+    "resting": 0.9924242424242425,
+    "difference": 0.007575757575757569,
+    "ci": [
+     0.0,
+     0.0227
+    ]
+   },
+   "all-gene model": {
+    "activated": 0.9924242424242425,
+    "resting": 0.9962121212121212,
+    "difference": -0.0037878787878787845,
+    "ci": [
+     -0.0227,
+     0.0114
+    ]
+   },
+   "v0.5.2": {
+    "activated": 0.9826884920634921,
+    "resting": 1.0,
+    "difference": -0.017311507936507948,
+    "ci": [
+     -0.0332,
+     -0.0042
+    ]
+   },
+   "CellTypist": {
+    "activated": 0.8768356643356642,
+    "resting": 0.9831310166966807,
+    "difference": -0.10629535236101635,
+    "ci": [
+     -0.1654,
+     -0.0517
+    ]
+   },
+   "CellTypist, voting": {
+    "activated": 0.8378125346875346,
+    "resting": 0.9717402434861758,
+    "difference": -0.13392770879864122,
+    "ci": [
+     -0.2055,
+     -0.0513
+    ]
+   },
+   "SingleR": {
+    "activated": 1.0,
+    "resting": 0.9962121212121212,
+    "difference": 0.0037878787878787845,
+    "ci": [
+     0.0,
+     0.0114
+    ]
+   }
+  },
+  "Oesophageal cancer, B cell": {
+   "people": 6,
+   "cells": [
+    404,
+    431
+   ],
+   "stable-gene model": {
+    "activated": 0.8733988582021898,
+    "resting": 0.8347070904636693,
+    "difference": 0.03869176773852032,
+    "ci": [
+     -0.0004,
+     0.0971
+    ]
+   },
+   "all-gene model": {
+    "activated": 0.855928108136503,
+    "resting": 0.8145432813195971,
+    "difference": 0.04138482681690586,
+    "ci": [
+     -0.015,
+     0.1239
+    ]
+   },
+   "v0.5.2": {
+    "activated": 0.9359266420366152,
+    "resting": 0.901652325172062,
+    "difference": 0.034274316864553234,
+    "ci": [
+     -0.0226,
+     0.0849
+    ]
+   },
+   "CellTypist": {
+    "activated": 0.9523101823484774,
+    "resting": 0.8479492201531675,
+    "difference": 0.10436096219530983,
+    "ci": [
+     0.0334,
+     0.1896
+    ]
+   },
+   "CellTypist, voting": {
+    "activated": 0.9129297327878132,
+    "resting": 0.8489908868198343,
+    "difference": 0.06393884596797889,
+    "ci": [
+     0.0044,
+     0.1309
+    ]
+   },
+   "SingleR": {
+    "activated": 0.9458426915059865,
+    "resting": 0.852284805738753,
+    "difference": 0.0935578857672334,
+    "ci": [
+     0.0282,
+     0.165
+    ]
+   }
+  },
+  "RAG deficiency and healthy, T cell": {
+   "people": 10,
+   "cells": [
+    833,
+    824
+   ],
+   "stable-gene model": {
+    "activated": 0.9993548387096775,
+    "resting": 1.0,
+    "difference": -0.0006451612903225823,
+    "ci": [
+     -0.0019,
+     0.0
+    ]
+   },
+   "all-gene model": {
+    "activated": 0.9990312141142083,
+    "resting": 1.0,
+    "difference": -0.0009687858857918341,
+    "ci": [
+     -0.0023,
+     0.0
+    ]
+   },
+   "v0.5.2": {
+    "activated": 0.991021505376344,
+    "resting": 0.9993710691823899,
+    "difference": -0.008349563806045856,
+    "ci": [
+     -0.025,
+     0.0
+    ]
+   },
+   "CellTypist": {
+    "activated": 0.9741744589947162,
+    "resting": 0.9855567722371967,
+    "difference": -0.011382313242480435,
+    "ci": [
+     -0.0296,
+     0.0024
+    ]
+   },
+   "CellTypist, voting": {
+    "activated": 0.9666065425115645,
+    "resting": 0.9909193592291409,
+    "difference": -0.024312816717576367,
+    "ci": [
+     -0.0655,
+     0.0045
+    ]
+   },
+   "SingleR": {
+    "activated": 0.9993548387096775,
+    "resting": 0.9987421383647799,
+    "difference": 0.0006127003448975432,
+    "ci": [
+     0.0,
+     0.0018
+    ]
+   }
+  },
+  "RAG deficiency and healthy, B cell": {
+   "people": 9,
+   "cells": [
+    1122,
+    1072
+   ],
+   "stable-gene model": {
+    "activated": 0.9870687067056684,
+    "resting": 0.9864637671606888,
+    "difference": 0.0006049395449794338,
+    "ci": [
+     -0.0146,
+     0.0202
+    ]
+   },
+   "all-gene model": {
+    "activated": 0.98614414740032,
+    "resting": 0.989774570398814,
+    "difference": -0.003630422998494044,
+    "ci": [
+     -0.0239,
+     0.0177
+    ]
+   },
+   "v0.5.2": {
+    "activated": 0.9742957431838524,
+    "resting": 0.9644931263940104,
+    "difference": 0.00980261678984177,
+    "ci": [
+     -0.0242,
+     0.0612
+    ]
+   },
+   "CellTypist": {
+    "activated": 0.9924222908688658,
+    "resting": 0.9866470775802197,
+    "difference": 0.005775213288646114,
+    "ci": [
+     -0.0123,
+     0.0233
+    ]
+   },
+   "CellTypist, voting": {
+    "activated": 0.9921911540377987,
+    "resting": 0.9933587997894952,
+    "difference": -0.0011676457516963668,
+    "ci": [
+     -0.0078,
+     0.0083
+    ]
+   },
+   "SingleR": {
+    "activated": 0.9984576152675524,
+    "resting": 0.9955408799706488,
+    "difference": 0.0029167352969035054,
+    "ci": [
+     -0.0033,
+     0.0114
+    ]
+   }
+  },
+  "Myeloma, CD8+ T cell": {
+   "people": 7,
+   "cells": [
+    482,
+    534
+   ],
+   "stable-gene model": {
+    "activated": 0.9858143081891301,
+    "resting": 0.9982683982683983,
+    "difference": -0.012454090079268074,
+    "ci": [
+     -0.0204,
+     -0.0051
+    ]
+   },
+   "all-gene model": {
+    "activated": 0.9831357367605588,
+    "resting": 0.9948670377241806,
+    "difference": -0.011731300963621802,
+    "ci": [
+     -0.0215,
+     -0.0022
+    ]
+   },
+   "v0.5.2": {
+    "activated": 0.9950954301986574,
+    "resting": 0.9957328385899815,
+    "difference": -0.0006374083913238999,
+    "ci": [
+     -0.0074,
+     0.0085
+    ]
+   },
+   "CellTypist": {
+    "activated": 0.982695452673502,
+    "resting": 0.9918718347289776,
+    "difference": -0.009176382055475552,
+    "ci": [
+     -0.0214,
+     0.0017
+    ]
+   },
+   "CellTypist, voting": {
+    "activated": 0.9754212556192651,
+    "resting": 0.9957328385899815,
+    "difference": -0.020311582970716367,
+    "ci": [
+     -0.0372,
+     -0.0049
+    ]
+   },
+   "SingleR": {
+    "activated": 0.8564397944486026,
+    "resting": 0.8252596360107407,
+    "difference": 0.031180158437862055,
+    "ci": [
+     -0.0284,
+     0.094
+    ]
+   }
+  }
+ },
+ "post hoc, E1 without doublet signs and expanded B-cell clones": {
+  "people": {
+   "Oesophageal cancer": [
+    5,
+    6
+   ],
+   "Myeloma": [
+    10,
+    7
+   ],
+   "RAG deficiency and healthy": [
+    12,
+    10
+   ]
+  },
+  "classes": [
+   "T cell",
+   "B cell"
+  ],
+  "by class": {
+   "Oesophageal cancer": {
+    "stable-gene model": {
+     "T cell": 1.0,
+     "B cell": 0.93878
+    },
+    "all-gene model": {
+     "T cell": 1.0,
+     "B cell": 0.92294
+    },
+    "v0.5.2": {
+     "T cell": 0.9844,
+     "B cell": 0.94928
+    },
+    "CellTypist": {
+     "T cell": 0.9564,
+     "B cell": 0.96481
+    },
+    "CellTypist, voting": {
+     "T cell": 0.96176,
+     "B cell": 0.95574
+    },
+    "SingleR": {
+     "T cell": 0.9971,
+     "B cell": 0.96439
+    }
+   },
+   "Myeloma": {
+    "stable-gene model": {
+     "T cell": 0.97836,
+     "B cell": 0.97916
+    },
+    "all-gene model": {
+     "T cell": 0.98028,
+     "B cell": 0.97642
+    },
+    "v0.5.2": {
+     "T cell": 0.98134,
+     "B cell": 0.98052
+    },
+    "CellTypist": {
+     "T cell": 0.95692,
+     "B cell": 0.97961
+    },
+    "CellTypist, voting": {
+     "T cell": 0.95323,
+     "B cell": 0.99083
+    },
+    "SingleR": {
+     "T cell": 0.97614,
+     "B cell": 0.98864
+    }
+   },
+   "RAG deficiency and healthy": {
+    "stable-gene model": {
+     "T cell": 0.99839,
+     "B cell": 0.98142
+    },
+    "all-gene model": {
+     "T cell": 0.99886,
+     "B cell": 0.98478
+    },
+    "v0.5.2": {
+     "T cell": 0.99661,
+     "B cell": 0.96625
+    },
+    "CellTypist": {
+     "T cell": 0.97905,
+     "B cell": 0.98045
+    },
+    "CellTypist, voting": {
+     "T cell": 0.98361,
+     "B cell": 0.98644
+    },
+    "SingleR": {
+     "T cell": 0.99775,
+     "B cell": 0.98951
+    }
+   }
+  },
+  "score": {
+   "Oesophageal cancer": {
+    "stable-gene model": 0.96939,
+    "all-gene model": 0.96147,
+    "v0.5.2": 0.96684,
+    "CellTypist": 0.9606,
+    "CellTypist, voting": 0.95875,
+    "SingleR": 0.98075
+   },
+   "Myeloma": {
+    "stable-gene model": 0.97876,
+    "all-gene model": 0.97835,
+    "v0.5.2": 0.98093,
+    "CellTypist": 0.96826,
+    "CellTypist, voting": 0.97203,
+    "SingleR": 0.98239
+   },
+   "RAG deficiency and healthy": {
+    "stable-gene model": 0.9899,
+    "all-gene model": 0.99182,
+    "v0.5.2": 0.98143,
+    "CellTypist": 0.97975,
+    "CellTypist, voting": 0.98502,
+    "SingleR": 0.99363
+   }
+  },
+  "stable-gene model minus": {
+   "all-gene model": {
+    "difference": 0.002135728091667214,
+    "ci": [
+     -0.00126,
+     0.00669
+    ],
+    "by cohort": {
+     "Oesophageal cancer": 0.007919106660883024,
+     "Myeloma": 0.0004101006894001724,
+     "RAG deficiency and healthy": -0.0019220230752815537
+    }
+   },
+   "v0.5.2": {
+    "difference": 0.002949762523760261,
+    "ci": [
+     0.00042,
+     0.00564
+    ],
+    "by cohort": {
+     "Oesophageal cancer": 0.0025460520744395865,
+     "Myeloma": -0.0021689472259694975,
+     "RAG deficiency and healthy": 0.008472182722810695
+    }
+   },
+   "CellTypist": {
+    "difference": 0.009811995962039891,
+    "ci": [
+     0.00304,
+     0.01792
+    ],
+    "by cohort": {
+     "Oesophageal cancer": 0.008788413946704154,
+     "Myeloma": 0.010494128058780472,
+     "RAG deficiency and healthy": 0.010153445880635048
+    }
+   },
+   "CellTypist, voting": {
+    "difference": 0.007414707365623367,
+    "ci": [
+     0.00089,
+     0.01497
+    ],
+    "by cohort": {
+     "Oesophageal cancer": 0.010640117273256866,
+     "Myeloma": 0.006728302844120071,
+     "RAG deficiency and healthy": 0.004875701979493163
+    }
+   },
+   "SingleR": {
+    "difference": -0.00623802269148895,
+    "ci": [
+     -0.00943,
+     -0.00335
+    ],
+    "by cohort": {
+     "Oesophageal cancer": -0.01135775899889091,
+     "Myeloma": -0.003631154123936997,
+     "RAG deficiency and healthy": -0.0037251549516389426
+    }
+   }
+  }
+ }
+}
