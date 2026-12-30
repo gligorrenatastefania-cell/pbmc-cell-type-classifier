@@ -50,6 +50,7 @@ def one_library(x, names, rna, barcodes, person, contigs, lib):
         if at is not None:
             q, gap, share = pl.posterior(clr[use, at])
             act.loc[np.flatnonzero(use), f"act_{m}"] = q
+            act.loc[np.flatnonzero(use), f"clr_{m}"] = clr[use, at]
             act_report.append((lib, m, gap, share))
     a = ad.AnnData(sp.csr_matrix(x[:, rna]).astype(np.int32), var=pd.DataFrame(index=names[rna]))
     a.var_names_make_unique()

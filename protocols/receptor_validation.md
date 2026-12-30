@@ -103,3 +103,7 @@ effect of disease takes into account that four malaria volunteers gave both a he
    Its competitors do use them. In the main comparison the receptor therefore favours the competitors, if anyone. The run without receptor genes stays part of the rule.
 4. GSE274284 was published without receptor genes in its RNA table, so its two runs are practically the same.
 5. In GSE244746 a barcode seen as a cell in both lanes of a pool cannot be placed and is dropped.
+6. **Activated against resting, second version.** Few activation markers separate clearly (oesophagus: CD71 and CD86; RAG cohort: CD71; myeloma: none that the rule for T cells can use). The contrast is
+   therefore also made between the top and the bottom fifth of the average level of HLA-DR, CD38, CD69 and CD71, ranked inside each sample and lineage.
+7. Other members of a clone may come from any date of the same person. A clone is a property of the person.
+8. The scoring code (`scripts/receptors/score.py`) was committed with this note, while the classifiers were still running and before any of their output was opened.
