@@ -92,3 +92,14 @@ Sepsis and infections were already opened; nothing there is a new test. "Other T
 effect of disease takes into account that four malaria volunteers gave both a healthy and an ill sample. Code: `scripts/receptors/rescore.py`, results: `results/receptors/earlier_test_corrected.json`.
 
 ## Changes after this version
+
+**2026-12-30, after the receptors and protein names were computed, before any classifier was run on these cohorts.**
+
+1. **GSE274284 has no protein names.** Its CD3 antibody does not separate well enough (distance 2.0 to 2.3; the fixed rules ask for 2.4 in half of the libraries), and every rule needs CD3. The rules are not
+   loosened. The cohort serves E1 and the comparison of patients with healthy people, which need receptors only; E2 rests on the two cancer cohorts.
+2. **Added check: one lineage, any chain.** With 2 molecules asked for, many cells have a single counted chain (oesophagus: 2,986 of about 9,700 protein-named CD4+ T cells, against 577 confirmed).
+   E1 is therefore also given for cells with at least one counted chain of one lineage and none of the other. It does not replace E1.
+3. **Neither new model has a receptor gene among its inputs** (stable-gene model none of 1,000; all-gene model one inactive segment of 2,000), because one training cohort does not list them.
+   Its competitors do use them. In the main comparison the receptor therefore favours the competitors, if anyone. The run without receptor genes stays part of the rule.
+4. GSE274284 was published without receptor genes in its RNA table, so its two runs are practically the same.
+5. In GSE244746 a barcode seen as a cell in both lanes of a pool cannot be placed and is dropped.
