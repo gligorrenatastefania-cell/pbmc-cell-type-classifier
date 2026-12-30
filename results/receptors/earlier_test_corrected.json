@@ -1,0 +1,948 @@
+{
+ "people": 69,
+ "samples": 73,
+ "people with a healthy and an ill sample": [
+  "Infections|IMRAS049",
+  "Infections|IMRAS054",
+  "Infections|IMRAS104",
+  "Infections|IMRAS137"
+ ],
+ "T cells as one": {
+  "before the correction": {
+   "accuracy": {
+    "stable-gene model": {
+     "Infections, healthy": 0.93749,
+     "Infections, patients": 0.91792,
+     "Sepsis, healthy": 0.93695,
+     "Sepsis, patients": 0.88032
+    },
+    "all-gene model": {
+     "Infections, healthy": 0.93955,
+     "Infections, patients": 0.91786,
+     "Sepsis, healthy": 0.93795,
+     "Sepsis, patients": 0.87806
+    },
+    "v0.5.2": {
+     "Infections, healthy": 0.92264,
+     "Infections, patients": 0.88081,
+     "Sepsis, healthy": 0.91725,
+     "Sepsis, patients": 0.85917
+    },
+    "CellTypist": {
+     "Infections, healthy": 0.93066,
+     "Infections, patients": 0.8933,
+     "Sepsis, healthy": 0.88961,
+     "Sepsis, patients": 0.86379
+    },
+    "CellTypist, voting": {
+     "Infections, healthy": 0.9217,
+     "Infections, patients": 0.87803,
+     "Sepsis, healthy": 0.9245,
+     "Sepsis, patients": 0.86278
+    },
+    "SingleR": {
+     "Infections, healthy": 0.89849,
+     "Infections, patients": 0.8551,
+     "Sepsis, healthy": 0.89178,
+     "Sepsis, patients": 0.86316
+    }
+   },
+   "advantage": {
+    "all-gene model": {
+     "difference": 0.0011576186115678556,
+     "ci": [
+      -0.00086,
+      0.00325
+     ],
+     "by cohort": {
+      "Infections": 5.31387568947587e-05,
+      "Sepsis": 0.0022620984662409527
+     }
+    },
+    "v0.5.2": {
+     "difference": 0.02912997537021212,
+     "ci": [
+      0.02294,
+      0.03586
+     ],
+     "by cohort": {
+      "Infections": 0.037107490703143786,
+      "Sepsis": 0.021152460037280454
+     }
+    },
+    "CellTypist": {
+     "difference": 0.02057529196402652,
+     "ci": [
+      0.01326,
+      0.02843
+     ],
+     "by cohort": {
+      "Infections": 0.024613905376109517,
+      "Sepsis": 0.01653667855194352
+     }
+    },
+    "CellTypist, voting": {
+     "difference": 0.028719275278485553,
+     "ci": [
+      0.02004,
+      0.03814
+     ],
+     "by cohort": {
+      "Infections": 0.03989127873752043,
+      "Sepsis": 0.017547271819450677
+     }
+    },
+    "SingleR": {
+     "difference": 0.03998808535870199,
+     "ci": [
+      0.03174,
+      0.04886
+     ],
+     "by cohort": {
+      "Infections": 0.06281462063076645,
+      "Sepsis": 0.01716155008663752
+     }
+    }
+   }
+  },
+  "corrected": {
+   "accuracy": {
+    "stable-gene model": {
+     "Infections, healthy": 0.93749,
+     "Infections, patients": 0.91792,
+     "Sepsis, healthy": 0.93695,
+     "Sepsis, patients": 0.88032
+    },
+    "all-gene model": {
+     "Infections, healthy": 0.93955,
+     "Infections, patients": 0.91786,
+     "Sepsis, healthy": 0.93795,
+     "Sepsis, patients": 0.87806
+    },
+    "v0.5.2": {
+     "Infections, healthy": 0.92264,
+     "Infections, patients": 0.88081,
+     "Sepsis, healthy": 0.91725,
+     "Sepsis, patients": 0.85917
+    },
+    "CellTypist": {
+     "Infections, healthy": 0.93086,
+     "Infections, patients": 0.89511,
+     "Sepsis, healthy": 0.89032,
+     "Sepsis, patients": 0.86454
+    },
+    "CellTypist, voting": {
+     "Infections, healthy": 0.9217,
+     "Infections, patients": 0.87803,
+     "Sepsis, healthy": 0.9245,
+     "Sepsis, patients": 0.86278
+    },
+    "SingleR": {
+     "Infections, healthy": 0.92445,
+     "Infections, patients": 0.8969,
+     "Sepsis, healthy": 0.90998,
+     "Sepsis, patients": 0.87661
+    }
+   },
+   "advantage": {
+    "all-gene model": {
+     "difference": 0.0011576186115678556,
+     "ci": [
+      -0.00079,
+      0.00324
+     ],
+     "by cohort": {
+      "Infections": 5.31387568947587e-05,
+      "Sepsis": 0.0022620984662409527
+     }
+    },
+    "v0.5.2": {
+     "difference": 0.02912997537021212,
+     "ci": [
+      0.02293,
+      0.03597
+     ],
+     "by cohort": {
+      "Infections": 0.037107490703143786,
+      "Sepsis": 0.021152460037280454
+     }
+    },
+    "CellTypist": {
+     "difference": 0.019294320315972474,
+     "ci": [
+      0.01217,
+      0.02717
+     ],
+     "by cohort": {
+      "Infections": 0.02280643011900443,
+      "Sepsis": 0.015782210512940514
+     }
+    },
+    "CellTypist, voting": {
+     "difference": 0.028719275278485553,
+     "ci": [
+      0.02005,
+      0.03843
+     ],
+     "by cohort": {
+      "Infections": 0.03989127873752043,
+      "Sepsis": 0.017547271819450677
+     }
+    },
+    "SingleR": {
+     "difference": 0.012368105281538047,
+     "ci": [
+      0.00716,
+      0.01793
+     ],
+     "by cohort": {
+      "Infections": 0.02102240232007434,
+      "Sepsis": 0.003713808243001753
+     }
+    }
+   }
+  }
+ },
+ "7 types": {
+  "accuracy": {
+   "stable-gene model": {
+    "Infections, healthy": 0.94057,
+    "Infections, patients": 0.91367,
+    "Sepsis, healthy": 0.93945,
+    "Sepsis, patients": 0.89098
+   },
+   "all-gene model": {
+    "Infections, healthy": 0.94003,
+    "Infections, patients": 0.91132,
+    "Sepsis, healthy": 0.93724,
+    "Sepsis, patients": 0.88593
+   },
+   "v0.5.2": {
+    "Infections, healthy": 0.86086,
+    "Infections, patients": 0.81775,
+    "Sepsis, healthy": 0.88718,
+    "Sepsis, patients": 0.8252
+   },
+   "CellTypist": {
+    "Infections, healthy": 0.92264,
+    "Infections, patients": 0.86802,
+    "Sepsis, healthy": 0.8802,
+    "Sepsis, patients": 0.85249
+   },
+   "CellTypist, voting": {
+    "Infections, healthy": 0.91186,
+    "Infections, patients": 0.85375,
+    "Sepsis, healthy": 0.90479,
+    "Sepsis, patients": 0.84342
+   },
+   "SingleR": {
+    "Infections, healthy": 0.8677,
+    "Infections, patients": 0.80685,
+    "Sepsis, healthy": 0.87326,
+    "Sepsis, patients": 0.8506
+   }
+  }
+ },
+ "Unknown": {
+  "stable-gene model": {
+   "before: every cell gets a name": {
+    "Infections, healthy": 0.94057,
+    "Infections, patients": 0.91367,
+    "Sepsis, healthy": 0.93945,
+    "Sepsis, patients": 0.89098
+   },
+   "after: only cells that got a name": {
+    "Infections, healthy": 0.95276,
+    "Infections, patients": 0.93306,
+    "Sepsis, healthy": 0.95011,
+    "Sepsis, patients": 0.90652
+   },
+   "after: Unknown counted as an error": {
+    "Infections, healthy": 0.926,
+    "Infections, patients": 0.87647,
+    "Sepsis, healthy": 0.92633,
+    "Sepsis, patients": 0.86653
+   },
+   "share of cells named": {
+    "Infections, healthy": 0.96505,
+    "Infections, patients": 0.92862,
+    "Sepsis, healthy": 0.97369,
+    "Sepsis, patients": 0.95273
+   },
+   "surest 90% of each sample": {
+    "Infections, healthy": 0.95999,
+    "Infections, patients": 0.93834,
+    "Sepsis, healthy": 0.95793,
+    "Sepsis, patients": 0.91861
+   },
+   "surest 80% of each sample": {
+    "Infections, healthy": 0.96561,
+    "Infections, patients": 0.94832,
+    "Sepsis, healthy": 0.9901,
+    "Sepsis, patients": 0.92336
+   }
+  },
+  "all-gene model": {
+   "before: every cell gets a name": {
+    "Infections, healthy": 0.94003,
+    "Infections, patients": 0.91132,
+    "Sepsis, healthy": 0.93724,
+    "Sepsis, patients": 0.88593
+   },
+   "after: only cells that got a name": {
+    "Infections, healthy": 0.95068,
+    "Infections, patients": 0.92995,
+    "Sepsis, healthy": 0.95227,
+    "Sepsis, patients": 0.90338
+   },
+   "after: Unknown counted as an error": {
+    "Infections, healthy": 0.92307,
+    "Infections, patients": 0.87674,
+    "Sepsis, healthy": 0.92128,
+    "Sepsis, patients": 0.85574
+   },
+   "share of cells named": {
+    "Infections, healthy": 0.9647,
+    "Infections, patients": 0.93411,
+    "Sepsis, healthy": 0.96572,
+    "Sepsis, patients": 0.9409
+   },
+   "surest 90% of each sample": {
+    "Infections, healthy": 0.96184,
+    "Infections, patients": 0.9389,
+    "Sepsis, healthy": 0.98824,
+    "Sepsis, patients": 0.91605
+   },
+   "surest 80% of each sample": {
+    "Infections, healthy": 0.9656,
+    "Infections, patients": 0.94619,
+    "Sepsis, healthy": 0.99268,
+    "Sepsis, patients": 0.92538
+   }
+  },
+  "v0.5.2": {
+   "before: every cell gets a name": {
+    "Infections, healthy": 0.86086,
+    "Infections, patients": 0.81775,
+    "Sepsis, healthy": 0.88718,
+    "Sepsis, patients": 0.8252
+   },
+   "after: only cells that got a name": {
+    "Infections, healthy": 0.87664,
+    "Infections, patients": 0.84031,
+    "Sepsis, healthy": 0.91181,
+    "Sepsis, patients": 0.85812
+   },
+   "after: Unknown counted as an error": {
+    "Infections, healthy": 0.81679,
+    "Infections, patients": 0.71869,
+    "Sepsis, healthy": 0.81657,
+    "Sepsis, patients": 0.73938
+   },
+   "share of cells named": {
+    "Infections, healthy": 0.92906,
+    "Infections, patients": 0.85317,
+    "Sepsis, healthy": 0.89414,
+    "Sepsis, patients": 0.86348
+   },
+   "surest 90% of each sample": {
+    "Infections, healthy": 0.87885,
+    "Infections, patients": 0.83909,
+    "Sepsis, healthy": 0.91087,
+    "Sepsis, patients": 0.85016
+   },
+   "surest 80% of each sample": {
+    "Infections, healthy": 0.88823,
+    "Infections, patients": 0.84549,
+    "Sepsis, healthy": 0.95867,
+    "Sepsis, patients": 0.87727
+   }
+  },
+  "CellTypist": {
+   "before: every cell gets a name": {
+    "Infections, healthy": 0.92264,
+    "Infections, patients": 0.86802,
+    "Sepsis, healthy": 0.8802,
+    "Sepsis, patients": 0.85249
+   },
+   "after: only cells that got a name": {
+    "Infections, healthy": 0.94007,
+    "Infections, patients": 0.90782,
+    "Sepsis, healthy": 0.89151,
+    "Sepsis, patients": 0.86453
+   },
+   "after: Unknown counted as an error": {
+    "Infections, healthy": 0.82501,
+    "Infections, patients": 0.72723,
+    "Sepsis, healthy": 0.83341,
+    "Sepsis, patients": 0.79409
+   },
+   "share of cells named": {
+    "Infections, healthy": 0.88792,
+    "Infections, patients": 0.79485,
+    "Sepsis, healthy": 0.91425,
+    "Sepsis, patients": 0.91143
+   },
+   "surest 90% of each sample": {
+    "Infections, healthy": 0.93928,
+    "Infections, patients": 0.8921,
+    "Sepsis, healthy": 0.89278,
+    "Sepsis, patients": 0.86576
+   },
+   "surest 80% of each sample": {
+    "Infections, healthy": 0.94459,
+    "Infections, patients": 0.90607,
+    "Sepsis, healthy": 0.89876,
+    "Sepsis, patients": 0.8772
+   }
+  },
+  "CellTypist, voting": "no Unknown option in this run",
+  "SingleR": "no Unknown option in this run"
+ },
+ "effect of disease": {
+  "7 types": {
+   "stable-gene model": {
+    "difference": -0.03768351314305679,
+    "by cohort": {
+     "Infections": -0.02690178310792113,
+     "Sepsis": -0.04846524317819245
+    },
+    "ci, samples as independent (as published)": [
+     -0.06533,
+     -0.00708
+    ],
+    "ci, people drawn with all their samples": [
+     -0.06327,
+     -0.00965
+    ],
+    "mixed model with a term per person": {
+     "difference": -0.02314231625613084,
+     "ci": [
+      -0.05078,
+      0.00449
+     ],
+     "samples": 72,
+     "people": 68
+    },
+    "volunteers used only as healthy": {
+     "difference": -0.03862291369465026,
+     "by cohort": {
+      "Infections": -0.028780584211108073,
+      "Sepsis": -0.04846524317819245
+     },
+     "ci, samples as independent (as published)": [
+      -0.06679,
+      -0.00827
+     ],
+     "ci, people drawn with all their samples": [
+      -0.0666,
+      -0.00824
+     ]
+    },
+    "same volunteer, ill minus healthy": {
+     "Infections|IMRAS049": -0.00307,
+     "Infections|IMRAS054": 0.00264,
+     "Infections|IMRAS104": 0.00592,
+     "Infections|IMRAS137": -0.06445
+    }
+   },
+   "all-gene model": {
+    "difference": -0.04001368557085322,
+    "by cohort": {
+     "Infections": -0.028719140275255906,
+     "Sepsis": -0.05130823086645053
+    },
+    "ci, samples as independent (as published)": [
+     -0.06814,
+     -0.00983
+    ],
+    "ci, people drawn with all their samples": [
+     -0.0657,
+     -0.01251
+    ],
+    "mixed model with a term per person": {
+     "difference": -0.02280760672985332,
+     "ci": [
+      -0.05185,
+      0.00624
+     ],
+     "samples": 72,
+     "people": 68
+    },
+    "volunteers used only as healthy": {
+     "difference": -0.04110748994748592,
+     "by cohort": {
+      "Infections": -0.030906749028521308,
+      "Sepsis": -0.05130823086645053
+     },
+     "ci, samples as independent (as published)": [
+      -0.06908,
+      -0.01064
+     ],
+     "ci, people drawn with all their samples": [
+      -0.06916,
+      -0.0096
+     ]
+    },
+    "same volunteer, ill minus healthy": {
+     "Infections|IMRAS049": 0.00674,
+     "Infections|IMRAS054": 0.00313,
+     "Infections|IMRAS104": 0.00289,
+     "Infections|IMRAS137": -0.06262
+    }
+   },
+   "v0.5.2": {
+    "difference": -0.05254566126283183,
+    "by cohort": {
+     "Infections": -0.04310856282504372,
+     "Sepsis": -0.06198275970061995
+    },
+    "ci, samples as independent (as published)": [
+     -0.08697,
+     -0.01681
+    ],
+    "ci, people drawn with all their samples": [
+     -0.08343,
+     -0.02146
+    ],
+    "mixed model with a term per person": {
+     "difference": 0.011065900825047251,
+     "ci": [
+      0.00309,
+      0.01904
+     ],
+     "samples": 72,
+     "people": 68
+    },
+    "volunteers used only as healthy": {
+     "difference": -0.05549712824595032,
+     "by cohort": {
+      "Infections": -0.049011496791280695,
+      "Sepsis": -0.06198275970061995
+     },
+     "ci, samples as independent (as published)": [
+      -0.09036,
+      -0.01927
+     ],
+     "ci, people drawn with all their samples": [
+      -0.09009,
+      -0.01969
+     ]
+    },
+    "same volunteer, ill minus healthy": {
+     "Infections|IMRAS049": 0.02037,
+     "Infections|IMRAS054": 0.00705,
+     "Infections|IMRAS104": 0.01787,
+     "Infections|IMRAS137": 0.00553
+    }
+   },
+   "CellTypist": {
+    "difference": -0.04116232372701334,
+    "by cohort": {
+     "Infections": -0.05461660966612181,
+     "Sepsis": -0.02770803778790487
+    },
+    "ci, samples as independent (as published)": [
+     -0.06842,
+     -0.01393
+    ],
+    "ci, people drawn with all their samples": [
+     -0.06626,
+     -0.01797
+    ],
+    "mixed model with a term per person": {
+     "difference": -0.02512468856878233,
+     "ci": [
+      -0.05558,
+      0.00533
+     ],
+     "samples": 72,
+     "people": 68
+    },
+    "volunteers used only as healthy": {
+     "difference": -0.04407670008432979,
+     "by cohort": {
+      "Infections": -0.06044536238075471,
+      "Sepsis": -0.02770803778790487
+     },
+     "ci, samples as independent (as published)": [
+      -0.07188,
+      -0.01627
+     ],
+     "ci, people drawn with all their samples": [
+      -0.07175,
+      -0.01642
+     ]
+    },
+    "same volunteer, ill minus healthy": {
+     "Infections|IMRAS049": 0.00306,
+     "Infections|IMRAS054": 0.0109,
+     "Infections|IMRAS104": -0.0024,
+     "Infections|IMRAS137": -0.0633
+    }
+   },
+   "CellTypist, voting": {
+    "difference": -0.05974227206114813,
+    "by cohort": {
+     "Infections": -0.05811751050606351,
+     "Sepsis": -0.06136703361623275
+    },
+    "ci, samples as independent (as published)": [
+     -0.0875,
+     -0.02985
+    ],
+    "ci, people drawn with all their samples": [
+     -0.08526,
+     -0.03307
+    ],
+    "mixed model with a term per person": {
+     "difference": -0.031860556652500364,
+     "ci": [
+      -0.06992,
+      0.0062
+     ],
+     "samples": 72,
+     "people": 68
+    },
+    "volunteers used only as healthy": {
+     "difference": -0.06309866270648717,
+     "by cohort": {
+      "Infections": -0.0648302917967416,
+      "Sepsis": -0.06136703361623275
+     },
+     "ci, samples as independent (as published)": [
+      -0.09079,
+      -0.03334
+     ],
+     "ci, people drawn with all their samples": [
+      -0.09023,
+      -0.03357
+     ]
+    },
+    "same volunteer, ill minus healthy": {
+     "Infections|IMRAS049": 0.00396,
+     "Infections|IMRAS054": 0.00016,
+     "Infections|IMRAS104": 0.00519,
+     "Infections|IMRAS137": -0.06252
+    }
+   },
+   "SingleR": {
+    "difference": -0.0417574316672536,
+    "by cohort": {
+     "Infections": -0.06085675358078979,
+     "Sepsis": -0.022658109753717404
+    },
+    "ci, samples as independent (as published)": [
+     -0.07012,
+     -0.01226
+    ],
+    "ci, people drawn with all their samples": [
+     -0.0655,
+     -0.01652
+    ],
+    "mixed model with a term per person": {
+     "difference": -0.035340723550100345,
+     "ci": [
+      -0.06793,
+      -0.00275
+     ],
+     "samples": 72,
+     "people": 68
+    },
+    "volunteers used only as healthy": {
+     "difference": -0.044350661136870806,
+     "by cohort": {
+      "Infections": -0.06604321252002421,
+      "Sepsis": -0.022658109753717404
+     },
+     "ci, samples as independent (as published)": [
+      -0.07373,
+      -0.01362
+     ],
+     "ci, people drawn with all their samples": [
+      -0.07337,
+      -0.01348
+     ]
+    },
+    "same volunteer, ill minus healthy": {
+     "Infections|IMRAS049": -0.01957,
+     "Infections|IMRAS054": -0.00338,
+     "Infections|IMRAS104": -0.00591,
+     "Infections|IMRAS137": -0.09227
+    }
+   }
+  },
+  "T cells as one": {
+   "stable-gene model": {
+    "difference": -0.0380988503646289,
+    "by cohort": {
+     "Infections": -0.019567629456155533,
+     "Sepsis": -0.05663007127310227
+    },
+    "ci, samples as independent (as published)": [
+     -0.07406,
+     0.00015
+    ],
+    "ci, people drawn with all their samples": [
+     -0.06947,
+     -0.00289
+    ],
+    "mixed model with a term per person": {
+     "difference": -0.018479666679545308,
+     "ci": [
+      -0.0452,
+      0.00824
+     ],
+     "samples": 71,
+     "people": 67
+    },
+    "volunteers used only as healthy": {
+     "difference": -0.03863882170961841,
+     "by cohort": {
+      "Infections": -0.020647572146134552,
+      "Sepsis": -0.05663007127310227
+     },
+     "ci, samples as independent (as published)": [
+      -0.07401,
+      -0.00034
+     ],
+     "ci, people drawn with all their samples": [
+      -0.07373,
+      0.00045
+     ]
+    },
+    "same volunteer, ill minus healthy": {
+     "Infections|IMRAS049": -0.00125,
+     "Infections|IMRAS054": 0.00361,
+     "Infections|IMRAS104": 0.00337,
+     "Infections|IMRAS137": -0.05812
+    }
+   },
+   "all-gene model": {
+    "difference": -0.04078786330458206,
+    "by cohort": {
+     "Infections": -0.02168974379301558,
+     "Sepsis": -0.05988598281614854
+    },
+    "ci, samples as independent (as published)": [
+     -0.07556,
+     -0.00328
+    ],
+    "ci, people drawn with all their samples": [
+     -0.07233,
+     -0.00602
+    ],
+    "mixed model with a term per person": {
+     "difference": -0.018844733088264475,
+     "ci": [
+      -0.04668,
+      0.00899
+     ],
+     "samples": 71,
+     "people": 67
+    },
+    "volunteers used only as healthy": {
+     "difference": -0.0413943913504366,
+     "by cohort": {
+      "Infections": -0.022902799884724656,
+      "Sepsis": -0.05988598281614854
+     },
+     "ci, samples as independent (as published)": [
+      -0.07655,
+      -0.00224
+     ],
+     "ci, people drawn with all their samples": [
+      -0.07593,
+      -0.00151
+     ]
+    },
+    "same volunteer, ill minus healthy": {
+     "Infections|IMRAS049": 0.00713,
+     "Infections|IMRAS054": 0.00038,
+     "Infections|IMRAS104": 0.00216,
+     "Infections|IMRAS137": -0.05839
+    }
+   },
+   "v0.5.2": {
+    "difference": -0.049958657511505966,
+    "by cohort": {
+     "Infections": -0.04183377182054093,
+     "Sepsis": -0.058083543202471
+    },
+    "ci, samples as independent (as published)": [
+     -0.08329,
+     -0.0144
+    ],
+    "ci, people drawn with all their samples": [
+     -0.07962,
+     -0.01807
+    ],
+    "mixed model with a term per person": {
+     "difference": -0.014498359128841358,
+     "ci": [
+      -0.03572,
+      0.00673
+     ],
+     "samples": 71,
+     "people": 67
+    },
+    "volunteers used only as healthy": {
+     "difference": -0.052489191150710546,
+     "by cohort": {
+      "Infections": -0.04689483909895009,
+      "Sepsis": -0.058083543202471
+     },
+     "ci, samples as independent (as published)": [
+      -0.08496,
+      -0.01644
+     ],
+     "ci, people drawn with all their samples": [
+      -0.08555,
+      -0.0173
+     ]
+    },
+    "same volunteer, ill minus healthy": {
+     "Infections|IMRAS049": 0.00458,
+     "Infections|IMRAS054": -0.00919,
+     "Infections|IMRAS104": 0.0069,
+     "Infections|IMRAS137": -0.03774
+    }
+   },
+   "CellTypist": {
+    "difference": -0.030766992703362084,
+    "by cohort": {
+     "Infections": -0.035751106100879726,
+     "Sepsis": -0.02578287930584444
+    },
+    "ci, samples as independent (as published)": [
+     -0.0662,
+     0.00352
+    ],
+    "ci, people drawn with all their samples": [
+     -0.06222,
+     0.00024
+    ],
+    "mixed model with a term per person": {
+     "difference": -0.012667681069842528,
+     "ci": [
+      -0.03584,
+      0.01051
+     ],
+     "samples": 71,
+     "people": 67
+    },
+    "volunteers used only as healthy": {
+     "difference": -0.03293648356950857,
+     "by cohort": {
+      "Infections": -0.040090087833172694,
+      "Sepsis": -0.02578287930584444
+     },
+     "ci, samples as independent (as published)": [
+      -0.06878,
+      0.00304
+     ],
+     "ci, people drawn with all their samples": [
+      -0.0683,
+      0.00274
+     ]
+    },
+    "same volunteer, ill minus healthy": {
+     "Infections|IMRAS049": 0.00465,
+     "Infections|IMRAS054": 0.0111,
+     "Infections|IMRAS104": -0.00319,
+     "Infections|IMRAS137": -0.0451
+    }
+   },
+   "CellTypist, voting": {
+    "difference": -0.05269899062556338,
+    "by cohort": {
+     "Infections": -0.043671608145607776,
+     "Sepsis": -0.061726373105518983
+    },
+    "ci, samples as independent (as published)": [
+     -0.08652,
+     -0.01453
+    ],
+    "ci, people drawn with all their samples": [
+     -0.08368,
+     -0.01792
+    ],
+    "mixed model with a term per person": {
+     "difference": -0.026766714255660642,
+     "ci": [
+      -0.06045,
+      0.00692
+     ],
+     "samples": 71,
+     "people": 67
+    },
+    "volunteers used only as healthy": {
+     "difference": -0.055356192149466965,
+     "by cohort": {
+      "Infections": -0.04898601119341495,
+      "Sepsis": -0.061726373105518983
+     },
+     "ci, samples as independent (as published)": [
+      -0.09011,
+      -0.01689
+     ],
+     "ci, people drawn with all their samples": [
+      -0.09046,
+      -0.01695
+     ]
+    },
+    "same volunteer, ill minus healthy": {
+     "Infections|IMRAS049": 0.00382,
+     "Infections|IMRAS054": 0.00227,
+     "Infections|IMRAS104": 0.00263,
+     "Infections|IMRAS137": -0.06967
+    }
+   },
+   "SingleR": {
+    "difference": -0.030464330886353197,
+    "by cohort": {
+     "Infections": -0.02755751777388804,
+     "Sepsis": -0.03337114399881835
+    },
+    "ci, samples as independent (as published)": [
+     -0.06245,
+     0.00483
+    ],
+    "ci, people drawn with all their samples": [
+     -0.05977,
+     0.00125
+    ],
+    "mixed model with a term per person": {
+     "difference": -0.017709080612098336,
+     "ci": [
+      -0.03645,
+      0.00104
+     ],
+     "samples": 71,
+     "people": 67
+    },
+    "volunteers used only as healthy": {
+     "difference": -0.03143897979404958,
+     "by cohort": {
+      "Infections": -0.02950681558928081,
+      "Sepsis": -0.03337114399881835
+     },
+     "ci, samples as independent (as published)": [
+      -0.06405,
+      0.00447
+     ],
+     "ci, people drawn with all their samples": [
+      -0.06387,
+      0.00408
+     ]
+    },
+    "same volunteer, ill minus healthy": {
+     "Infections|IMRAS049": -0.00986,
+     "Infections|IMRAS054": -0.00376,
+     "Infections|IMRAS104": -0.004,
+     "Infections|IMRAS137": -0.04616
+    }
+   }
+  }
+ }
+}
